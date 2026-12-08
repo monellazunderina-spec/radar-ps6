@@ -239,6 +239,20 @@ def dominio(url):
     return (m.group(1).lower().removeprefix("www.") if m else "")
 
 
+def indirizzo_pagina():
+    """L'indirizzo del sito pubblicato, ricavato dal nome del repository.
+
+    Serve perche' toccando la notifica si deve aprire il RADAR, non il magazzino
+    del codice su GitHub: li' ci sono le istruzioni tecniche, non le notizie.
+    """
+    if not REPO or "/" not in REPO:
+        return ""
+    utente, nome = REPO.split("/", 1)
+    if nome.lower() == f"{utente.lower()}.github.io":
+        return f"https://{nome.lower()}/"
+    return f"https://{utente.lower()}.github.io/{nome}/"
+
+
 def radice(dominio_intero):
     """«videogameschronicle.com» -> «videogameschronicle»."""
     return dominio_intero.split(".")[0]
@@ -716,9 +730,11 @@ def main():
     dati["generato"] = iso()
     if REPO:
         dati["repo"] = f"https://github.com/{REPO}"
+        dati["pagina"] = indirizzo_pagina()
 
     # --- notifica (prima di salvare, cosi' l'esito finisce nella pagina) ---
-    pagina = dati.get("pagina") or (f"https://github.com/{REPO}" if REPO else "")
+    # Toccando la notifica si apre il Radar, mai il codice su GitHub.
+    pagina = dati.get("pagina") or indirizzo_pagina()
     titolo, corpo, prio, click, tag = componi(nuove, semaforo, prima, motivo, pagina)
     if titolo:
         esito = manda_notifica(titolo, corpo, prio, click or pagina, tag)
