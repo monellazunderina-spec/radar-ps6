@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
-  "ultimoControllo": "2026-12-08T08:54:45+01:00",
+  "novita": "PlayStation 6 avrà un nuovo algoritmo di upscaling AI adattivo più evoluto?",
+  "ultimoControllo": "2026-12-08T20:42:46+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "17 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "45 voci, 0 nuove, 23 da siti sconosciuti"
+    "stato": "46 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "60 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -169,9 +169,31 @@
    "PlayStation Direct": 0,
    "Amazon.it": 0
   },
-  "ultimaNotifica": "inviata — notifica di prova"
+  "ultimaNotifica": "inviata — «PS6: PlayStation 6 avrà un nuovo algoritmo di upscaling AI adattivo…»"
  },
  "notizie": [
+  {
+   "titolo": "Sony's 'Adaptive Super Resolution' could unlock 4K 120FPS with ray tracing on PS6",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazc2M2x1X0k4WnBPbzEzcDQ2MlkzcWxPTzZIUWp2S1FyOWJ4NmVIaVpiREk0R0o4VGlZNE1tWFd3ekV6OUZ2OFAwTlIxX28zcXFhWnd6ZWVPTEliNUNzSk8zZ1NQNjhuaGhDbjJtdjlkeDhoN3V1WEdQUko2N1pXcUxKZHdsR3pnWWtxZ2R6cmdES1BJeGtyOUotVGJ2SUdSekt6cXoxbEs5azdIVHpIRF9CV21aVGptZndIQlE4bUE5eTRwdXc?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "Sony's 'Adaptive Super Resolution' could unlock 4K 120FPS with ray tracing on PS6 TweakTown",
+   "data": "2026-12-08",
+   "trovata": "2026-12-08T20:42:42+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "PlayStation 6 avrà un nuovo algoritmo di upscaling AI adattivo più evoluto?",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUhwN1AzV3BwTjk0MDVsV0F3alB0ZUxrNW1VbzlLNnRzdzhVYTB6enNnR0RDMFQ4TjZ6bmphLTVSRnp1YWd5R0gya1lucmVXbE9QZjY4ZUdnTTVlbkVYTkdNNEJxV1VVcFJGZU9SME5XQmJNa0VjckQxQ1BVN3ZjTWdBVDF5RElGM2hQbGFn?oc=5",
+   "fonte": "HDblog.it",
+   "riassunto": "PlayStation 6 avrà un nuovo algoritmo di upscaling AI adattivo più evoluto? HDblog.it",
+   "data": "2026-12-08",
+   "trovata": "2026-12-08T20:42:41+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
   {
    "titolo": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaE5fYTJvS3JnN3VjMlJQSTU2N0RFNDBrQlhDN1pYRk1uTFNPOW4xUDZ6YW9KSlh5TlVGemZKUmt1ZDlDTUo0OG01MDljd1hVZjk5SXhyY0g0ZmdWa2VvcUxtVzhKUkw5akZLVGY5djd0eU5leFM3Q19haVJVcjk4X01ROTJ4N3V0ZkhiaE56cEtsdUR4emp0VWVaN0s1dw?oc=5",
@@ -305,7 +327,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-08T08:54:45+01:00",
+ "generato": "2026-12-08T20:42:46+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
