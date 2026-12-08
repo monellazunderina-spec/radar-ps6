@@ -184,11 +184,20 @@ FONTI = [
 # "controllo" e' una parola che DEVE esserci perche' il controllo valga: se manca,
 # vuol dire che l'indirizzo e' cambiato o che il negozio ci ha bloccati, e la pagina
 # lo segnala come «da controllare» invece di dire falsamente «nessun segnale».
+#
+# ATTENZIONE, lezione imparata sul campo: NON si cerca dentro l'HTML grezzo.
+# Cercavo la stringa "ps6" in tutta la pagina di Amazon: in un megabyte di codice
+# minificato quelle tre lettere compaiono per caso (dentro token, nomi di classi,
+# dati codificati), e il 8 dicembre 2026 hanno fatto scattare un falso «PREORDINA
+# ADESSO». Ora si guarda solo il testo visibile e si pretendono parole intere.
+#
+P_SENTINELLA = (r"\bplaystation\s*6\b", r"\bps\s*6\b", r"\bplaystation\s*six\b")
+
 SENTINELLE = [
     {"nome": "PlayStation Direct", "url": "https://direct.playstation.com/it-it/",
-     "controllo": "playstation", "cerca": P_PS6},
+     "controllo": "playstation"},
     {"nome": "Amazon.it", "url": "https://www.amazon.it/s?k=playstation+6",
-     "controllo": "playstation", "cerca": ("playstation 6", "ps6")},
+     "controllo": "playstation"},
     # MediaWorld (403), GameStop (irraggiungibile) e Unieuro (pagina diversa) bloccano
     # i programmi automatici: al primo controllo erano tutti e tre rossi. Tolti, perche'
     # tre righe sempre rosse insegnano solo a non guardare piu' il pannello. Per quei
@@ -454,6 +463,18 @@ def classifica(n):
 # Pagine sorvegliate
 # ----------------------------------------------------------------------------
 
+def testo_visibile(html):
+    """Butta via script, fogli di stile e tutti i tag: resta quello che si legge.
+
+    E' il cuore della correzione del falso allarme: dentro <script> e negli
+    attributi c'e' di tutto, e cercarci parole porta solo a sbagliare.
+    """
+    h = re.sub(r"(?is)<(script|style|noscript|template)[^>]*>.*?</\1>", " ", html)
+    h = re.sub(r"(?is)<!--.*?-->", " ", h)
+    h = re.sub(r"(?s)<[^>]+>", " ", h)
+    return piatto(pulisci(h))
+
+
 def guarda_sentinelle():
     esiti = []
     for s in SENTINELLE:
@@ -467,10 +488,10 @@ def guarda_sentinelle():
             if r.status_code != 200:
                 e["stato"] = f"da controllare (risposta {r.status_code})"
             else:
-                testo = piatto(r.text)
+                testo = testo_visibile(r.text)
                 if s["controllo"] and s["controllo"] not in testo:
                     e["stato"] = "da controllare (pagina diversa dal previsto)"
-                elif any(p in testo for p in s["cerca"]):
+                elif any(re.search(p, testo) for p in P_SENTINELLA):
                     e["stato"] = "PS6 compare nella pagina"
                     e["trovato"] = True
                 else:
@@ -499,9 +520,25 @@ def aggiorna_semaforo(stato, nuove, sentinelle):
 
     serie = [n for n in nuove if n["tag"] in ("ufficiale", "analisi") or n["importanza"] != "bassa"]
 
-    if any(s["trovato"] for s in sentinelle):
-        negozi = ", ".join(s["nome"] for s in sentinelle if s["trovato"])
-        dopo, motivo = "adesso", f"PS6 e' comparsa su {negozi}"
+    # Due conferme di fila prima di gridare «adesso». Una pagina puo' ingannare una
+    # volta sola per sbaglio, e gridare al lupo e' il modo piu' sicuro per far
+    # ignorare l'avviso vero. Al primo avvistamento si passa al giallo e si avvisa
+    # comunque subito, quindi non si perde tempo: cambia solo il tono.
+    conferme = dict(stato.get("confermeNegozi") or {})
+    for s in sentinelle:
+        conferme[s["nome"]] = (conferme.get(s["nome"], 0) + 1) if s["trovato"] else 0
+    stato["confermeNegozi"] = conferme
+    colpiti = [s["nome"] for s in sentinelle if s["trovato"]]
+    sicuri = [n for n in colpiti if conferme.get(n, 0) >= 2]
+    avvistamento = bool(colpiti) and not sicuri and any(conferme[n] == 1 for n in colpiti)
+
+    if sicuri:
+        dopo = "adesso"
+        motivo = f"PS6 e' comparsa su {', '.join(sicuri)}, confermato due volte di fila"
+    elif colpiti:
+        if prima == "non-ancora":
+            dopo = "preparati"
+        motivo = f"PS6 sembra comparsa su {', '.join(colpiti)}: vai a controllare di persona"
     else:
         for n in serie:
             if contiene(n["titolo"] + " " + n["riassunto"], P_PRE_APERTI):
@@ -531,7 +568,7 @@ def aggiorna_semaforo(stato, nuove, sentinelle):
             if contiene(t, P_DATA_PREZZO):
                 fase = max(fase, 3)
     stato["fase"] = min(5, max(1, fase))
-    return dopo, prima, motivo
+    return dopo, prima, motivo, avvistamento
 
 
 def cosa_fare(semaforo, stato):
@@ -579,7 +616,7 @@ def manda_notifica(titolo, corpo, priorita="default", click="", tag="satellite")
         return f"non partita ({type(e).__name__})"
 
 
-def componi(nuove, semaforo, prima, motivo, pagina):
+def componi(nuove, semaforo, prima, motivo, pagina, avvistamento=False):
     """Il testo della notifica: poche righe, la cosa piu' importante per prima."""
     alte = [n for n in nuove if n["importanza"] == "alta"]
     medie = [n for n in nuove if n["importanza"] == "media"]
@@ -589,6 +626,15 @@ def componi(nuove, semaforo, prima, motivo, pagina):
         prima_riga = "PS6 – PREORDINA ADESSO"
         corpo = (motivo or "I preordini sembrano aperti.") + "\nApri la pagina e controlla i negozi."
         return prima_riga, corpo, "urgent", (forti[0]["url"] if forti else pagina), "rotating_light"
+
+    # Primo avvistamento in un negozio: va detto subito, ma dicendo anche che
+    # potrebbe essere un abbaglio. Viene prima del messaggio generico di cambio
+    # semaforo, altrimenti l'avvertenza si perderebbe.
+    if avvistamento:
+        return ("PS6: controlla i negozi", (motivo or "") +
+                "\nE' il primo avvistamento e puo' essere un falso allarme: "
+                "se e' vero te lo confermo al prossimo controllo.",
+                "high", pagina, "warning")
 
     if semaforo != prima:
         nomi = {"preparati": "Preparati al preordine", "chiusi": "Preordini esauriti"}
@@ -698,7 +744,7 @@ def main():
     for s in sentinelle:
         print(f"[negozio] {s['nome']}: {s['stato']}")
 
-    semaforo, prima, motivo = aggiorna_semaforo(stato, nuove, sentinelle)
+    semaforo, prima, motivo, avvistamento = aggiorna_semaforo(stato, nuove, sentinelle)
 
     # --- aggiorna lo stato della pagina ---
     stato["preordine"] = semaforo
@@ -735,7 +781,7 @@ def main():
     # --- notifica (prima di salvare, cosi' l'esito finisce nella pagina) ---
     # Toccando la notifica si apre il Radar, mai il codice su GitHub.
     pagina = dati.get("pagina") or indirizzo_pagina()
-    titolo, corpo, prio, click, tag = componi(nuove, semaforo, prima, motivo, pagina)
+    titolo, corpo, prio, click, tag = componi(nuove, semaforo, prima, motivo, pagina, avvistamento)
     if titolo:
         esito = manda_notifica(titolo, corpo, prio, click or pagina, tag)
         stato["ultimaNotifica"] = f"{esito} — «{pulisci(titolo, 70)}»"

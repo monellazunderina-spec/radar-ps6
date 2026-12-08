@@ -166,15 +166,50 @@ controlla("la fase arriva a 4 (preordini)", d5["stato"]["fase"] >= 4)
 
 # ---------------------------------------------------------------- giro 6
 # La sentinella del negozio vede comparire la PS6: deve bastare da sola.
-d6, n6, a6 = giro("GIRO 6 — solo la sentinella di Amazon vede la PS6 (nessuna notizia)",
+d6, n6, a6 = giro("GIRO 6 — PRIMO avvistamento su Amazon: potrebbe essere un abbaglio",
                   {}, sentinelle_trovano=("Amazon.it",), azzera=True)
 print()
-controlla("il semaforo passa a «adesso» per la sola sentinella",
-          d6["stato"]["preordine"] == "adesso")
-controlla("la notifica e' «urgent»", a6 and a6[0][0] == "urgent")
-controlla("il motivo nomina Amazon", a6 and "Amazon" in a6[0][2])
-controlla("il negozio in elenco risulta da controllare",
-          any("controlla" in (x.get("stato") or "").lower() for x in d6["stato"]["negozi"]))
+controlla("al primo avvistamento NON grida «adesso»",
+          d6["stato"]["preordine"] != "adesso")
+controlla("passa al giallo «preparati»", d6["stato"]["preordine"] == "preparati")
+controlla("avvisa comunque subito, senza aspettare", bool(a6))
+controlla("il messaggio nomina Amazon", a6 and "Amazon" in a6[0][2])
+controlla("il messaggio avverte che puo' essere un falso allarme",
+          a6 and "falso allarme" in a6[0][2])
+
+d7, n7, a7 = giro("GIRO 7 — SECONDO avvistamento di fila: stavolta e' vero", {},
+                  sentinelle_trovano=("Amazon.it",))
+print()
+controlla("alla seconda conferma passa a «adesso»", d7["stato"]["preordine"] == "adesso")
+controlla("la notifica e' «urgent»", a7 and a7[0][0] == "urgent")
+controlla("il motivo dice che e' confermato due volte",
+          a7 and "due volte" in a7[0][2])
+
+d8, n8, a8 = giro("GIRO 8 — il negozio non mostra piu' niente", {})
+print()
+controlla("il semaforo non torna indietro da solo", d8["stato"]["preordine"] == "adesso")
+controlla("il contatore delle conferme di Amazon si azzera",
+          d8["stato"].get("confermeNegozi", {}).get("Amazon.it") == 0)
+
+# --------------------------------------------------- il difetto dell'8 dicembre
+print(f"\n{'='*78}\nIL FALSO ALLARME DELL'8 DICEMBRE PUO' RIPETERSI?\n{'='*78}")
+import re as _re
+def vede_ps6(html):
+    t = radar.testo_visibile(html)
+    return any(_re.search(p, t) for p in radar.P_SENTINELLA)
+
+controlla("«ps6» dentro uno <script> NON fa scattare l'allarme",
+          not vede_ps6('<html><head><script>var a="x7ps6qz";b.ps6_tracking=1;</script>'
+                       '<style>.ps6-grid{color:red}</style></head>'
+                       '<body><h1>PlayStation 5</h1><p>playstation</p></body></html>'))
+controlla("«ps6» dentro un attributo NON fa scattare l'allarme",
+          not vede_ps6('<body><div class="ps6" data-id="ps6-123"><p>playstation 5</p></div></body>'))
+controlla("«ps6» attaccato ad altre lettere NON conta (xps6y)",
+          not vede_ps6('<body><p>modello xps6y playstation</p></body>'))
+controlla("«PlayStation 6» nel testo visibile SI'",
+          vede_ps6('<body><h2>PlayStation 6 Console</h2><p>playstation</p></body>'))
+controlla("«PS6» come parola intera nel testo visibile SI'",
+          vede_ps6('<body><h2>Preordina PS6 oggi</h2></body>'))
 
 # ---------------------------------------------------------------- resoconto
 print("\n" + "=" * 78)

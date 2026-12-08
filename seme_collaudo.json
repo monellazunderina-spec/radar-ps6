@@ -1,0 +1,307 @@
+{
+ "stato": {
+  "fase": 1,
+  "preordine": "non-ancora",
+  "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
+  "novita": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
+  "ultimoControllo": "2026-12-08T08:37:22+01:00",
+  "ogniMinuti": 30,
+  "fatti": [
+   {
+    "k": "Presentazione",
+    "v": "Non annunciata. Voce: inizio marzo 2027.",
+    "tag": "indiscrezione",
+    "fonte": "ComicBook (insider «Mille A»)",
+    "data": "2026-10-31",
+    "url": "https://comicbook.com/gaming/news/ps6-playstation-6-sony-console-reveal-date/"
+   },
+   {
+    "k": "Uscita",
+    "v": "Non annunciata. Voci: fine 2027, oppure 2028–2029 se il caro RAM continua.",
+    "tag": "indiscrezione",
+    "fonte": "Bloomberg, via TechRadar",
+    "data": "2026-02-17",
+    "url": "https://www.techradar.com/gaming/sony-could-be-forced-to-delay-the-ps6-to-2029-due-to-the-rising-cost-of-ram-as-nintendo-reportedly-considers-increasing-the-cost-of-the-switch-2"
+   },
+   {
+    "k": "Prezzo",
+    "v": "Non annunciato. Stime da circa 850 $ fino a oltre 1.000 $: le sole memorie costerebbero più di 680 $.",
+    "tag": "indiscrezione",
+    "fonte": "TuttoTech (KeplerL2)",
+    "data": "2026-10-18",
+    "url": "https://www.tuttotech.net/news/2026/10/18/ps6-ram-storage-costi-prezzo-rumor.html"
+   },
+   {
+    "k": "Caro chip",
+    "v": "Sony ha già le memorie per l'anno da aprile 2027. La RAM resterà cara per tutto il 2027 e dovrebbe calare dal 2028.",
+    "tag": "ufficiale",
+    "fonte": "Sony (5 nov) e TrendForce (27 nov)",
+    "data": "2026-11-27",
+    "url": "https://godisageek.com/2026/11/sony-memory-supply-ps6-investment-2027/"
+   },
+   {
+    "k": "PS5 oggi",
+    "v": "649,99 € (Digital 599,99 €, Pro 899,99 €) dopo l'aumento del 2 aprile 2026.",
+    "tag": "ufficiale",
+    "fonte": "Punto Informatico",
+    "data": "2026-03-27",
+    "url": "https://www.punto-informatico.it/ps5-aumenta-100-euro-come-cambiano-prezzi-ufficiali-sony/"
+   }
+  ],
+  "date": [
+   {
+    "quando": "Inizio marzo 2027",
+    "cosa": "Presentazione di PS6",
+    "confermata": false
+   },
+   {
+    "quando": "Da aprile 2027",
+    "cosa": "Sony investe sulla nuova console",
+    "confermata": true
+   },
+   {
+    "quando": "Fine 2027 o 2028",
+    "cosa": "Uscita",
+    "confermata": false
+   }
+  ],
+  "negozi": [
+   {
+    "nome": "PlayStation Direct",
+    "url": "https://direct.playstation.com/it-it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "Amazon.it",
+    "url": "https://www.amazon.it/",
+    "stato": "PS6 disponibile: controlla"
+   },
+   {
+    "nome": "MediaWorld",
+    "url": "https://www.mediaworld.it/",
+    "stato": "da controllare (risposta 403)"
+   },
+   {
+    "nome": "Unieuro",
+    "url": "https://www.unieuro.it/",
+    "stato": "da controllare (pagina diversa dal previsto)"
+   },
+   {
+    "nome": "GameStop",
+    "url": "https://www.gamestop.it/",
+    "stato": "da controllare (non raggiungibile)"
+   },
+   {
+    "nome": "Euronics",
+    "url": "https://www.euronics.it/",
+    "stato": "Nessun preordine"
+   }
+  ],
+  "fonti": [
+   {
+    "nome": "Google News (PS6, italiano)",
+    "stato": "non raggiungibile: risposta 429"
+   },
+   {
+    "nome": "Google News (PS6, inglese)",
+    "stato": "44 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (preordini, italiano)",
+    "stato": "1 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (preordini, inglese)",
+    "stato": "2 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (caro chip, italiano)",
+    "stato": "22 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (caro chip, inglese)",
+    "stato": "60 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (eventi Sony)",
+    "stato": "10 voci, 0 nuove"
+   },
+   {
+    "nome": "PlayStation Blog Italia",
+    "stato": "10 voci, 0 nuove"
+   },
+   {
+    "nome": "PlayStation Blog",
+    "stato": "10 voci, 0 nuove"
+   },
+   {
+    "nome": "Video Games Chronicle",
+    "stato": "10 voci, 0 nuove"
+   },
+   {
+    "nome": "Multiplayer.it",
+    "stato": "30 voci, 0 nuove"
+   },
+   {
+    "nome": "TrendForce (via Google News)",
+    "stato": "36 voci, 0 nuove"
+   },
+   {
+    "nome": "Eurogamer e Multiplayer (via Google News)",
+    "stato": "3 voci, 0 nuove"
+   }
+  ],
+  "sentinelle": [
+   {
+    "nome": "PlayStation Direct",
+    "url": "https://direct.playstation.com/it-it/",
+    "stato": "nessun segnale",
+    "trovato": false
+   },
+   {
+    "nome": "Amazon.it",
+    "url": "https://www.amazon.it/s?k=playstation+6",
+    "stato": "PS6 compare nella pagina",
+    "trovato": true
+   }
+  ],
+  "confermeNegozi": {}
+ },
+ "notizie": [
+  {
+   "titolo": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaE5fYTJvS3JnN3VjMlJQSTU2N0RFNDBrQlhDN1pYRk1uTFNPOW4xUDZ6YW9KSlh5TlVGemZKUmt1ZDlDTUo0OG01MDljd1hVZjk5SXhyY0g0ZmdWa2VvcUxtVzhKUkw5akZLVGY5djd0eU5leFM3Q19haVJVcjk4X01ROTJ4N3V0ZkhiaE56cEtsdUR4emp0VWVaN0s1dw?oc=5",
+   "fonte": "ExtremeTech",
+   "riassunto": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented ExtremeTech",
+   "data": "2026-12-07",
+   "trovata": "2026-12-08T08:20:13+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "PlayStation 6’s 4K 120 FPS Target Gets Help From Sony’s Adaptive Super Resolution Patent That Chains Upscalers for Up to 16x Upscaling",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOElCMEpWZ29CczlZTTViXzgzU0JLVXhMZDA4T3QzazhKRUtvaWZNaExSZnFuZ2l1OUZnNGtQQmlQTzZhX2lleDAtYk92dGxhWVZBZTJaMXBkbmVOdG1mekdhQmtoanhhbE1rSDc3Q3h1dGYtazhHS2FMaF9SQUFwYkFNZjdmWEV5TWs0ZmkyV1YzYTFxNTNGZVhLcEtzd2fSAaQBQVVfeXFMT3NUZjJVUEVsRjhjUk5LN0F1NldPcjc1b3kxaDhzNWpUeWh3VllMcDJ0Nkk0Zi1qRFZSQ0dCT0ZlOTZURTVZVUwxOE00Ym5xeXYyZHB4QnZMUEJ1eGxIWFhEbGdtUFAwWHdHTFJLNFZsY19wWENtRjlYbE95WjV4dDAtbFhKYWtET2lRM2QtS3gxSVBGT0dhSEZUX2k5UXN6Z0ZoakM?oc=5",
+   "fonte": "Wccftech",
+   "riassunto": "PlayStation 6’s 4K 120 FPS Target Gets Help From Sony’s Adaptive Super Resolution Patent That Chains Upscalers for Up to 16x Upscaling Wccftech",
+   "data": "2026-12-07",
+   "trovata": "2026-12-08T08:20:12+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "La grafica di PS6 si adatterà a ciò che guardi: ecco la nuova tecnologia brevettata da Sony",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa0p3T0szY2dJNE5vMFMwM0N4UjBJbWlKTDR1YkZjbXBNY3d0Q0RSUW9KZWNZSFZEaUNYTkQzNjNWYjFXQjdWelRnM3k3b0w4NEhfRDZyVmd3OTIzSzJtZnRmek0xajBUN2lWOVI1T1lwclN5dS1xNjdtVlh0NFBHWms1Znk0eW1PWFNrNy13Z1l4MGQ0bU5mTE9QY2pmZ21DRjlxR2ZVRzY0Q3ZjUjBYdVgySXdXZw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "La grafica di PS6 si adatterà a ciò che guardi: ecco la nuova tecnologia brevettata da Sony Everyeye.it",
+   "data": "2026-12-07",
+   "trovata": "2026-12-08T08:20:11+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Sony annuncia una nuova PlayStation Portal con più memoria",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdkM4UUhXYkpvcXhpUkg2MnpPNXU0X0J4cjFKcVhQNUFNTUc0U0x0OG9hN3F5ZXJEZkdPTTZLSS1FLUNadGpkTVZ6UDNONS1mZ0ZCSXdpWDRPWWFieU40dmUySWZMWlFSblZrZV8yZ1hITDVtbnVCalB3SUpuV1Q2OHhFMkdUOW1xb0daQ012dTRwTDlp?oc=5",
+   "fonte": "GamingPark | Il meglio dal mondo dei videogiochi",
+   "riassunto": "Sony annuncia una nuova PlayStation Portal con più memoria GamingPark | Il meglio dal mondo dei videogiochi",
+   "data": "2026-12-06",
+   "trovata": "2026-12-08T08:20:13+01:00",
+   "tema": "chip",
+   "tag": "ufficiale",
+   "importanza": "media"
+  },
+  {
+   "titolo": "PlayStation 6 Release Date Gets Official Update For 2027",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SVmxPQmFGSHFRWFBJZXNJbGQ4TTYzRm80a0FyMTNPcHVmLXlwMXVVMnJteEpKZ3I1MFZwWlFvQXdreXZaLWtxVnZQTjBqSGpucHpXM0VKdmdSNkQxSG1qVTFQS3h0b0xTYnVTcEtIVHZJQVl0anA2b2Z0SjdMRzg?oc=5",
+   "fonte": "ScreenRant",
+   "riassunto": "PlayStation 6 Release Date Gets Official Update For 2027 ScreenRant",
+   "data": "2026-12-06",
+   "trovata": "2026-12-08T08:20:12+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "alta"
+  },
+  {
+   "titolo": "PS6: data di uscita, prezzo e cosa sappiamo",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxbjh4em5oTTFSeXZScDNhanhSaGxjUkFqYVc0a0dQN2FnTk9jWFdkSnUwZE15NGtwZXlWbHJ2aGxEd0tHQllWeF9CYlNqQnNXSm5XQg?oc=5",
+   "fonte": "Techzilla.it",
+   "riassunto": "PS6: data di uscita, prezzo e cosa sappiamo Techzilla.it",
+   "data": "2026-12-03",
+   "trovata": "2026-12-08T08:20:12+01:00",
+   "tema": "preordini",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "TrendForce: la RAM resterà cara per tutto il 2027, cali dal 2028",
+   "riassunto": "Gli aumenti dei prezzi DRAM rallenteranno nel corso del 2027: i prezzi potrebbero fermarsi nella seconda metà dell'anno e scendere dall'inizio del 2028.",
+   "url": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "fonte": "TrendForce",
+   "data": "2026-11-27",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "analisi",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Rumor: le sole memorie di PS6 costerebbero oltre 680 dollari",
+   "riassunto": "Il leaker KeplerL2 stima più di 680 $ tra RAM (30 GB di GDDR7) e SSD, senza contare processore e resto della console. Per questo si parla di un prezzo vicino o sopra i 1.000 $.",
+   "url": "https://www.tuttotech.net/news/2026/10/18/ps6-ram-storage-costi-prezzo-rumor.html",
+   "fonte": "TuttoTech",
+   "data": "2026-10-18",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Sony: «non venderemo console in forte perdita»",
+   "riassunto": "Agli investitori Sony ha detto che, in linea di principio, non vuole vendere hardware subendo perdite significative. Con i costi delle memorie in salita, il prezzo di PS6 rischia di essere alto.",
+   "url": "https://multiplayer.it/notizie/ps6-non-verra-venduta-in-perdita-significativa-dice-sony-confermando-le-paure-sul-prezzo-alto.html",
+   "fonte": "Multiplayer.it",
+   "data": "2026-06-29",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Totoki: data e prezzo della nuova console non ancora decisi",
+   "riassunto": "Hiroki Totoki, a capo di Sony, ha detto agli investitori che non è ancora deciso quando lanciare la nuova console né a che prezzo, e che la crisi delle memorie durerà almeno fino all'anno fiscale 2027.",
+   "url": "https://www.smartworld.it/news/ps6-data-uscita-prezzo-incerto-sony.html",
+   "fonte": "SmartWorld",
+   "data": "2026-05-09",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "PS5 costa 100 € in più in Italia dal 2 aprile 2026",
+   "riassunto": "PS5 passa a 649,99 €, la Digital a 599,99 €, la Pro a 899,99 € e PlayStation Portal a 249,99 €. È il segno di quanto i costi dei componenti pesano anche sulla prossima console.",
+   "url": "https://www.punto-informatico.it/ps5-aumenta-100-euro-come-cambiano-prezzi-ufficiali-sony/",
+   "fonte": "Punto Informatico",
+   "data": "2026-03-27",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Bloomberg: Sony valuta di rinviare PS6 al 2028 o 2029 per il caro RAM",
+   "riassunto": "Secondo fonti anonime di Bloomberg, la carenza di memorie causata dall'IA potrebbe spingere Sony a far uscire PS6 nel 2028 o perfino nel 2029, il distacco più lungo di sempre da PS5.",
+   "url": "https://www.techradar.com/gaming/sony-could-be-forced-to-delay-the-ps6-to-2029-due-to-the-rising-cost-of-ram-as-nintendo-reportedly-considers-increasing-the-cost-of-the-switch-2",
+   "fonte": "TechRadar (da Bloomberg)",
+   "data": "2026-02-17",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  }
+ ],
+ "generato": "2026-12-08T08:37:22+01:00",
+ "repo": "https://github.com/monellazunderina-spec/radar-ps6",
+ "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
+}

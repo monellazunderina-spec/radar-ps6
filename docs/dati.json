@@ -2,7 +2,7 @@
  "stato": {
   "fase": 1,
   "preordine": "non-ancora",
-  "cosaFare": "I preordini sembrano aperti. Apri subito i negozi qui sotto, controlla di persona e preordina. Non fidarti di siti sconosciuti.",
+  "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
   "ultimoControllo": "2026-12-08T08:37:22+01:00",
   "ogniMinuti": 30,
@@ -164,7 +164,8 @@
     "stato": "PS6 compare nella pagina",
     "trovato": true
    }
-  ]
+  ],
+  "confermeNegozi": {}
  },
  "notizie": [
   {
