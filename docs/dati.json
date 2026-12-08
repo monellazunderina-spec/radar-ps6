@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
-  "ultimoControllo": "2026-12-08T08:37:22+01:00",
+  "ultimoControllo": "2026-12-08T08:54:45+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "PS6 disponibile: controlla"
+    "stato": "da controllare (risposta 503)"
    },
    {
     "nome": "MediaWorld",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "44 voci, 0 nuove"
+    "stato": "45 voci, 0 nuove, 23 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove"
+    "stato": "60 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -161,11 +161,15 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "PS6 compare nella pagina",
-    "trovato": true
+    "stato": "da controllare (risposta 503)",
+    "trovato": false
    }
   ],
-  "confermeNegozi": {}
+  "confermeNegozi": {
+   "PlayStation Direct": 0,
+   "Amazon.it": 0
+  },
+  "ultimaNotifica": "inviata — notifica di prova"
  },
  "notizie": [
   {
@@ -301,7 +305,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-08T08:37:22+01:00",
+ "generato": "2026-12-08T08:54:45+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
