@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "La grafica di PS6 si adatterà a ciò che guardi: ecco la nuova tecnologia brevettata da Sony",
-  "ultimoControllo": "2026-12-08T08:20:28+01:00",
+  "ultimoControllo": "2026-12-08T08:34:27+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "Nessun preordine"
+    "stato": "da controllare (pagina diversa dal previsto)"
    },
    {
     "nome": "MediaWorld",
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "42 voci, 21 nuove"
+    "stato": "44 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 1 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 3 nuove"
+    "stato": "60 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -143,12 +143,12 @@
     "stato": "30 voci, 0 nuove"
    },
    {
-    "nome": "Eurogamer.it",
-    "stato": "nessuna voce"
+    "nome": "TrendForce (via Google News)",
+    "stato": "36 voci, 0 nuove"
    },
    {
-    "nome": "TrendForce",
-    "stato": "non raggiungibile: risposta 404"
+    "nome": "Eurogamer e Multiplayer (via Google News)",
+    "stato": "3 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -161,24 +161,6 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "nessun segnale",
-    "trovato": false
-   },
-   {
-    "nome": "MediaWorld",
-    "url": "https://www.mediaworld.it/it/search.html?query=playstation%206",
-    "stato": "da controllare (risposta 403)",
-    "trovato": false
-   },
-   {
-    "nome": "GameStop",
-    "url": "https://www.gamestop.it/SearchResult/Index?q=playstation%206",
-    "stato": "da controllare (non raggiungibile)",
-    "trovato": false
-   },
-   {
-    "nome": "Unieuro",
-    "url": "https://www.unieuro.it/online/search?q=playstation+6",
     "stato": "da controllare (pagina diversa dal previsto)",
     "trovato": false
    }
@@ -593,6 +575,6 @@
    "importanza": "alta"
   }
  ],
- "generato": "2026-12-08T08:20:28+01:00",
+ "generato": "2026-12-08T08:34:27+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6"
 }
