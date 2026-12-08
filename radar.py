@@ -538,9 +538,12 @@ def cosa_fare(semaforo, stato):
 # ----------------------------------------------------------------------------
 
 def manda_notifica(titolo, corpo, priorita="default", click="", tag="satellite"):
+    """Restituisce una frase che dice com'e' andata: finisce nella pagina, sotto
+    «Stato delle fonti». Senza, per sapere se una notifica e' partita bisognava
+    aprire i registri di GitHub."""
     if not NTFY_TOPIC:
         print("[ntfy] NTFY_TOPIC non impostato: notifica non inviata.")
-        return False
+        return "il segreto NTFY_TOPIC non è impostato su GitHub"
     testa = {
         "Title": titolo.encode("utf-8"),
         "Priority": priorita,
@@ -554,11 +557,12 @@ def manda_notifica(titolo, corpo, priorita="default", click="", tag="satellite")
                           data=corpo.encode("utf-8")[:3900],
                           headers=testa, timeout=ATTESA)
         ok = 200 <= r.status_code < 300
-        print(f"[ntfy] {'inviata' if ok else 'rifiutata ' + str(r.status_code)}")
-        return ok
+        esito = "inviata" if ok else f"rifiutata da ntfy (risposta {r.status_code})"
+        print(f"[ntfy] {esito}")
+        return esito
     except Exception as e:
         print(f"[ntfy] errore: {type(e).__name__}")
-        return False
+        return f"non partita ({type(e).__name__})"
 
 
 def componi(nuove, semaforo, prima, motivo, pagina):
@@ -713,26 +717,29 @@ def main():
     if REPO:
         dati["repo"] = f"https://github.com/{REPO}"
 
-    salva(FILE_DATI, dati)
-    salva(FILE_VISTI, {"chiavi": sorted(visti)[-MAX_VISTI:]})
-
-    # --- notifica ---
+    # --- notifica (prima di salvare, cosi' l'esito finisce nella pagina) ---
     pagina = dati.get("pagina") or (f"https://github.com/{REPO}" if REPO else "")
     titolo, corpo, prio, click, tag = componi(nuove, semaforo, prima, motivo, pagina)
     if titolo:
-        manda_notifica(titolo, corpo, prio, click or pagina, tag)
+        esito = manda_notifica(titolo, corpo, prio, click or pagina, tag)
+        stato["ultimaNotifica"] = f"{esito} — «{pulisci(titolo, 70)}»"
     else:
         print("[esito] Nessuna novita' importante: niente notifica.")
+        stato["ultimaNotifica"] = "nessuna: niente di importante da dire"
 
     # Notifica di prova: serve solo a controllare che il telefono suoni ancora.
     # Si accende dal pulsante «Run workflow», spuntando la casella.
     if (os.environ.get("PROVA") or "").strip().lower() in ("1", "true", "si", "yes", "on"):
-        manda_notifica(
+        esito = manda_notifica(
             "PS6: prova riuscita",
             "Se leggi questo, le notifiche funzionano.\n"
             f"Controllo delle {stato['ultimoControllo'][11:16]}: "
             f"{len(nuove)} notizie nuove, {len(dati['notizie'])} in pagina.",
             "default", pagina, "white_check_mark")
+        stato["ultimaNotifica"] = f"{esito} — notifica di prova"
+
+    salva(FILE_DATI, dati)
+    salva(FILE_VISTI, {"chiavi": sorted(visti)[-MAX_VISTI:]})
 
     print(f"[esito] {len(nuove)} notizie nuove, semaforo «{semaforo}», "
           f"{len(dati['notizie'])} in pagina.")

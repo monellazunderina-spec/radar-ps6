@@ -196,7 +196,9 @@ details.fold>summary{cursor:pointer;font-weight:600;padding:4px 0}
       <section class="panel" aria-labelledby="srcH">
         <details class="fold">
           <summary id="srcH">Stato delle fonti all'ultimo controllo</summary>
-          <h3 style="margin:12px 0 2px">Pagine dei negozi sorvegliate</h3>
+          <h3 style="margin:12px 0 2px">Notifica</h3>
+          <ul class="srcs" id="notifica"></ul>
+          <h3 style="margin:14px 0 2px">Pagine dei negozi sorvegliate</h3>
           <ul class="srcs" id="sentinelle"></ul>
           <h3 style="margin:14px 0 2px">Feed di notizie</h3>
           <ul class="srcs" id="fonti"></ul>
@@ -329,7 +331,7 @@ function renderShops() {
   $('shops').innerHTML = shops().map(x => '<li><b>' + esc(x.nome) + '</b><span>' + esc(x.stato || '') + '</span>' + (okUrl(x.url) ? '<a class="btn" href="' + esc(okUrl(x.url)) + '" target="_blank" rel="noopener">Apri</a>' : '') + '</li>').join('');
 }
 function riga(x) {
-  const bad = /da controllare|non raggiungibile|troppo lenta|nessuna voce/i.test(x.stato || '');
+  const bad = /da controllare|non raggiungibile|troppo lenta|nessuna voce|non partita|rifiutata|non è impostato/i.test(x.stato || '');
   const hit = !!x.trovato || /compare/i.test(x.stato || '');
   return '<li class="' + (hit ? 'hit' : bad ? 'bad' : '') + '"><b>' + esc(x.nome) + '</b><span>' + esc(x.stato || '—') + '</span></li>';
 }
@@ -338,6 +340,11 @@ function renderFonti() {
   const fo = Array.isArray(S.stato?.fonti) ? S.stato.fonti : [];
   $('sentinelle').innerHTML = se.map(riga).join('') || '<li><span>Nessun dato.</span></li>';
   $('fonti').innerHTML = fo.map(riga).join('') || '<li><span>Nessun dato.</span></li>';
+  const un = S.stato?.ultimaNotifica;
+  $('notifica').innerHTML = un
+    ? riga({ nome: 'Ultimo avviso sul telefono', stato: un,
+             trovato: /^inviata/i.test(un) })
+    : '<li><span>Nessun dato.</span></li>';
 }
 function renderAll() { renderTop(); renderSignal(); renderRoute(); renderFacts(); renderNews(); renderPlan(); renderShops(); renderFonti(); }
 
