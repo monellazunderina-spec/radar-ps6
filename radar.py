@@ -119,7 +119,14 @@ DOMINI_SERI = ("bloomberg.com", "reuters.com", "nikkei.com", "ft.com", "wsj.com"
                "gamesindustry.biz", "ign.com", "gamespot.com", "pushsquare.com",
                "trendforce.com", "notebookcheck.net", "engadget.com", "polygon.com",
                "kotaku.com", "gematsu.com", "ilsole24ore.com", "corriere.it", "repubblica.it",
-               "ansa.it", "wired.it", "dealabs.com", "insider-gaming.com")
+               "ansa.it", "wired.it", "dealabs.com", "insider-gaming.com",
+               # aggiunti dopo il primo controllo vero, visti tra i risultati
+               "extremetech.com", "wccftech.com", "screenrant.com", "techzilla.it",
+               "gamingpark.it", "videogamer.com", "tweaktown.com", "guru3d.com",
+               "pcgamer.com", "vg247.com", "gamesradar.com", "digitaltrends.com",
+               "tomshardware.com", "overclock3d.net", "gamereactor.it", "igizmo.it",
+               "ilfattoquotidiano.it", "lastampa.it", "sole24ore.com", "androidworld.it",
+               "gamesource.it", "gamesvillage.it", "ps5brasil.com", "videogiochi.com")
 
 # Siti che tirano solo clic: le loro notizie restano fuori.
 DOMINI_NO = ("msn.com", "news.google.com/topics", "youtube.com", "facebook.com", "x.com",
@@ -164,10 +171,13 @@ FONTI = [
      "url": "https://www.videogameschronicle.com/feed/", "solo_se_pertinente": True},
     {"nome": "Multiplayer.it", "tema": "ps6",
      "url": "https://multiplayer.it/feed/rss/news/", "solo_se_pertinente": True},
-    {"nome": "Eurogamer.it", "tema": "ps6",
-     "url": "https://www.eurogamer.it/feed", "solo_se_pertinente": True},
-    {"nome": "TrendForce", "tema": "chip",
-     "url": "https://www.trendforce.com/presscenter/rss", "solo_se_pertinente": True},
+    # Eurogamer.it e TrendForce avevano feed diretti che non rispondevano
+    # (nessuna voce e 404 al primo controllo vero): li prendo da Google News.
+    {"nome": "TrendForce (via Google News)", "tema": "chip",
+     "url": gnews('site:trendforce.com (DRAM OR NAND OR memory) when:7d', "en")},
+    {"nome": "Eurogamer e Multiplayer (via Google News)", "tema": "ps6",
+     "url": gnews('(site:eurogamer.it OR site:multiplayer.it OR site:spaziogames.it) '
+                  '("PS6" OR "PlayStation 6") when:7d', "it")},
 ]
 
 # Pagine sorvegliate: si guarda se compare la PS6 dove si compra.
@@ -179,12 +189,10 @@ SENTINELLE = [
      "controllo": "playstation", "cerca": P_PS6},
     {"nome": "Amazon.it", "url": "https://www.amazon.it/s?k=playstation+6",
      "controllo": "playstation", "cerca": ("playstation 6", "ps6")},
-    {"nome": "MediaWorld", "url": "https://www.mediaworld.it/it/search.html?query=playstation%206",
-     "controllo": "playstation", "cerca": ("playstation 6", "ps6")},
-    {"nome": "GameStop", "url": "https://www.gamestop.it/SearchResult/Index?q=playstation%206",
-     "controllo": "playstation", "cerca": ("playstation 6", "ps6")},
-    {"nome": "Unieuro", "url": "https://www.unieuro.it/online/search?q=playstation+6",
-     "controllo": "playstation", "cerca": ("playstation 6", "ps6")},
+    # MediaWorld (403), GameStop (irraggiungibile) e Unieuro (pagina diversa) bloccano
+    # i programmi automatici: al primo controllo erano tutti e tre rossi. Tolti, perche'
+    # tre righe sempre rosse insegnano solo a non guardare piu' il pannello. Per quei
+    # negozi vale l'email «Avvisami», che arriva da loro e non dipende da qui.
 ]
 
 FASI = ["Voci", "Annunciata", "Data e prezzo", "Preordini", "Al lancio"]
@@ -229,6 +237,29 @@ def pulisci(s, taglia=0):
 def dominio(url):
     m = re.match(r"https?://([^/]+)", str(url or ""))
     return (m.group(1).lower().removeprefix("www.") if m else "")
+
+
+def radice(dominio_intero):
+    """«videogameschronicle.com» -> «videogameschronicle»."""
+    return dominio_intero.split(".")[0]
+
+
+def in_elenco(dom, nome, elenco):
+    """Vero se il dominio o il NOME dell'editore corrispondono a un sito dell'elenco.
+
+    Il nome serve perche' Google News a volte da' solo quello: «Everyeye» deve
+    valere quanto «everyeye.it», altrimenti una fonte seria passa per sconosciuta.
+    """
+    if dom and any(d in dom for d in elenco):
+        return True
+    n = re.sub(r"[^a-z0-9]", "", piatto(nome))
+    if len(n) < 4:
+        return False
+    for d in elenco:
+        r = radice(d)
+        if len(r) >= 4 and (n == r or (len(n) > 5 and n in r) or (len(r) > 5 and r in n)):
+            return True
+    return False
 
 
 def chiave_url(url):
@@ -303,10 +334,17 @@ def notizia_da_voce(voce, fonte):
         return None
 
     # Google News scrive «Titolo - Editore» e mette l'editore anche a parte.
-    editore = ""
+    editore, dom_editore = "", ""
     src = voce.get("source")
     if isinstance(src, dict):
         editore = pulisci(src.get("title"))
+        # ATTENZIONE: con Google News il link e' un rimando di news.google.com.
+        # Il sito vero sta qui dentro. Senza questa riga ogni notizia risulterebbe
+        # pubblicata da «news.google.com», nessuna fonte sarebbe riconosciuta come
+        # seria e nessuna notifica partirebbe mai.
+        dom_editore = dominio(src.get("href") or src.get("url") or "")
+        if dom_editore in ("news.google.com", "google.com"):
+            dom_editore = ""
     if editore and titolo.endswith(" - " + editore):
         titolo = titolo[: -len(" - " + editore)].strip()
     elif " - " in titolo and not editore:
@@ -322,7 +360,7 @@ def notizia_da_voce(voce, fonte):
         "titolo": titolo,
         "url": url,
         "fonte": editore or fonte.get("nome", dominio(url)) or dominio(url),
-        "dominio": dominio(editore and url or url),
+        "dominio": dom_editore or dominio(url),
         "riassunto": riassunto,
         "data": data_di(voce),
         "trovata": iso(),
@@ -335,7 +373,7 @@ def pertinente(n):
     """Tiene fuori il rumore, senza farsi scappare il pesce grosso."""
     testo = n["titolo"] + " " + n["riassunto"]
     dom = n.get("dominio") or dominio(n["url"])
-    ufficiale = n.get("ufficiale_per_dominio") or any(d in dom for d in DOMINI_UFFICIALI)
+    ufficiale = n.get("ufficiale_per_dominio") or in_elenco(dom, n["fonte"], DOMINI_UFFICIALI)
 
     # dice «PS6» o «PlayStation 6»: passa sempre
     if contiene(testo, P_PS6):
@@ -358,8 +396,8 @@ def classifica(n):
     """Decide attendibilita' e importanza. Nessuna IA: solo le regole qui sopra."""
     testo = n["titolo"] + " " + n["riassunto"]
     dom = n.get("dominio") or dominio(n["url"])
-    ufficiale_sony = n.get("ufficiale_per_dominio") or any(d in dom for d in DOMINI_UFFICIALI)
-    serio = ufficiale_sony or any(d in dom for d in DOMINI_SERI)
+    ufficiale_sony = n.get("ufficiale_per_dominio") or in_elenco(dom, n["fonte"], DOMINI_UFFICIALI)
+    serio = ufficiale_sony or in_elenco(dom, n["fonte"], DOMINI_SERI)
 
     # tema
     if contiene(testo, P_PRE):
@@ -603,7 +641,7 @@ def main():
             fonti_stato.append({"nome": fonte["nome"], "stato": "non raggiungibile: " + errore})
             print(f"[fonte] {fonte['nome']}: FERMA ({errore})")
             continue
-        aggiunte = 0
+        aggiunte, scartate = 0, 0
         for voce in voci[:60]:
             n = notizia_da_voce(voce, fonte)
             if not n:
@@ -616,18 +654,27 @@ def main():
             if k in visti:
                 continue
             tok = parole_chiave(n["titolo"])
-            if any(somiglianza(tok, t) >= 0.62 for t in titoli_recenti):
+            if any(somiglianza(tok, t) >= 0.55 for t in titoli_recenti):
                 visti.add(k)
                 continue
             classifica(n)
+            # Dopo il primo controllo vero: «bassa» ormai vuol dire «sito che non
+            # conosciamo», e sono quasi sempre aggregatori che riscrivono notizie
+            # altrui. Riempivano la pagina di nulla, quindi restano fuori. Fanno
+            # eccezione i preordini: li' conta la velocita', non chi lo scrive.
+            if n["importanza"] == "bassa" and not contiene(n["titolo"] + " " + n["riassunto"], P_PRE):
+                visti.add(k)
+                scartate += 1
+                continue
             n.pop("solo_se_pertinente", None)
             visti.add(k)
             titoli_recenti.append(tok)
             nuove.append(n)
             aggiunte += 1
-        fonti_stato.append({"nome": fonte["nome"],
-                            "stato": f"{len(voci)} voci, {aggiunte} nuove" if voci else "nessuna voce"})
-        print(f"[fonte] {fonte['nome']}: {len(voci)} voci, {aggiunte} nuove")
+        riga = (f"{len(voci)} voci, {aggiunte} nuove"
+                + (f", {scartate} da siti sconosciuti" if scartate else "")) if voci else "nessuna voce"
+        fonti_stato.append({"nome": fonte["nome"], "stato": riga})
+        print(f"[fonte] {fonte['nome']}: {riga}")
 
     sentinelle = guarda_sentinelle()
     for s in sentinelle:
@@ -676,6 +723,16 @@ def main():
         manda_notifica(titolo, corpo, prio, click or pagina, tag)
     else:
         print("[esito] Nessuna novita' importante: niente notifica.")
+
+    # Notifica di prova: serve solo a controllare che il telefono suoni ancora.
+    # Si accende dal pulsante «Run workflow», spuntando la casella.
+    if (os.environ.get("PROVA") or "").strip().lower() in ("1", "true", "si", "yes", "on"):
+        manda_notifica(
+            "PS6: prova riuscita",
+            "Se leggi questo, le notifiche funzionano.\n"
+            f"Controllo delle {stato['ultimoControllo'][11:16]}: "
+            f"{len(nuove)} notizie nuove, {len(dati['notizie'])} in pagina.",
+            "default", pagina, "white_check_mark")
 
     print(f"[esito] {len(nuove)} notizie nuove, semaforo «{semaforo}», "
           f"{len(dati['notizie'])} in pagina.")

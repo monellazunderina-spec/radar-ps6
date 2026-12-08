@@ -12,6 +12,11 @@ on:
   schedule:
     - cron: '7,37 * * * *'
   workflow_dispatch:
+    inputs:
+      prova:
+        description: "Manda anche una notifica di prova (per controllare che il telefono suoni)"
+        type: boolean
+        default: false
 
 # Un controllo alla volta: se il precedente e' ancora in corso, questo aspetta.
 concurrency:
@@ -43,6 +48,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           OGNI_MINUTI: '30'
+          PROVA: ${{ inputs.prova }}
         run: python radar.py
 
       - name: Salva i dati aggiornati
