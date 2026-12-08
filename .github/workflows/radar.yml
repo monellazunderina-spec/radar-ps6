@@ -1,0 +1,63 @@
+name: Radar PS6
+
+# Quando parte il controllo.
+#  - schedule: due volte all'ora, ai minuti 7 e 37. Sono minuti "dispari" di proposito:
+#    allo scoccare dell'ora GitHub e' intasato e i controlli partono in ritardo.
+#  - workflow_dispatch: il pulsante "Run workflow", per lanciarlo a mano.
+#
+# QUANDO SI AVVICINANO I PREORDINI, metti il controllo ogni 10 minuti:
+# sostituisci la riga del cron con     - cron: '*/10 * * * *'
+# e in OGNI_MINUTI (sotto) scrivi 10.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+# Un controllo alla volta: se il precedente e' ancora in corso, questo aspetta.
+concurrency:
+  group: radar-ps6
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Versioni volutamente collaudate: se GitHub ti segnala che sono vecchie,
+      # puoi alzare i numeri (checkout@v5, setup-python@v6) senza altre modifiche.
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Prepara Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installa quello che serve
+        run: pip install --disable-pip-version-check -r requirements.txt
+
+      - name: Controlla le novita'
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          OGNI_MINUTI: '30'
+        run: python radar.py
+
+      - name: Salva i dati aggiornati
+        run: |
+          if [ -z "$(git status --porcelain docs/dati.json visti.json)" ]; then
+            echo "Niente di nuovo da salvare."
+            exit 0
+          fi
+          git config user.name  "Radar PS6"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/dati.json visti.json
+          git commit -m "Radar PS6: controllo del $(TZ=Europe/Rome date '+%d/%m/%Y %H:%M')"
+          # Se nel frattempo e' arrivato un altro commit, riallinea e riprova.
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase --autostash && sleep 3
+          done
+          echo "Non sono riuscito a salvare: ci riprovo al prossimo controllo."

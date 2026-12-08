@@ -1,0 +1,19 @@
+{
+  "name": "Radar PS6",
+  "short_name": "Radar PS6",
+  "description": "Novità su PS6, caro chip e preordini, con avviso quando è il momento di preordinare.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "radar-ps6",
+  "display": "standalone",
+  "background_color": "#16191c",
+  "theme_color": "#16191c",
+  "categories": ["news", "shopping", "utilities"],
+  "icons": [
+    { "src": "icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icona-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

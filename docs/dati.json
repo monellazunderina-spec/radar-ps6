@@ -1,0 +1,216 @@
+{
+ "stato": {
+  "fase": 1,
+  "preordine": "non-ancora",
+  "cosaFare": "Non c'è ancora niente da preordinare: Sony non ha annunciato PS6, né data né prezzo. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
+  "novita": "Primo controllo: nessun annuncio ufficiale di PS6.",
+  "ultimoControllo": "2026-12-07T20:35:00+01:00",
+  "ogniMinuti": 30,
+  "fatti": [
+   {
+    "k": "Presentazione",
+    "v": "Non annunciata. Voce: inizio marzo 2027.",
+    "tag": "indiscrezione",
+    "fonte": "ComicBook (insider «Mille A»)",
+    "data": "2026-10-31",
+    "url": "https://comicbook.com/gaming/news/ps6-playstation-6-sony-console-reveal-date/"
+   },
+   {
+    "k": "Uscita",
+    "v": "Non annunciata. Voci: fine 2027, oppure 2028–2029 se il caro RAM continua.",
+    "tag": "indiscrezione",
+    "fonte": "Bloomberg, via TechRadar",
+    "data": "2026-02-17",
+    "url": "https://www.techradar.com/gaming/sony-could-be-forced-to-delay-the-ps6-to-2029-due-to-the-rising-cost-of-ram-as-nintendo-reportedly-considers-increasing-the-cost-of-the-switch-2"
+   },
+   {
+    "k": "Prezzo",
+    "v": "Non annunciato. Stime da circa 850 $ fino a oltre 1.000 $: le sole memorie costerebbero più di 680 $.",
+    "tag": "indiscrezione",
+    "fonte": "TuttoTech (KeplerL2)",
+    "data": "2026-10-18",
+    "url": "https://www.tuttotech.net/news/2026/10/18/ps6-ram-storage-costi-prezzo-rumor.html"
+   },
+   {
+    "k": "Caro chip",
+    "v": "Sony ha già le memorie per l'anno da aprile 2027. La RAM resterà cara per tutto il 2027 e dovrebbe calare dal 2028.",
+    "tag": "ufficiale",
+    "fonte": "Sony (5 nov) e TrendForce (27 nov)",
+    "data": "2026-11-27",
+    "url": "https://godisageek.com/2026/11/sony-memory-supply-ps6-investment-2027/"
+   },
+   {
+    "k": "PS5 oggi",
+    "v": "649,99 € (Digital 599,99 €, Pro 899,99 €) dopo l'aumento del 2 aprile 2026.",
+    "tag": "ufficiale",
+    "fonte": "Punto Informatico",
+    "data": "2026-03-27",
+    "url": "https://www.punto-informatico.it/ps5-aumenta-100-euro-come-cambiano-prezzi-ufficiali-sony/"
+   }
+  ],
+  "date": [
+   {
+    "quando": "Inizio marzo 2027",
+    "cosa": "Presentazione di PS6",
+    "confermata": false
+   },
+   {
+    "quando": "Da aprile 2027",
+    "cosa": "Sony investe sulla nuova console",
+    "confermata": true
+   },
+   {
+    "quando": "Fine 2027 o 2028",
+    "cosa": "Uscita",
+    "confermata": false
+   }
+  ],
+  "negozi": [
+   {
+    "nome": "PlayStation Direct",
+    "url": "https://direct.playstation.com/it-it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "Amazon.it",
+    "url": "https://www.amazon.it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "MediaWorld",
+    "url": "https://www.mediaworld.it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "Unieuro",
+    "url": "https://www.unieuro.it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "GameStop",
+    "url": "https://www.gamestop.it/",
+    "stato": "Nessun preordine"
+   },
+   {
+    "nome": "Euronics",
+    "url": "https://www.euronics.it/",
+    "stato": "Nessun preordine"
+   }
+  ],
+  "fonti": [],
+  "sentinelle": []
+ },
+ "notizie": [
+  {
+   "titolo": "PS6: ancora nessuna data né prezzo ufficiale",
+   "riassunto": "Sony non ha confermato nome, data, prezzo o specifiche. Si parla di una presentazione a marzo 2027 e di un'uscita a fine 2027 o nel 2028; il caro RAM pesa su prezzo e tempi.",
+   "url": "https://www.gamingbible.com/news/platform/playstation/ps6-guide-date-price-specification-507376-20261130",
+   "fonte": "GamingBible",
+   "data": "2026-11-30",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "bassa"
+  },
+  {
+   "titolo": "TrendForce: la RAM resterà cara per tutto il 2027, cali dal 2028",
+   "riassunto": "Gli aumenti dei prezzi DRAM rallenteranno nel corso del 2027: i prezzi potrebbero fermarsi nella seconda metà dell'anno e scendere dall'inizio del 2028.",
+   "url": "https://trendforce.com/presscenter/news/20261127-13327.html",
+   "fonte": "TrendForce",
+   "data": "2026-11-27",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "analisi",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Sony: la nuova console è nei tempi, memorie già assicurate per il 2027",
+   "riassunto": "Ai risultati del 5 novembre Sony ha detto che lo sviluppo della prossima console procede secondo i piani e che ha già fissato con i fornitori le memorie per l'anno da aprile 2027. Prezzo, specifiche e periodo di uscita li comunicherà più avanti.",
+   "url": "https://godisageek.com/2026/11/sony-memory-supply-ps6-investment-2027/",
+   "fonte": "God is a Geek",
+   "data": "2026-11-05",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "alta"
+  },
+  {
+   "titolo": "Insider: presentazione di PS6 prevista a inizio marzo 2027",
+   "riassunto": "Secondo l'insider «Mille A», il piano attuale di Sony punta a mostrare PS6 nelle prime due settimane di marzo 2027. Le date possono cambiare e Sony non ha confermato.",
+   "url": "https://comicbook.com/gaming/news/ps6-playstation-6-sony-console-reveal-date/",
+   "fonte": "ComicBook",
+   "data": "2026-10-31",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Rumor: le sole memorie di PS6 costerebbero oltre 680 dollari",
+   "riassunto": "Il leaker KeplerL2 stima più di 680 $ tra RAM (30 GB di GDDR7) e SSD, senza contare processore e resto della console. Per questo si parla di un prezzo vicino o sopra i 1.000 $.",
+   "url": "https://www.tuttotech.net/news/2026/10/18/ps6-ram-storage-costi-prezzo-rumor.html",
+   "fonte": "TuttoTech",
+   "data": "2026-10-18",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Totoki: memorie «molto care» fino a marzo 2028",
+   "riassunto": "In un'intervista al Wall Street Journal il capo di Sony ha detto che i prezzi delle memorie resteranno molto alti per tutto l'anno fiscale 2027 e che le forniture erano assicurate solo fino a fine 2026.",
+   "url": "https://servola.de/journal/sony-still-has-no-ps6-launch-date-blames-memory-prices/",
+   "fonte": "Servola (dal Wall Street Journal)",
+   "data": "2026-08-19",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "ufficiale",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Sony: «non venderemo console in forte perdita»",
+   "riassunto": "Agli investitori Sony ha detto che, in linea di principio, non vuole vendere hardware subendo perdite significative. Con i costi delle memorie in salita, il prezzo di PS6 rischia di essere alto.",
+   "url": "https://multiplayer.it/notizie/ps6-non-verra-venduta-in-perdita-significativa-dice-sony-confermando-le-paure-sul-prezzo-alto.html",
+   "fonte": "Multiplayer.it",
+   "data": "2026-06-29",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Totoki: data e prezzo della nuova console non ancora decisi",
+   "riassunto": "Hiroki Totoki, a capo di Sony, ha detto agli investitori che non è ancora deciso quando lanciare la nuova console né a che prezzo, e che la crisi delle memorie durerà almeno fino all'anno fiscale 2027.",
+   "url": "https://www.smartworld.it/news/ps6-data-uscita-prezzo-incerto-sony.html",
+   "fonte": "SmartWorld",
+   "data": "2026-05-09",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "alta"
+  },
+  {
+   "titolo": "PS5 costa 100 € in più in Italia dal 2 aprile 2026",
+   "riassunto": "PS5 passa a 649,99 €, la Digital a 599,99 €, la Pro a 899,99 € e PlayStation Portal a 249,99 €. È il segno di quanto i costi dei componenti pesano anche sulla prossima console.",
+   "url": "https://www.punto-informatico.it/ps5-aumenta-100-euro-come-cambiano-prezzi-ufficiali-sony/",
+   "fonte": "Punto Informatico",
+   "data": "2026-03-27",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "chip",
+   "tag": "ufficiale",
+   "importanza": "media"
+  },
+  {
+   "titolo": "Bloomberg: Sony valuta di rinviare PS6 al 2028 o 2029 per il caro RAM",
+   "riassunto": "Secondo fonti anonime di Bloomberg, la carenza di memorie causata dall'IA potrebbe spingere Sony a far uscire PS6 nel 2028 o perfino nel 2029, il distacco più lungo di sempre da PS5.",
+   "url": "https://www.techradar.com/gaming/sony-could-be-forced-to-delay-the-ps6-to-2029-due-to-the-rising-cost-of-ram-as-nintendo-reportedly-considers-increasing-the-cost-of-the-switch-2",
+   "fonte": "TechRadar (da Bloomberg)",
+   "data": "2026-02-17",
+   "trovata": "2026-12-07T17:30:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "alta"
+  }
+ ],
+ "generato": "2026-12-07T21:45:00+01:00"
+}
