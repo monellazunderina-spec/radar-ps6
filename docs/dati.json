@@ -4,7 +4,7 @@
   "preordine": "preparati",
   "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
   "novita": "PS6 potrebbe cambiare grafica in base al tuo sguardo",
-  "ultimoControllo": "2026-12-09T08:26:29+01:00",
+  "ultimoControllo": "2026-12-09T12:03:04+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "PS6 disponibile: controlla"
+    "stato": "da controllare (risposta 503)"
    },
    {
     "nome": "MediaWorld",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "44 voci, 0 nuove"
+    "stato": "43 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "37 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -161,15 +161,15 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "PS6 compare nella pagina",
-    "trovato": true
+    "stato": "da controllare (risposta 503)",
+    "trovato": false
    }
   ],
   "confermeNegozi": {
    "PlayStation Direct": 0,
-   "Amazon.it": 1
+   "Amazon.it": 0
   },
-  "ultimaNotifica": "inviata — notifica di prova"
+  "ultimaNotifica": "nessuna: niente di importante da dire"
  },
  "notizie": [
   {
@@ -338,7 +338,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-09T08:26:29+01:00",
+ "generato": "2026-12-09T12:03:04+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
