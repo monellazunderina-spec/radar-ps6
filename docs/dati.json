@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS6 potrebbe cambiare grafica in base al tuo sguardo",
-  "ultimoControllo": "2026-12-09T00:43:59+01:00",
+  "ultimoControllo": "2026-12-09T01:00:21+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,7 +100,7 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "17 voci, 1 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
@@ -169,7 +169,7 @@
    "PlayStation Direct": 0,
    "Amazon.it": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6 potrebbe cambiare grafica in base al tuo sguardo»"
+  "ultimaNotifica": "nessuna: niente di importante da dire"
  },
  "notizie": [
   {
@@ -338,7 +338,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-09T00:43:59+01:00",
+ "generato": "2026-12-09T01:00:21+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
