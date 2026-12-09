@@ -4,7 +4,7 @@
   "preordine": "preparati",
   "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
   "novita": "PS6 potrebbe cambiare grafica in base al tuo sguardo",
-  "ultimoControllo": "2026-12-09T12:03:04+01:00",
+  "ultimoControllo": "2026-12-09T12:54:33+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "43 voci, 0 nuove"
+    "stato": "44 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -338,7 +338,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-09T12:03:04+01:00",
+ "generato": "2026-12-09T12:54:33+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
