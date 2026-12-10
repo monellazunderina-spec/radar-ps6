@@ -4,7 +4,7 @@
   "preordine": "preparati",
   "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
   "novita": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",
-  "ultimoControllo": "2026-12-10T02:26:24+01:00",
+  "ultimoControllo": "2026-12-10T04:32:12+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "PS6 disponibile: controlla"
+    "stato": "da controllare (pagina diversa dal previsto)"
    },
    {
     "nome": "MediaWorld",
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "15 voci, 1 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "37 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "37 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "28 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "64 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -161,15 +161,15 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "PS6 compare nella pagina",
-    "trovato": true
+    "stato": "da controllare (pagina diversa dal previsto)",
+    "trovato": false
    }
   ],
   "confermeNegozi": {
    "PlayStation Direct": 0,
-   "Amazon.it": 1
+   "Amazon.it": 0
   },
-  "ultimaNotifica": "inviata — «PS6: controlla i negozi»"
+  "ultimaNotifica": "nessuna: niente di importante da dire"
  },
  "notizie": [
   {
@@ -349,7 +349,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-10T02:26:24+01:00",
+ "generato": "2026-12-10T04:32:12+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
