@@ -3,8 +3,8 @@
   "fase": 2,
   "preordine": "preparati",
   "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
-  "novita": "PS6 potrebbe cambiare grafica in base al tuo sguardo",
-  "ultimoControllo": "2026-12-09T12:54:33+01:00",
+  "novita": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",
+  "ultimoControllo": "2026-12-10T02:26:24+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "da controllare (risposta 503)"
+    "stato": "PS6 disponibile: controlla"
    },
    {
     "nome": "MediaWorld",
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "15 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "44 voci, 0 nuove"
+    "stato": "37 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "63 voci, 0 nuove"
+    "stato": "64 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -161,17 +161,28 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "da controllare (risposta 503)",
-    "trovato": false
+    "stato": "PS6 compare nella pagina",
+    "trovato": true
    }
   ],
   "confermeNegozi": {
    "PlayStation Direct": 0,
-   "Amazon.it": 0
+   "Amazon.it": 1
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire"
+  "ultimaNotifica": "inviata — «PS6: controlla i negozi»"
  },
  "notizie": [
+  {
+   "titolo": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2NMNGN6bDBaeTY0LTFrV19NSVBVVE9HWTh3Z21yNmFzNmFFeVp3cTJNd2FZRDNLWDFRT21rVU1IQVZGOEFtX2lNQU5pWDFHdllmaE9nMTl4STJXdEJBX0xIYUc1Y1EwT0p3cl9EamFrRnJUXzRWMnJraWxoTEJNN0ZLTXZZbHVDTUIydnBwc3haUFN5a0s1cThxRDdTVlRr?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare Everyeye.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-10T02:26:15+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media"
+  },
   {
    "titolo": "PS6 potrebbe cambiare grafica in base al tuo sguardo",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemNDd0ljR0J1NzZNR1VkWDBTTWJOYVU5Z1kxc0hTZ0JZRXlWQVM1R0RBN2dnd3hOdWp2Qm1hWEJEM1dubk1TLUsxdWlpUXo2OUtQa0hOaTMtWmZyMGJmMmJkOWdJZldsU2NMa3loVXM2WUQzczZXbGJvbjRyMXdWWFF4OUtEMUR0MGRkbDNEZFJnT19Qc3hUcnNZX0xzMXg0RjZCa0lIa2RjeWZmYmFXWjI3aHY?oc=5",
@@ -338,7 +349,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-09T12:54:33+01:00",
+ "generato": "2026-12-10T02:26:24+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
