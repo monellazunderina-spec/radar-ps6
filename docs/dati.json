@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi",
-  "ultimoControllo": "2026-12-11T10:18:28+01:00",
+  "ultimoControllo": "2026-12-11T10:46:09+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,7 +100,7 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -152,7 +152,7 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "50 voci, 0 nuove"
+    "stato": "51 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 6 nuove, 8 da siti sconosciuti"
+    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -192,7 +192,14 @@
    "PlayStation Direct": 0
   },
   "riassuntoEsito": "il primo partirà stasera dopo le 18:30",
-  "saldiAvvisati": {}
+  "saldiAvvisati": {},
+  "origine": "verifica Claude",
+  "registro": [
+   {
+    "quando": "2026-12-11T10:46:09+01:00",
+    "origine": "verifica Claude"
+   }
+  ]
  },
  "notizie": [
   {
@@ -912,7 +919,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-11T10:18:28+01:00",
+ "generato": "2026-12-11T10:46:09+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
