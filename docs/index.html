@@ -196,7 +196,9 @@ details.fold>summary{cursor:pointer;font-weight:600;padding:4px 0}
       <section class="panel" aria-labelledby="srcH">
         <details class="fold">
           <summary id="srcH">Stato delle fonti all'ultimo controllo</summary>
-          <h3 style="margin:12px 0 2px">Notifiche</h3>
+          <h3 style="margin:12px 0 2px">Controlli</h3>
+          <ul class="srcs" id="controlli"></ul>
+          <h3 style="margin:14px 0 2px">Notifiche</h3>
           <ul class="srcs" id="notifica"></ul>
           <h3 style="margin:14px 0 2px">Pagine dei negozi sorvegliate</h3>
           <ul class="srcs" id="sentinelle"></ul>
@@ -274,11 +276,27 @@ function when(s) {
 const shops = () => (Array.isArray(S.stato?.negozi) && S.stato.negozi.length ? S.stato.negozi : SHOPS);
 const note = m => { $('note').textContent = m; $('note').hidden = !m; };
 
+// Quanti controlli ci sono stati davvero nelle ultime 24 ore, e chi li ha fatti
+// partire. Prima la pagina scriveva «controllo automatico ogni 30 minuti», che era
+// un'intenzione, non un fatto: in realta' GitHub ne faceva 3 o 4 al giorno.
+const DA_CHI = { 'sveglia': 'dalla sveglia', 'orario GitHub': "dall'orario di GitHub", 'a mano': 'a mano', 'locale': 'di prova' };
+function ultime24() {
+  const reg = Array.isArray(S.stato?.registro) ? S.stato.registro : [];
+  const da = Date.now() - 24 * 3600e3;
+  const per = {};
+  let tot = 0;
+  for (const r of reg) {
+    const t = Date.parse(r && r.quando);
+    if (!isNaN(t) && t >= da) { tot++; per[r.origine] = (per[r.origine] || 0) + 1; }
+  }
+  return { tot, per };
+}
 function renderTop() {
   const s = S.stato;
-  const m = Number(s?.ogniMinuti) || 0;
-  const every = m ? ' · controllo automatico ogni ' + (m >= 60 ? (m / 60 === 1 ? 'ora' : (m / 60) + ' ore') : m + ' minuti') : '';
-  $('check').innerHTML = s && s.ultimoControllo ? 'Ultimo controllo ' + esc(when(s.ultimoControllo)) + every : (S.loaded ? 'Nessun controllo ancora' : 'Caricamento…');
+  const u = ultime24();
+  const chi = s?.origine && DA_CHI[s.origine] ? ' (' + DA_CHI[s.origine] + ')' : '';
+  const conta = u.tot ? ' · ' + u.tot + (u.tot === 1 ? ' controllo' : ' controlli') + ' nelle ultime 24 ore' : '';
+  $('check').innerHTML = s && s.ultimoControllo ? 'Ultimo controllo ' + esc(when(s.ultimoControllo)) + esc(chi) + esc(conta) : (S.loaded ? 'Nessun controllo ancora' : 'Caricamento…');
   const b = $('nowBtn');
   if (S.repo) { b.href = S.repo + '/actions/workflows/radar.yml'; b.hidden = false; }
 }
@@ -348,6 +366,16 @@ function renderFonti() {
     (un ? riga({ nome: 'Ultimo avviso subito', stato: un, trovato: /^inviata/i.test(un) }) : '')
     + (ri ? riga({ nome: 'Riassunto della sera', stato: ri, trovato: /^inviato/i.test(ri) }) : '')
     || '<li><span>Nessun dato.</span></li>';
+  // con la sveglia accesa sono circa 48 al giorno: sotto i 24 qualcosa non va
+  const u = ultime24();
+  const dett = Object.entries(u.per).sort((a, b) => b[1] - a[1])
+    .map(([k, v]) => v + ' ' + (DA_CHI[k] || k)).join(', ');
+  $('controlli').innerHTML = riga({
+    nome: 'Ultime 24 ore',
+    stato: u.tot ? u.tot + ' controlli' + (dett ? ': ' + dett : '') + (u.tot < 24 ? ' — da controllare: con la sveglia accesa sono circa 48' : '')
+                 : 'nessun dato ancora',
+    trovato: u.tot >= 40
+  });
 }
 function renderAll() { renderTop(); renderSignal(); renderRoute(); renderFacts(); renderNews(); renderPlan(); renderShops(); renderFonti(); }
 

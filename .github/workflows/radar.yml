@@ -1,5 +1,13 @@
 name: Radar PS6
 
+# Il nome di ogni lancio nello storico di GitHub dice CHI l'ha fatto partire:
+#   «orario GitHub»  lo scheduler di GitHub (il cron qui sotto)
+#   «sveglia»        la sveglia esterna di Google Apps Script
+#   «a mano»         il pulsante «Run workflow»
+# Senza, la sveglia e il pulsante risultavano identici: stesso evento, stesso utente.
+run-name: >-
+  Radar PS6 · ${{ github.event_name == 'schedule' && 'orario GitHub' || inputs.origine || 'a mano' }}
+
 # Quando parte il controllo.
 #  - schedule: due volte all'ora, ai minuti 7 e 37. Sono minuti "dispari" di proposito:
 #    allo scoccare dell'ora GitHub e' intasato e i controlli partono in ritardo.
@@ -20,6 +28,10 @@ on:
         description: "Manda anche una notifica di prova (per controllare che il telefono suoni)"
         type: boolean
         default: false
+      origine:
+        description: "Chi lo fa partire (la sveglia di Google scrive «sveglia»)"
+        type: string
+        default: "a mano"
 
 # Un controllo alla volta: se il precedente e' ancora in corso, questo aspetta.
 concurrency:
@@ -52,6 +64,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           OGNI_MINUTI: '30'
           PROVA: ${{ inputs.prova }}
+          ORIGINE: ${{ github.event_name == 'schedule' && 'orario GitHub' || inputs.origine || 'a mano' }}
         run: python radar.py
 
       - name: Salva i dati aggiornati

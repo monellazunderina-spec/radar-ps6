@@ -171,6 +171,15 @@ print()
 controlla("nessuna notizia nuova al secondo passaggio", len(n2) == 0)
 controlla("nessuna notifica al secondo passaggio", len(a2) == 0)
 controlla("le notizie di prima sono ancora in pagina", len(d2["notizie"]) == len(d1["notizie"]))
+reg = d2["stato"].get("registro") or []
+controlla("ogni controllo finisce nel registro (per contare quelli delle ultime 24 ore)",
+          len(reg) >= 2 and reg[-1]["quando"] == d2["stato"]["ultimoControllo"])
+controlla("e il registro dice chi l'ha fatto partire", reg and reg[-1]["origine"] == "locale")
+os.environ["ORIGINE"] = "sveglia"
+d2s, _, _ = giro("GIRO 2s — lo stesso controllo, fatto partire dalla sveglia di Google", {}, ora=alle(10, 30))
+del os.environ["ORIGINE"]
+print()
+controlla("un controllo della sveglia risulta «sveglia»", d2s["stato"].get("origine") == "sveglia")
 
 # ---------------------------------------------------------------- giro 3
 g3 = {U["Google News (preordini, italiano)"]: [

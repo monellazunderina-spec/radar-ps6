@@ -1249,6 +1249,15 @@ def main():
     stato["ultimoControllo"] = iso()
     stato["ogniMinuti"] = int(os.environ.get("OGNI_MINUTI", "30"))
     stato["fonti"] = fonti_stato
+
+    # Chi ha fatto partire questo controllo, e il registro degli ultimi: cosi' la
+    # pagina puo' dire «nelle ultime 24 ore: 47 controlli, 45 dalla sveglia», e si
+    # vede a colpo d'occhio se la sveglia di Google sta lavorando.
+    origine = (os.environ.get("ORIGINE") or "").strip() or "locale"
+    stato["origine"] = origine
+    registro = [r for r in (stato.get("registro") or []) if isinstance(r, dict)]
+    registro.append({"quando": stato["ultimoControllo"], "origine": origine})
+    stato["registro"] = registro[-150:]
     stato["sentinelle"] = sentinelle
     if nuove:
         forte = sorted(nuove, key=lambda n: {"alta": 0, "media": 1, "bassa": 2}[n["importanza"]])[0]
