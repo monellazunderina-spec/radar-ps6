@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi",
-  "ultimoControllo": "2026-12-11T10:46:09+01:00",
+  "novita": "Astro Bot – il gioco entra nel catalogo del PlayStation Plus Extra/Premium di dicembre",
+  "ultimoControllo": "2026-12-11T10:51:32+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "65 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "51 voci, 0 nuove"
+    "stato": "50 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "25 voci, 1 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -193,11 +193,15 @@
   },
   "riassuntoEsito": "il primo partirà stasera dopo le 18:30",
   "saldiAvvisati": {},
-  "origine": "verifica Claude",
+  "origine": "orario GitHub",
   "registro": [
    {
     "quando": "2026-12-11T10:46:09+01:00",
     "origine": "verifica Claude"
+   },
+   {
+    "quando": "2026-12-11T10:51:32+01:00",
+    "origine": "orario GitHub"
    }
   ]
  },
@@ -464,6 +468,18 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Astro Bot – il gioco entra nel catalogo del PlayStation Plus Extra/Premium di dicembre",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnNtYWtVWmFJcGdDSTV0Nlk4RXRzODZ0RGRSeUNCdWtqaUZfU0lEQnM0OEFmYU1lUk9jaktvVHF1Mkc3RnVFblJCcjVpYXBVMlVyY2pPOE96U0tXaTRDeml5NXRwc3JNQ3RCR3NhenRwVWx1Ui1hb29jSDA2NXluRTlHaUVTeFRwamM2MUJRMmNLTk0zMnk2X2hZeEhqcmhCWUNMUjVzSlVDejI2dzVZc3ZVNEExZ2hkR3ZpQmhBVE1NbGs?oc=5",
+   "fonte": "PlayStation Zone",
+   "riassunto": "Astro Bot – il gioco entra nel catalogo del PlayStation Plus Extra/Premium di dicembre PlayStation Zone",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:51:31+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -919,7 +935,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-11T10:46:09+01:00",
+ "generato": "2026-12-11T10:51:32+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
