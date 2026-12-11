@@ -3,8 +3,8 @@
   "fase": 2,
   "preordine": "preparati",
   "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
-  "novita": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",
-  "ultimoControllo": "2026-12-10T19:49:59+01:00",
+  "novita": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+  "ultimoControllo": "2026-12-11T09:27:56+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -74,7 +74,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "da controllare (pagina diversa dal previsto)"
+    "stato": "da controllare (risposta 503)"
    },
    {
     "nome": "MediaWorld",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "38 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "37 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,19 +112,19 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "nessuna voce"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove"
+    "stato": "65 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -132,7 +132,7 @@
    },
    {
     "nome": "PlayStation Blog",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "Video Games Chronicle",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -161,7 +161,7 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "da controllare (pagina diversa dal previsto)",
+    "stato": "da controllare (risposta 503)",
     "trovato": false
    }
   ],
@@ -169,9 +169,20 @@
    "PlayStation Direct": 0,
    "Amazon.it": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire"
+  "ultimaNotifica": "inviata — «PS6: God of War Laufey’s new Story Trailer showcases Faye’s deadly…»"
  },
  "notizie": [
+  {
+   "titolo": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+   "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+   "fonte": "PlayStation Blog",
+   "riassunto": "God of War Laufey’s story trailer debuted at The Game Awards, revealing brand new details about Faye’s adventure through the afterlife of the gods coming to you on May 20, 2027. After awakening unexpectedly in a strange land after her funeral, Laufey (Faye)…",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T09:27:53+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "alta"
+  },
   {
    "titolo": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2NMNGN6bDBaeTY0LTFrV19NSVBVVE9HWTh3Z21yNmFzNmFFeVp3cTJNd2FZRDNLWDFRT21rVU1IQVZGOEFtX2lNQU5pWDFHdllmaE9nMTl4STJXdEJBX0xIYUc1Y1EwT0p3cl9EamFrRnJUXzRWMnJraWxoTEJNN0ZLTXZZbHVDTUIydnBwc3haUFN5a0s1cThxRDdTVlRr?oc=5",
@@ -349,7 +360,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-10T19:49:59+01:00",
+ "generato": "2026-12-11T09:27:56+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
