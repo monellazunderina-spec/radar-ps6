@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack",
-  "ultimoControllo": "2026-12-11T10:09:54+01:00",
+  "novita": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi",
+  "ultimoControllo": "2026-12-11T10:18:28+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "35 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,23 +116,23 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove, 6 da siti sconosciuti"
+    "stato": "65 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "20 voci, 1 nuove, 9 da siti sconosciuti"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 5 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog",
-    "stato": "10 voci, 4 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Video Games Chronicle",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 3 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -152,27 +152,27 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "20 voci, 9 nuove, 4 da siti sconosciuti"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "43 voci, 3 nuove, 14 da siti sconosciuti"
+    "stato": "43 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "8 voci, 3 nuove, 1 da siti sconosciuti"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "51 voci, 10 nuove, 6 da siti sconosciuti"
+    "stato": "50 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "45 voci, 8 nuove, 35 da siti sconosciuti"
+    "stato": "26 voci, 6 nuove, 8 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 1 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata stamattina per sbaglio («previsioni e speculazioni sui giochi gratis di gennaio»): corretto, l'annuncio vero suonerà",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -195,6 +195,18 @@
   "saldiAvvisati": {}
  },
  "notizie": [
+  {
+   "titolo": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamR6cGViZDk4aW9tbVdKNk1sN0FaTjg3SmRtRS1Sa3Z3bWMtckNkWEpUR3dhTnNtYzNuOFFoenFzZkdfTUtCYWlTQnZzTVNCQWpjeDdyS2ExNk5YSzdodmYwR1pBeGYzd1RIVThFYkQ4Z19ZbC1QZnpvSW5EMGExNXVqZmZGTk04ck8wZlN6eGltTFVxM3RVNGZwcHAyWmNvV0Z1UlNGRkNFZkU?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi Multiplayer",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "God of War Laufey: storia e gameplay nello spettacolare trailer dei TGA 2026",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNW11QVdYV0hFRUlSdzRvN2d4ak5PMlVrWlVOLTBHcDUzRjFPejZubXl5dDItcy15R1poalFwczFPdVlMVVdhaVIwc1MxSVRiODNQUTFTamcwTXNfWnoxNHVPWU9YY0laVjZjNzQybUFZT0FIaU1VSGc5LUNxMXdXbFNHS190UlM5aXdjWGRaMkl2QkxkVzRLcGhySkZBZ1NpY1JLcm5Ed1RWcWc?oc=5",
@@ -277,6 +289,18 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Intergalactic: The Heretic Prophet è nelle fasi finali dello sviluppo, nel 2027 arriveranno nuove informazioni",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSVd3LUVQdG5fNmtjeHlWV0ZIeVVOWjZJaDI3aTc4QXRIclBvWDBaQUhDUW1rZ1RYdm1uQ0dCZGo1QUl5cDJSaEtTTUNFS1FaRGRva24zYVZXQkF6dkxNZ3h5REtEQk51UmgyRDlTZkMtMEgzblVjakpxZUJHMVRyelZtbFVpQ1hhNnd1bjh6SVNlQklGbFRwNzVsaG12cjZqeTdzdzlTREhJd2U5T08wUVNqTTQyOTBSOVNaQXB2T2JweDBWYXZNRkNlWHFRVzBNSjl1QVB4aTBGbFBQ?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Intergalactic: The Heretic Prophet è nelle fasi finali dello sviluppo, nel 2027 arriveranno nuove informazioni Multiplayer",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -436,6 +460,42 @@
    "avviso": "sera"
   },
   {
+   "titolo": "Marathon al -64% porta la fantascienza di Bungie a soli 14€",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeEtkSzkwa2Z3bEtDWTVycGMtS0ZDN2loQXFiSzVKTFdfUWpGbGRDb1Uxd0d0QnpzWjZHemhoUkZrYm5XbVl3NzNjWURMRUp1alRTWUlGYk55a1ZyUG5HSHdSanQwOENzMGhBWXpXT2hWT0pwaG44QzJsanA2RkU3TnlnYm5qTzIxZjBMdXI3MERMWE05N3oweEJn?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marathon al -64% porta la fantascienza di Bungie a soli 14€ SpazioGames",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Le tracce olfattive di Marvel's Wolverine sembrano \"scoregge\": Insomniac Games risponde",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMnhScnlQRXhUZ1loTFVFcE9ZaGliNEIzOHNtcHFMMUVWWFJ0cTI3VHRyVGRGUC0wY2RwaWw4ZWIxY1o2Sk1lOVlXLXlVUURWR2ktcUliTWRiMFlNb2FUVmx4bmluVGgxalpETGtpdFNydmRkeWZkemJzRnBSMnpXMEpzZ2tWdldZTEJzSzl1bjJnT2VXNmpwOE00UTMtdjE1eFBIV0RfdHZadVBUeFJpa0lBWQ?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Le tracce olfattive di Marvel's Wolverine sembrano \"scoregge\": Insomniac Games risponde Multiplayer",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Ghost of Tsushima: Legends, ecco il primo trailer dell'anime",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZlloTUVUcUN5UTJuTlNpR2tZc2Y5RzFxUTZMTF96eER1MkdsYWRXc3RiUGN1aEhRMXpOczQyVkJWemc1VFlaeWpwand3TV9pTG1kcWtRSzBJNHUwaGptWDdZUkdMYjY2Yl9qSVc3V19qQ21ybXN3b3FuTXdMcGN0ODY0YUttTkdhWHZOZmVBZkthNExSUElF?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Ghost of Tsushima: Legends, ecco il primo trailer dell'anime SpazioGames",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
    "titolo": "Until Dawn 2 sarà al centro di uno showcase dedicato l'11 dicembre",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFJZRHVVRm1Qa2huR0tDcnFSMXpXc1I5ZWx1LVpFUnZQRl9kZEZ1VEtTZXZiU25EUFJfXy1WcGxuckV2emRTWUE0djVvM3JhSUJmUEZJX2dabDNLZWgyV3pnMGo0OXk1eDJiVGpCZ3U0elJRWU9tOUVtdXhnQ0tfUUFLVnJFYllELS1QQW5lcEUyU1d0cGljWXh0dTcydC0zUzRMZHA4djQxUQ?oc=5",
    "fonte": "IGN Italia",
@@ -588,6 +648,18 @@
    "tema": "ps6",
    "tag": "indiscrezione",
    "importanza": "media"
+  },
+  {
+   "titolo": "Marvel's Wolverine per PS5 al -41%, un affare per i fan Marvel",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnltQmx4NWVKQk1sb3Y5dndoUExvRlhDcEhUblFPMjlhNS0xQVpiQ2pseXNwRlB0LTdXdnRmTnBPTWMtZDAzVzAyRjRRUzdKeG11WTFyUkNnTFlJREdxRjl1ZVZXU1JINDJidGZDaHN3VUItM0N1QlRFbGtNSzY1TzVwVW1fUXRNRlp2emxXWXdkRGJzWWVvQ01n?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marvel's Wolverine per PS5 al -41%, un affare per i fan Marvel SpazioGames",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:18:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "Il gameplay di Until Dawn 2 verrà presentato fra pochi giorni, ecco data e ora",
@@ -840,7 +912,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-11T10:09:54+01:00",
+ "generato": "2026-12-11T10:18:28+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
