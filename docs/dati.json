@@ -1,8 +1,8 @@
 {
  "stato": {
-  "fase": 2,
-  "preordine": "preparati",
-  "cosaFare": "Ci siamo quasi: c'e' una data o una pagina «Avvisami». Controlla adesso account, indirizzo, carta e budget, cosi' il giorno dei preordini non perdi minuti.",
+  "fase": 1,
+  "preordine": "non-ancora",
+  "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
   "ultimoControllo": "2026-12-11T09:44:21+01:00",
   "ogniMinuti": 30,
@@ -74,27 +74,27 @@
    {
     "nome": "Amazon.it",
     "url": "https://www.amazon.it/",
-    "stato": "da controllare (risposta 503)"
+    "stato": "Non sorvegliato — attiva l'«Avvisami» di Amazon.it"
    },
    {
     "nome": "MediaWorld",
     "url": "https://www.mediaworld.it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Non sorvegliato — attiva l'«Avvisami» di MediaWorld"
    },
    {
     "nome": "Unieuro",
     "url": "https://www.unieuro.it/",
-    "stato": "da controllare (pagina diversa dal previsto)"
+    "stato": "Non sorvegliato — attiva l'«Avvisami» di Unieuro"
    },
    {
     "nome": "GameStop",
     "url": "https://www.gamestop.it/",
-    "stato": "da controllare (non raggiungibile)"
+    "stato": "Non sorvegliato — attiva l'«Avvisami» di GameStop"
    },
    {
     "nome": "Euronics",
     "url": "https://www.euronics.it/",
-    "stato": "Nessun preordine"
+    "stato": "Non sorvegliato — attiva l'«Avvisami» di Euronics"
    }
   ],
   "fonti": [
@@ -157,19 +157,16 @@
     "url": "https://direct.playstation.com/it-it/",
     "stato": "nessun segnale",
     "trovato": false
-   },
-   {
-    "nome": "Amazon.it",
-    "url": "https://www.amazon.it/s?k=playstation+6",
-    "stato": "da controllare (risposta 503)",
-    "trovato": false
    }
   ],
   "confermeNegozi": {
-   "PlayStation Direct": 0,
-   "Amazon.it": 0
+   "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire"
+  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "confermeAcquisto": {
+   "PlayStation Direct": 0
+  },
+  "riassuntoEsito": "il primo partirà stasera dopo le 18:30"
  },
  "notizie": [
   {
@@ -179,9 +176,10 @@
    "riassunto": "God of War Laufey’s story trailer debuted at The Game Awards, revealing brand new details about Faye’s adventure through the afterlife of the gods coming to you on May 20, 2027. After awakening unexpectedly in a strange land after her funeral, Laufey (Faye)…",
    "data": "2026-12-11",
    "trovata": "2026-12-11T09:27:53+01:00",
-   "tema": "ps6",
+   "tema": "giochi",
    "tag": "ufficiale",
-   "importanza": "alta"
+   "importanza": "alta",
+   "avviso": "sera"
   },
   {
    "titolo": "PS6: un solo tasto per dominare grafica e prestazioni? Ecco il brevetto che fa sognare",

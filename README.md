@@ -1,7 +1,13 @@
 # Radar PS6 — la versione che funziona da sola
 
-Controlla le novità su PS6, sul caro chip e sui preordini **ogni mezz'ora**, aggiorna
-una pagina web tua e ti manda una **notifica sul telefono** quando c'è qualcosa che conta.
+Controlla **ogni mezz'ora** le novità su PS6 e preordini, uscite tripla A ed esclusive
+Sony, sconti del PlayStation Store, giochi del mese PS Plus e catalogo Extra/Premium.
+Aggiorna una pagina web tua e ti manda le **notifiche sul telefono**:
+
+- **subito**: tutto quello che riguarda PS6, i giochi del mese PS Plus, i grandi saldi
+  del PS Store (una volta sola per evento, non a ogni articolo che ne parla)
+- **la sera**, dopo le 18:30: un solo messaggio con tutto il resto
+- **mai**, nelle giornate senza novità
 
 Gira sui server di GitHub. **Non costa niente, non usa nessuna intelligenza artificiale
 e non dipende da nessun abbonamento.** Continua a funzionare anche se non apri Claude per sei mesi.
@@ -112,11 +118,28 @@ a spuntare qualcosa nel piano.
 all'ultimo controllo. Se una resta «da controllare» per giorni, il suo indirizzo è
 cambiato: si corregge in `radar.py`, in alto, nelle liste `FONTI` e `SENTINELLE`.
 
-**Il controllo dei negozi è il pezzo più fragile.** Amazon e gli altri a volte bloccano
-i programmi automatici, e nella pagina lo vedrai scritto. Per questo il passo «Avvisi dei
-negozi attivati» è nel piano: le email di «Avvisami» di PlayStation Direct, Amazon e
-MediaWorld arrivano dai negozi stessi e non dipendono da niente di tutto questo.
-Tienile come seconda rete.
+**Il controllo dei negozi è il pezzo più fragile**, e oggi si limita a PlayStation Direct.
+Amazon è stato tolto l'11 dicembre 2026: cercavo «playstation 6» nella sua ricerca e poi
+controllavo se la pagina conteneva «playstation 6» — ovviamente sì, perché Amazon scrive
+«Risultati per: playstation 6». Due falsi allarmi in tre giorni. MediaWorld, GameStop e
+Unieuro bloccano i programmi automatici. Per tutti questi negozi vale l'email
+«Avvisami», che arriva da loro e non dipende da niente di tutto questo: è il passo
+«Avvisi dei negozi attivati» del piano. **Non saltarlo.**
+
+**Su PlayStation Direct** il semaforo diventa rosso solo se accanto alla scritta PS6
+compare un pulsante di **preordine**, e solo se lo vede **due volte di fila**. Se vede la
+PS6 senza pulsante, va sul giallo e ti avvisa; se poi non la rivede più per 48 ore e
+nessuna notizia conferma, il giallo si spegne da solo e te lo dice.
+
+**Le pause degli avvisi.** Dopo l'avviso sui giochi del mese PS Plus, per 20 giorni gli
+altri articoli sullo stesso argomento vanno nel riassunto della sera invece di suonare.
+Dopo l'avviso sui grandi saldi, la pausa è di 10 giorni. Si cambiano in `radar.py`:
+`PAUSA_PLUS` e `PAUSA_SALDI`.
+
+**Il riassunto della sera** parte al primo controllo dopo le 18:30. Se una sera nessun
+controllo cade nella finestra, niente si perde: la sera dopo raccoglie anche il giorno
+prima. Funziona bene solo se il radar gira davvero ogni mezz'ora — cioè con la sveglia
+di Google accesa (`installaOrario` nel file `Sveglia_Radar_PS6.gs`).
 
 **Le spunte del piano** restano salvate nel browser del telefono. Se cambi telefono o
 cancelli i dati del sito, ricominciano da zero.
@@ -132,6 +155,7 @@ cancelli i dati del sito, ricominciano da zero.
 | `docs/index.html` | La pagina che guardi. |
 | `docs/dati.json` | I dati che la pagina mostra. Lo riscrive il radar a ogni controllo. |
 | `visti.json` | L'elenco di quello che ha già visto, per non riproporti due volte la stessa notizia. |
+| `collaudo.py` | Le prove automatiche: notizie finte, e si controlla cosa decide il radar. Si lancia con `python3 collaudo.py`. |
 
 ### Come decide (nessuna IA, solo regole)
 
@@ -139,11 +163,14 @@ cancelli i dati del sito, ricominciano da zero.
   (confronto sulle parole del titolo).
 - **Ufficiale** = arriva da un sito Sony, o lo dice un giornale serio con parole da annuncio.
   **Analisi** = TrendForce e simili. Tutto il resto è **indiscrezione**.
-- **Importanza alta** = Sony che parla della nuova console, qualunque cosa sui preordini,
-  un rinvio o un aumento di prezzo da fonte seria.
-- La notifica parte **solo** per importanza alta o media, o se cambia il semaforo.
-  Nelle giornate mute non ti disturba.
+- **Prima di tutto chiede: parla di PS6?** Solo le notizie che parlano di PS6, e da
+  fonti serie, possono muovere il semaforo. «I preordini di Saros sono aperti» sul blog
+  di Sony è una notizia di giochi, non un allarme PS6.
 - Sa che Sony, quando annuncerà la console, **non** scriverà «PS6»: riconosce anche
   «the future of PlayStation», «the next PlayStation console», «la prossima generazione».
+- **Temi**: PS6, Preordini, Uscite (esclusive, studi Sony, grandi serie, riepiloghi delle
+  uscite), PS Plus, Sconti, Caro chip. Le singole uscite dei giochi piccoli restano fuori.
+- Le liste di nomi (studi Sony, serie Sony, grandi serie degli altri) sono in cima a
+  `radar.py`: se esce una serie nuova che ti interessa, si aggiunge lì.
 
 Pagina personale e non ufficiale, non collegata a Sony.

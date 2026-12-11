@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Radar PS6</title>
-<meta name="description" content="Radar personale per prendere la PS6 al lancio: notizie, caro chip, preordini.">
+<meta name="description" content="Radar personale PlayStation: PS6 e preordini, uscite tripla A ed esclusive, sconti del PS Store, giochi del mese PS Plus.">
 <meta name="theme-color" content="#d5dbe0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16191c" media="(prefers-color-scheme: dark)">
 <!-- quello che la rende un'app installabile sul telefono -->
@@ -196,7 +196,7 @@ details.fold>summary{cursor:pointer;font-weight:600;padding:4px 0}
       <section class="panel" aria-labelledby="srcH">
         <details class="fold">
           <summary id="srcH">Stato delle fonti all'ultimo controllo</summary>
-          <h3 style="margin:12px 0 2px">Notifica</h3>
+          <h3 style="margin:12px 0 2px">Notifiche</h3>
           <ul class="srcs" id="notifica"></ul>
           <h3 style="margin:14px 0 2px">Pagine dei negozi sorvegliate</h3>
           <ul class="srcs" id="sentinelle"></ul>
@@ -207,7 +207,8 @@ details.fold>summary{cursor:pointer;font-weight:600;padding:4px 0}
       </section>
       <section class="panel how" aria-labelledby="howH">
         <h2 id="howH" style="margin-bottom:8px">Come funziona</h2>
-        <p>Un programma su GitHub parte da solo ogni mezz'ora, cerca le novità su PS6, sul caro chip e sui preordini, aggiorna questa pagina e ti manda una notifica sul telefono solo quando c'è qualcosa di nuovo.</p>
+        <p>Un programma su GitHub parte da solo ogni mezz'ora e cerca le novità su PS6 e preordini, uscite tripla A ed esclusive Sony, sconti del PlayStation Store, giochi del mese PS Plus e catalogo Extra e Premium.</p>
+        <p><b>Subito</b> sul telefono: tutto quello che riguarda PS6, i giochi del mese PS Plus e i grandi saldi del PS Store — una volta sola per evento, non a ogni articolo. <b>La sera</b>, dopo le 18:30, un solo messaggio con tutto il resto. Nelle giornate senza novità, nessun messaggio.</p>
         <p>Le notifiche arrivano dall'app <b>ntfy</b>: tienila installata e con le notifiche accese. Non serve nessun abbonamento e non dipende da nessuna intelligenza artificiale.</p>
         <p id="installa" hidden>Questa pagina si installa come app: dal menu del browser scegli <b>«Aggiungi a schermata Home»</b>. Si apre a tutto schermo e funziona anche senza rete, con l'ultimo controllo salvato.</p>
         <p>Pagina personale e non ufficiale, non collegata a Sony.</p>
@@ -221,7 +222,8 @@ details.fold>summary{cursor:pointer;font-weight:600;padding:4px 0}
 {
 const PHASES = ['Voci', 'Annunciata', 'Data e prezzo', 'Preordini', 'Al lancio'];
 const SIG = { 'non-ancora': ['idle', 'Non ancora'], preparati: ['ready', 'Preparati'], adesso: ['go', 'Preordina adesso'], chiusi: ['gone', 'Esauriti'] };
-const TEMI = [['tutte', 'Tutte'], ['ps6', 'PS6'], ['chip', 'Caro chip'], ['preordini', 'Preordini']];
+const TEMI = [['tutte', 'Tutte'], ['ps6', 'PS6'], ['preordini', 'Preordini'], ['giochi', 'Uscite'],
+              ['plus', 'PS Plus'], ['sconti', 'Sconti'], ['chip', 'Caro chip']];
 const TAGS = { ufficiale: ['uff', 'Ufficiale'], indiscrezione: ['ind', 'Indiscrezione'], analisi: ['ana', 'Analisi'] };
 const PLAN = [
   ['notifiche', 'App ntfy installata e notifiche accese', 'Gli avvisi del Radar arrivano lì: iscriviti al tuo argomento e controlla nelle impostazioni del telefono che le notifiche siano attive.'],
@@ -331,7 +333,7 @@ function renderShops() {
   $('shops').innerHTML = shops().map(x => '<li><b>' + esc(x.nome) + '</b><span>' + esc(x.stato || '') + '</span>' + (okUrl(x.url) ? '<a class="btn" href="' + esc(okUrl(x.url)) + '" target="_blank" rel="noopener">Apri</a>' : '') + '</li>').join('');
 }
 function riga(x) {
-  const bad = /da controllare|non raggiungibile|troppo lenta|nessuna voce|non partita|rifiutata|non è impostato/i.test(x.stato || '');
+  const bad = /da controllare|non raggiungibile|troppo lenta|nessuna voce|non partita|rifiutata|non è impostato|non inviat/i.test(x.stato || '');
   const hit = !!x.trovato || /compare/i.test(x.stato || '');
   return '<li class="' + (hit ? 'hit' : bad ? 'bad' : '') + '"><b>' + esc(x.nome) + '</b><span>' + esc(x.stato || '—') + '</span></li>';
 }
@@ -341,10 +343,11 @@ function renderFonti() {
   $('sentinelle').innerHTML = se.map(riga).join('') || '<li><span>Nessun dato.</span></li>';
   $('fonti').innerHTML = fo.map(riga).join('') || '<li><span>Nessun dato.</span></li>';
   const un = S.stato?.ultimaNotifica;
-  $('notifica').innerHTML = un
-    ? riga({ nome: 'Ultimo avviso sul telefono', stato: un,
-             trovato: /^inviata/i.test(un) })
-    : '<li><span>Nessun dato.</span></li>';
+  const ri = S.stato?.riassuntoEsito;
+  $('notifica').innerHTML =
+    (un ? riga({ nome: 'Ultimo avviso subito', stato: un, trovato: /^inviata/i.test(un) }) : '')
+    + (ri ? riga({ nome: 'Riassunto della sera', stato: ri, trovato: /^inviato/i.test(ri) }) : '')
+    || '<li><span>Nessun dato.</span></li>';
 }
 function renderAll() { renderTop(); renderSignal(); renderRoute(); renderFacts(); renderNews(); renderPlan(); renderShops(); renderFonti(); }
 

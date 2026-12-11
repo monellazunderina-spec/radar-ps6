@@ -8,7 +8,7 @@
 
    Se un giorno modifichi la pagina e sul telefono vedi ancora quella vecchia,
    cambia il numero qui sotto (v1 -> v2) e ricarica: ripulisce tutto. */
-const VERSIONE = 'radar-ps6-v1';
+const VERSIONE = 'radar-ps6-v2';
 const GUSCIO = [
   './',
   './index.html',

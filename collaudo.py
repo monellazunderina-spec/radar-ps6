@@ -1,22 +1,35 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Collaudo del Radar PS6, senza rete: si danno notizie finte e si guarda cosa decide."""
-import json, os, shutil, sys, time
+"""Collaudo del Radar PS6, senza rete: si danno notizie finte e si guarda cosa decide.
 
-sys.path.insert(0, "/home/claude/radar-ps6")
+Si lancia con:  python3 collaudo.py
+Non tocca mai docs/dati.json: lavora su copie usa-e-getta in /tmp.
+"""
+import json, os, shutil, sys, time
+from datetime import datetime, timedelta
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, QUI)
 import radar
 
 # Il collaudo lavora su copie usa-e-getta. Prima scriveva sul docs/dati.json vero
 # e lo lasciava nello stato dell'ultimo giro di prova: una volta ha cancellato una
 # pulizia appena fatta, e un'altra ha messo il semaforo su «adesso» nei dati veri.
+os.makedirs("/tmp/claude-0", exist_ok=True)
 radar.FILE_DATI = "/tmp/claude-0/collaudo_dati.json"
 radar.FILE_VISTI = "/tmp/claude-0/collaudo_visti.json"
 
 # Seme FISSO del collaudo. Deve restare separato dai dati veri: quando lo copiavo
 # dalla pagina viva, un giro di prova che accendeva il semaforo finiva nel seme e
 # da li' in poi i collaudi partivano gia' a «adesso», fallendo senza motivo.
-SEME = "/home/claude/seme_collaudo.json"
+SEME = os.path.join(QUI, "seme_collaudo.json")
 ESITI = []
+
+# Ogni giro ha un'ora finta. Di mattina per difetto: se il collaudo girasse davvero
+# di sera, il riassunto serale partirebbe in mezzo alle prove sulla PS6.
+OGGI = datetime.now(radar.ROMA).replace(hour=10, minute=0, second=0, microsecond=0)
+def alle(ore, minuti=0, giorni=0):
+    return OGGI.replace(hour=ore, minute=minuti) + timedelta(days=giorni)
 
 
 def voce(titolo, url, giorni=0, riassunto="", editore=""):
@@ -27,21 +40,32 @@ def voce(titolo, url, giorni=0, riassunto="", editore=""):
     return v
 
 
-def giro(nome, per_fonte, sentinelle_trovano=(), azzera=False):
-    """Fa partire un controllo con delle notizie finte e restituisce cosa e' cambiato."""
+def giro(nome, per_fonte, sentinelle_trovano=(), azzera=False, ora=None, sentinelle_comprano=()):
+    """Fa partire un controllo con delle notizie finte e restituisce cosa e' cambiato.
+
+    sentinelle_trovano:  negozi in cui compare la scritta PS6
+    sentinelle_comprano: negozi in cui accanto c'e' anche il pulsante «Preordina»
+    """
     if azzera:
         shutil.copy(SEME, radar.FILE_DATI)
         if os.path.exists(radar.FILE_VISTI):
             os.remove(radar.FILE_VISTI)
 
+    quando = ora or alle(10)
+    radar.adesso = lambda: quando
     radar.leggi_feed = lambda url: (per_fonte.get(url, []), "")
     radar.guarda_sentinelle = lambda: [
-        {"nome": s["nome"], "url": s["url"], "trovato": s["nome"] in sentinelle_trovano,
+        {"nome": s["nome"], "url": s["url"],
+         "trovato": s["nome"] in sentinelle_trovano or s["nome"] in sentinelle_comprano,
+         "compra": s["nome"] in sentinelle_comprano,
          "stato": "PS6 compare nella pagina" if s["nome"] in sentinelle_trovano else "nessun segnale"}
         for s in radar.SENTINELLE]
 
     avvisi = []
-    radar.manda_notifica = lambda t, c, p="default", k="", g="": avvisi.append((p, t, c)) or True
+    def finta_notifica(t, c, p="default", k="", g=""):
+        avvisi.append((p, t, c))
+        return "inviata"
+    radar.manda_notifica = finta_notifica
 
     prima = json.load(open(radar.FILE_DATI, encoding="utf-8"))
     radar.main()
@@ -49,12 +73,12 @@ def giro(nome, per_fonte, sentinelle_trovano=(), azzera=False):
 
     nuove = [n for n in dopo["notizie"]
              if n["url"] not in {x["url"] for x in prima["notizie"]}]
-    print(f"\n{'='*78}\n{nome}\n{'='*78}")
+    print(f"\n{'='*78}\n{nome}   [ore {quando:%d/%m %H:%M}]\n{'='*78}")
     print(f"semaforo: {prima['stato']['preordine']} -> {dopo['stato']['preordine']}"
           f"   |   fase: {prima['stato']['fase']} -> {dopo['stato']['fase']}")
     print(f"notizie nuove accettate: {len(nuove)}")
     for n in nuove:
-        print(f"   · [{n['tema']:9}] [{n['tag']:14}] [{n['importanza']:6}] {n['titolo'][:62]}")
+        print(f"   · [{n['tema']:9}] [{n['importanza']:5}] [{n.get('avviso','?'):6}] {n['titolo'][:56]}")
     if avvisi:
         for p, t, c in avvisi:
             print(f"NOTIFICA ({p}): {t}\n          {c.replace(chr(10), chr(10) + '          ')}")
@@ -68,17 +92,25 @@ def controlla(descrizione, condizione):
     print(("  OK   " if condizione else "  NO   ") + descrizione)
 
 
+def per_url(notizie, pezzo):
+    return next((n for n in notizie if pezzo in n["url"]), None)
+
+
 U = {f["nome"]: f["url"] for f in radar.FONTI}
+
+# ============================================================================
+#  PRIMA PARTE: PS6 — tutto quello che c'era prima deve funzionare come prima
+# ============================================================================
 
 # ---------------------------------------------------------------- giro 1
 # Giornata normale: un annuncio ufficiale, la stessa notizia ripresa da 3 siti,
-# una notizia sul caro chip, e due cose che NON devono entrare.
+# una notizia sul caro chip, un gioco Sony e un frigorifero che non deve entrare.
 g1 = {
     U["PlayStation Blog"]: [
         voce("A Look at the Future of PlayStation", "https://blog.playstation.com/2026/12/07/future-of-playstation/",
              0, "Sony shares the first details of the next PlayStation console."),
         voce("Astro Bot update out now", "https://blog.playstation.com/2026/12/07/astro-bot-update/",
-             0, "A new level for Astro Bot."),                                    # non pertinente
+             0, "A new level for Astro Bot."),
     ],
     U["Google News (PS6, italiano)"]: [
         voce("Sony svela il futuro di PlayStation: PS6 è ufficiale - Multiplayer.it",
@@ -112,17 +144,22 @@ controlla("la stessa notizia ripresa da 3 siti italiani entra una volta sola",
               "https://multiplayer.it/notizie/ps6-ufficiale-sony.html",
               "https://www.everyeye.it/notizie/ps6-ufficiale-futuro-playstation.html",
               "https://www.spaziogames.it/ps6-ufficiale-sony-conferma/")) == 1)
-controlla("il gioco Astro Bot non entra (non parla di PS6)",
-          not any("astro" in n["titolo"].lower() for n in n1))
+astro = per_url(n1, "astro-bot")
+controlla("Astro Bot entra, ma come GIOCO e non come notizia PS6",
+          astro and astro["tema"] == "giochi")
+controlla("Astro Bot va nel riassunto della sera, non avvisa subito",
+          astro and astro["avviso"] == "sera")
 controlla("il frigorifero non entra (non parla di console)",
           not any("frigorifero" in n["titolo"].lower() for n in n1))
-controlla("la notizia sulla DRAM entra nel tema «chip»",
-          any(n["tema"] == "chip" for n in n1))
-controlla("arriva una notifica di priorita' alta", a1 and a1[0][0] in ("high", "urgent"))
+dram = per_url(n1, "dram-prezzi")
+controlla("la notizia sulla DRAM entra nel tema «chip»", dram and dram["tema"] == "chip")
+controlla("e va nel riassunto della sera (prima avvisava subito)", dram and dram["avviso"] == "sera")
+controlla("arriva una notifica PS6 di priorita' alta", a1 and a1[0][0] in ("high", "urgent")
+          and a1[0][1].startswith("PS6"))
+controlla("ed e' l'UNICA notifica: il gioco e la DRAM non avvisano subito", len(a1) == 1)
 controlla("la fase sale da 1 a 2 (annunciata)", d1["stato"]["fase"] >= 2)
 
 # ---------------------------------------------------------------- giro 2
-# Le stesse notizie, di nuovo: non deve entrare niente e non deve avvisare.
 d2, n2, a2 = giro("GIRO 2 — le stesse notizie una seconda volta", g1)
 print()
 controlla("nessuna notizia nuova al secondo passaggio", len(n2) == 0)
@@ -130,7 +167,6 @@ controlla("nessuna notifica al secondo passaggio", len(a2) == 0)
 controlla("le notizie di prima sono ancora in pagina", len(d2["notizie"]) == len(d1["notizie"]))
 
 # ---------------------------------------------------------------- giro 3
-# Annunciata la data dei preordini: il semaforo deve diventare giallo.
 g3 = {U["Google News (preordini, italiano)"]: [
     voce("PS6: i preordini apriranno il 4 marzo alle 23:00 - Multiplayer.it",
          "https://multiplayer.it/notizie/ps6-preordini-4-marzo.html", 0,
@@ -143,7 +179,6 @@ controlla("il testo del semaforo dice di preparare account e carta",
           "account" in d3["stato"]["cosaFare"].lower())
 
 # ---------------------------------------------------------------- giro 4
-# Giornata muta subito dopo: il semaforo NON deve tornare indietro.
 d4, n4, a4 = giro("GIRO 4 — giornata muta dopo il giallo", {})
 print()
 controlla("il semaforo resta «preparati», non torna a «non-ancora»",
@@ -151,7 +186,6 @@ controlla("il semaforo resta «preparati», non torna a «non-ancora»",
 controlla("nessuna notifica in una giornata muta", len(a4) == 0)
 
 # ---------------------------------------------------------------- giro 5
-# Preordini aperti davvero: rosso, priorita' massima.
 g5 = {U["Google News (preordini, inglese)"]: [
     voce("PS6 preorders are live now at PlayStation Direct - VGC",
          "https://www.videogameschronicle.com/news/ps6-preorders-live/", 0,
@@ -164,32 +198,76 @@ controlla("il titolo della notifica grida PREORDINA ADESSO",
           a5 and "PREORDINA ADESSO" in a5[0][1])
 controlla("la fase arriva a 4 (preordini)", d5["stato"]["fase"] >= 4)
 
-# ---------------------------------------------------------------- giro 6
-# La sentinella del negozio vede comparire la PS6: deve bastare da sola.
-d6, n6, a6 = giro("GIRO 6 — PRIMO avvistamento su Amazon: potrebbe essere un abbaglio",
-                  {}, sentinelle_trovano=("Amazon.it",), azzera=True)
+# ---------------------------------------------------------------- giri 6-8
+PSD = "PlayStation Direct"
+d6, n6, a6 = giro("GIRO 6 — PRIMO avvistamento con pulsante «Preordina»: potrebbe essere un abbaglio",
+                  {}, sentinelle_comprano=(PSD,), azzera=True)
 print()
-controlla("al primo avvistamento NON grida «adesso»",
-          d6["stato"]["preordine"] != "adesso")
+controlla("al primo avvistamento NON grida «adesso»", d6["stato"]["preordine"] != "adesso")
 controlla("passa al giallo «preparati»", d6["stato"]["preordine"] == "preparati")
 controlla("avvisa comunque subito, senza aspettare", bool(a6))
-controlla("il messaggio nomina Amazon", a6 and "Amazon" in a6[0][2])
+controlla("il messaggio nomina il negozio", a6 and "PlayStation Direct" in a6[0][2])
 controlla("il messaggio avverte che puo' essere un falso allarme",
           a6 and "falso allarme" in a6[0][2])
 
-d7, n7, a7 = giro("GIRO 7 — SECONDO avvistamento di fila: stavolta e' vero", {},
-                  sentinelle_trovano=("Amazon.it",))
+d7, n7, a7 = giro("GIRO 7 — SECONDO avvistamento di fila con «Preordina»: stavolta e' vero", {},
+                  sentinelle_comprano=(PSD,))
 print()
 controlla("alla seconda conferma passa a «adesso»", d7["stato"]["preordine"] == "adesso")
 controlla("la notifica e' «urgent»", a7 and a7[0][0] == "urgent")
-controlla("il motivo dice che e' confermato due volte",
-          a7 and "due volte" in a7[0][2])
+controlla("il motivo dice che e' confermato due volte", a7 and "due volte" in a7[0][2])
 
 d8, n8, a8 = giro("GIRO 8 — il negozio non mostra piu' niente", {})
 print()
 controlla("il semaforo non torna indietro da solo", d8["stato"]["preordine"] == "adesso")
-controlla("il contatore delle conferme di Amazon si azzera",
-          d8["stato"].get("confermeNegozi", {}).get("Amazon.it") == 0)
+controlla("il contatore delle conferme si azzera",
+          d8["stato"].get("confermeNegozi", {}).get(PSD) == 0)
+controlla("Amazon non e' piu' tra i negozi sorvegliati",
+          not any(s["nome"] == "Amazon.it" for s in radar.SENTINELLE))
+
+# ------------------------------------------------- il falso giallo del 9 dicembre
+d8a, _, a8a = giro("GIRO 8a — PS6 nella pagina del negozio, ma SENZA pulsante di preordine",
+                   {}, sentinelle_trovano=(PSD,), azzera=True)
+d8b, _, a8b = giro("GIRO 8b — di nuovo, mezz'ora dopo, sempre senza pulsante", {},
+                   sentinelle_trovano=(PSD,), ora=alle(10, 30))
+print()
+controlla("senza pulsante di preordine NON arriva mai al rosso, nemmeno alla seconda volta",
+          d8b["stato"]["preordine"] == "preparati")
+controlla("e non avvisa due volte per lo stesso avvistamento", len(a8b) == 0)
+controlla("l'avvistamento ripetuto fa ripartire il conto delle 48 ore",
+          str(d8b["stato"].get("gialloDaAvvistamento", {}).get("quando", "")).startswith(
+              alle(10, 30).isoformat()[:16]))
+
+d8c, _, a8c = giro("GIRO 8c — 30 ore dopo: niente piu' avvistamenti", {}, ora=alle(16, giorni=1))
+print()
+controlla("prima delle 48 ore il giallo resta acceso", d8c["stato"]["preordine"] == "preparati")
+
+d8d, _, a8d = giro("GIRO 8d — 50 ore dopo: niente piu' avvistamenti, nessuna notizia", {},
+                   ora=alle(12, giorni=2))
+print()
+controlla("dopo 48 ore il giallo da solo avvistamento SI SPEGNE", d8d["stato"]["preordine"] == "non-ancora")
+controlla("e la fase torna a 1", d8d["stato"]["fase"] == 1)
+controlla("e te lo dice: «falso allarme rientrato»", a8d and "falso allarme rientrato" in a8d[0][1])
+controlla("senza allarmismi (priorita' normale)", a8d and a8d[0][0] == "default")
+
+g8e = {U["Google News (preordini, italiano)"]: [
+    voce("PS6: i preordini apriranno il 4 marzo alle 23:00 - Multiplayer.it",
+         "https://multiplayer.it/notizie/ps6-preordini-4-marzo-bis.html", 0,
+         "Sony ha comunicato la data di apertura dei preordini.", "Multiplayer.it")]}
+d8e, _, _ = giro("GIRO 8e — giallo acceso da una NOTIZIA vera", g8e, azzera=True)
+d8f, _, a8f = giro("GIRO 8f — tre giorni dopo, nessuna novita'", {}, ora=alle(10, giorni=3))
+print()
+controlla("un giallo acceso da una notizia NON si spegne da solo",
+          d8f["stato"]["preordine"] == "preparati")
+
+print(f"\n{'='*78}\nIL PULSANTE DI PREORDINE: QUANDO CONTA?\n{'='*78}")
+P = radar.piatto
+controlla("«PlayStation 6 — Preordina ora» conta",
+          radar.si_puo_comprare(P("PlayStation 6 Console Digital Edition — Preordina ora — 699,99 €")))
+controlla("un banner «PS6 in arrivo» accanto a una PS5 con «Aggiungi al carrello» NON conta",
+          not radar.si_puo_comprare(P("PS6 in arrivo: scopri di più. PS5 Pro 799,99 € Aggiungi al carrello")))
+controlla("«Preordina» lontano dalla PS6 NON conta",
+          not radar.si_puo_comprare(P("PlayStation 6 in arrivo. " + "x " * 120 + "Preordina Ghost of Yotei 2")))
 
 # --------------------------------------------------- il difetto dell'8 dicembre
 print(f"\n{'='*78}\nIL FALSO ALLARME DELL'8 DICEMBRE PUO' RIPETERSI?\n{'='*78}")
@@ -210,6 +288,162 @@ controlla("«PlayStation 6» nel testo visibile SI'",
           vede_ps6('<body><h2>PlayStation 6 Console</h2><p>playstation</p></body>'))
 controlla("«PS6» come parola intera nel testo visibile SI'",
           vede_ps6('<body><h2>Preordina PS6 oggi</h2></body>'))
+
+# ============================================================================
+#  SECONDA PARTE: giochi, sconti e PS Plus (aggiunti l'11 dicembre 2026)
+# ============================================================================
+
+# ---------------------------------------------------------------- giro 9
+# Il difetto nascosto trovato allargando il radar: i preordini di un GIOCO, e un
+# State of Play senza PS6, non devono toccare il semaforo dei preordini PS6.
+g9 = {U["PlayStation Blog"]: [
+    voce("Saros pre-orders are live now", "https://blog.playstation.com/2026/12/11/saros-preorders/",
+         0, "Pre-order Saros today on PlayStation Store."),
+    voce("State of Play returns this Thursday", "https://blog.playstation.com/2026/12/11/state-of-play/",
+         0, "Tune in for 40 minutes of announcements."),
+]}
+d9, n9, a9 = giro("GIRO 9 — preordini di un GIOCO e uno State of Play senza PS6", g9, azzera=True)
+print()
+controlla("i preordini di Saros NON accendono il semaforo PS6",
+          d9["stato"]["preordine"] == "non-ancora")
+controlla("lo State of Play senza PS6 NON accende il giallo",
+          d9["stato"]["preordine"] == "non-ancora")
+saros = per_url(n9, "saros")
+controlla("Saros entra come gioco, non come preordine PS6", saros and saros["tema"] == "giochi")
+controlla("nessuna notifica subito: vanno tutte e due nel riassunto", len(a9) == 0)
+controlla("la fase PS6 resta a 1", d9["stato"]["fase"] == 1)
+
+# ---------------------------------------------------------------- giro 10
+g10 = {U["Google News (PS Plus, giochi del mese)"]: [
+    voce("PS Plus gennaio 2027: ecco i giochi gratis del mese - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-plus-gennaio-2027-giochi-gratis.html", 0, "", "Everyeye.it"),
+    voce("PlayStation Plus Essential: ecco i giochi di gennaio - Multiplayer.it",
+         "https://multiplayer.it/notizie/playstation-plus-essential-gennaio.html", 0, "", "Multiplayer.it"),
+]}
+d10, n10, a10 = giro("GIRO 10 — annunciati i giochi del mese PS Plus", g10)
+print()
+controlla("arriva UNA notifica, anche se ne parlano due siti", len(a10) == 1)
+controlla("e' una notifica PS Plus di priorita' alta",
+          a10 and radar.contiene(a10[0][1], radar.P_PLUS) and a10[0][0] == "high")
+controlla("senza il doppione «PS Plus: PS Plus ...» nel titolo",
+          a10 and not a10[0][1].lower().startswith("ps plus: ps plus"))
+t_senza = radar.componi_tema(
+    [{"titolo": "I giochi gratis di gennaio", "riassunto": "", "fonte": "x", "url": "https://x",
+      "importanza": "alta"}], "PS Plus: ", "high", "gift", radar.P_PLUS)[0]
+controlla("se il titolo NON nomina PS Plus, il prefisso c'e'",
+          t_senza == "PS Plus: I giochi gratis di gennaio")
+controlla("dice che ne parlano anche altri", a10 and "altre 1" in a10[0][2])
+controlla("si ricorda di aver avvisato (per la pausa)", bool(d10["stato"].get("ultimoAvvisoPlus")))
+
+# ---------------------------------------------------------------- giro 11
+g11 = {U["Google News (PS Plus, giochi del mese)"]: [
+    voce("I giochi PS Plus di gennaio sono disponibili da oggi - SpazioGames",
+         "https://www.spaziogames.it/ps-plus-gennaio-disponibili/", 0, "", "SpazioGames")]}
+d11, n11, a11 = giro("GIRO 11 — due giorni dopo: i giochi del mese sono disponibili", g11,
+                     ora=alle(10, giorni=2))
+print()
+controlla("NIENTE notifica subito: e' lo stesso evento, siamo nella pausa di 20 giorni",
+          len(a11) == 0)
+disp = per_url(n11, "disponibili")
+controlla("la notizia non si perde: finisce nel riassunto della sera",
+          disp and disp["avviso"] == "sera")
+
+# ---------------------------------------------------------------- giro 12
+g12 = {U["Google News (PS Plus Extra e Premium)"]: [
+    voce("PS Plus Extra e Premium: i giochi di gennaio 2027 - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-plus-extra-premium-gennaio-2027.html", 0, "", "Everyeye.it")]}
+d12, n12, a12 = giro("GIRO 12 — il catalogo Extra e Premium", g12, ora=alle(10, giorni=2))
+print()
+ext = per_url(n12, "extra-premium")
+controlla("Extra e Premium entra nel tema PS Plus", ext and ext["tema"] == "plus")
+controlla("ma va nel riassunto della sera, non subito", ext and ext["avviso"] == "sera")
+controlla("nessuna notifica subito", len(a12) == 0)
+
+# ---------------------------------------------------------------- giro 13
+g13 = {U["Google News (sconti PS Store)"]: [
+    voce("PlayStation Store, al via i Saldi di Natale: fino al 75% di sconto - Everyeye.it",
+         "https://www.everyeye.it/notizie/playstation-store-saldi-natale.html", 0, "", "Everyeye.it"),
+    voce("Saldi di Natale PS Store: i 10 migliori affari - Multiplayer.it",
+         "https://multiplayer.it/notizie/saldi-natale-ps-store-affari.html", 0, "", "Multiplayer.it"),
+]}
+d13, n13, a13 = giro("GIRO 13 — partono i Saldi di Natale del PS Store", g13, azzera=True)
+print()
+controlla("arriva UNA notifica, anche se ne parlano due siti", len(a13) == 1)
+controlla("e' una notifica sul PlayStation Store", a13 and radar.contiene(a13[0][1], radar.P_STORE))
+controlla("senza il doppione «PS Store: PlayStation Store ...»",
+          a13 and not a13[0][1].startswith("PS Store: PlayStation Store"))
+controlla("si ricorda di aver avvisato (per la pausa)", bool(d13["stato"].get("ultimoAvvisoSaldi")))
+
+# ---------------------------------------------------------------- giro 14
+g14 = {U["Google News (sconti PS Store)"]: [
+    voce("Spider-Man 2 in sconto al minimo storico sul PS Store - Multiplayer.it",
+         "https://multiplayer.it/notizie/spider-man-2-sconto-ps-store.html", 0, "", "Multiplayer.it"),
+    voce("Saldi PS Store: gli ultimi giorni per approfittarne - SpazioGames",
+         "https://www.spaziogames.it/saldi-ps-store-ultimi-giorni/", 0, "", "SpazioGames"),
+]}
+d14, n14, a14 = giro("GIRO 14 — uno sconto singolo, e un altro articolo sugli stessi saldi", g14,
+                     ora=alle(11))
+print()
+spidey = per_url(n14, "spider-man-2-sconto")
+controlla("lo sconto su Spider-Man 2 e' nel tema «sconti»", spidey and spidey["tema"] == "sconti")
+controlla("e va nel riassunto della sera", spidey and spidey["avviso"] == "sera")
+controlla("i saldi gia' annunciati NON riavvisano subito (pausa di 10 giorni)", len(a14) == 0)
+
+# ---------------------------------------------------------------- giro 15
+g15 = {
+    U["Google News (esclusive PlayStation)"]: [
+        voce("Ghost of Yotei 2 annunciato: esclusiva PS5 - Everyeye.it",
+             "https://www.everyeye.it/notizie/ghost-of-yotei-2-annunciato.html", 0, "", "Everyeye.it")],
+    U["Google News (uscite PS5)"]: [
+        voce("I giochi in uscita a gennaio 2027 su PS5 - SpazioGames",
+             "https://www.spaziogames.it/giochi-in-uscita-gennaio-2027-ps5/", 0, "", "SpazioGames")],
+    U["Google News (caro chip, italiano)"]: [
+        voce("Memorie NAND, nuovi rincari: le console tremano - HDblog",
+             "https://www.hdblog.it/nand-rincari-console/", 0, "", "HDblog")],
+}
+d15, n15, a15 = giro("GIRO 15 — sera: parte il riassunto", g15, ora=alle(19, 10))
+print()
+controlla("arriva UNA notifica sola: il riassunto", len(a15) == 1)
+controlla("il titolo e' «PlayStation oggi: ...»", a15 and a15[0][1].startswith("PlayStation oggi:"))
+corpo = a15[0][2] if a15 else ""
+controlla("dentro ci sono le uscite (esclusiva + riepilogo)", "Uscite e giochi (2)" in corpo)
+controlla("dentro ci sono gli sconti singoli", "Sconti PS Store" in corpo and "Spider-Man 2" in corpo)
+controlla("dentro c'e' il caro chip", "Caro chip (1)" in corpo)
+controlla("NON ci sono i saldi gia' avvisati subito stamattina", "al via i Saldi di Natale" not in corpo)
+controlla("la pagina scrive che il riassunto e' partito",
+          str(d15["stato"].get("riassuntoEsito", "")).startswith("inviato"))
+
+# ---------------------------------------------------------------- giro 16
+g16 = {U["Google News (esclusive PlayStation)"]: [
+    voce("Marathon: Bungie mostra la nuova mappa - VGC",
+         "https://www.videogameschronicle.com/news/marathon-nuova-mappa/", 0, "", "VGC")]}
+d16, n16, a16 = giro("GIRO 16 — stessa sera, piu' tardi: una notizia nuova", g16, ora=alle(21))
+print()
+controlla("nessun secondo riassunto nella stessa sera", len(a16) == 0)
+mara = per_url(n16, "marathon")
+controlla("la notizia nuova aspetta il riassunto di domani", mara and mara["avviso"] == "sera")
+
+# ---------------------------------------------------------------- giro 17
+d17, n17, a17 = giro("GIRO 17 — il giorno dopo, mattina: niente riassunto di mattina", {},
+                     ora=alle(9, giorni=1))
+print()
+controlla("di mattina il riassunto non parte", len(a17) == 0)
+
+# ---------------------------------------------------------------- giro 18
+d18, n18, a18 = giro("GIRO 18 — il giorno dopo, sera: riassunto con quello che mancava", {},
+                     ora=alle(18, 45, giorni=1))
+print()
+controlla("parte il riassunto", len(a18) == 1)
+controlla("contiene la notizia di ieri sera tardi (Marathon)", a18 and "Marathon" in a18[0][2])
+controlla("e NON ripete quelle gia' riassunte ieri", a18 and "Ghost of Yotei" not in a18[0][2])
+controlla("conta giusto: 1 novità", a18 and a18[0][1] == "PlayStation oggi: 1 novità")
+
+# ---------------------------------------------------------------- giro 19
+d19, n19, a19 = giro("GIRO 19 — due giorni dopo, sera, nessuna novita'", {},
+                     ora=alle(19, 30, giorni=2))
+print()
+controlla("nelle sere senza novita' nessun messaggio", len(a19) == 0)
+controlla("la pagina lo dice", "nessuna novità" in str(d19["stato"].get("riassuntoEsito", "")))
 
 # ---------------------------------------------------------------- resoconto
 print("\n" + "=" * 78)

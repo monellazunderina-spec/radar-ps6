@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Radar PS6 — controllo automatico delle notizie su PS6, sul caro chip e sui preordini.
+Radar PS6 — controllo automatico delle notizie su PS6, sul caro chip e sui preordini,
+e dall'11 dicembre 2026 anche su uscite tripla A, esclusive Sony, sconti del
+PlayStation Store, giochi del mese PS Plus e catalogo Extra/Premium.
 
 Gira su GitHub Actions. Non usa nessuna intelligenza artificiale, nessuna chiave a
 pagamento e nessun account: solo feed RSS pubblici e qualche pagina sorvegliata.
@@ -12,7 +14,10 @@ Cosa fa, ogni volta che parte:
   3. scarta i doppioni (stesso indirizzo oppure stesso titolo da un altro sito);
   4. decide tema, attendibilita e importanza con delle regole scritte qui sotto;
   5. aggiorna docs/dati.json, che e' quello che la pagina mostra;
-  6. manda una notifica sul telefono con ntfy.sh, solo se c'e' qualcosa che conta.
+  6. manda le notifiche sul telefono con ntfy.sh:
+       SUBITO   PS6, giochi del mese PS Plus, grandi saldi del PS Store
+       LA SERA  un solo messaggio con tutto il resto (uscite, esclusive, sconti
+                singoli, catalogo Extra/Premium, caro chip)
 
 Si cambia tutto da qui: le fonti stanno in FONTI e SENTINELLE, le parole che decidono
 l'importanza stanno nel blocco PAROLE.
@@ -106,6 +111,81 @@ P_DATA_PREZZO = ("data di uscita", "data d'uscita", "release date", "prezzo", "p
 P_RINVIO = ("rinvio", "rinviata", "rinviato", "slitta", "slittamento", "delay", "delayed",
             "postponed", "aumento di prezzo", "price increase", "piu' caro")
 
+# ----------------------------------------------------------------------------
+# Giochi, sconti e PS Plus (aggiunti l'11 dicembre 2026)
+#
+# ATTENZIONE: contiene() cerca pezzi di parola, quindi le parole corte sono
+# pericolose. «esce» sta dentro «riesce», «persona» e' anche una persona vera,
+# «may» in inglese e' ovunque. Per questo qui ci sono solo nomi e frasi lunghe.
+# ----------------------------------------------------------------------------
+
+MESI_IT = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
+           "agosto", "settembre", "ottobre", "novembre", "dicembre")
+
+P_PLAYSTATION = ("playstation", "ps5", "ps4", "psvr", "ps vr", "dualsense", "sony interactive")
+
+# --- PS Plus ---
+P_PLUS = ("playstation plus", "ps plus", "psplus", "ps+")
+# i giochi del mese (Essential): si riscattano entro il mese, per questo avvisano subito
+P_PLUS_MESE = ("giochi del mese", "giochi mensili", "giochi gratis", "giochi gratuiti",
+               "monthly games", "essential", "da riscattare", "riscattabili") + \
+              tuple(f"giochi di {m}" for m in MESI_IT) + tuple(f"plus {m}" for m in MESI_IT)
+# il catalogo Extra e Premium: arriva a meta' mese, va nel riassunto della sera
+P_PLUS_CATALOGO = ("plus extra", "plus premium", "extra e premium", "extra/premium",
+                   "extra o premium", "extra and premium", "catalogo", "game catalog",
+                   "game catalogue", "classics", "classici")
+
+# --- PlayStation Store ---
+P_STORE = ("playstation store", "ps store", "psstore")
+# i grandi saldi: avviso subito, ma una volta sola per evento (vedi PAUSA_SALDI)
+P_SALDI_GRANDI = ("saldi", "days of play", "black friday", "cyber monday", "mega march",
+                  "mid-year", "meta anno", "holiday sale", "spring sale", "summer sale",
+                  "offerte di natale", "offerte di fine anno", "offerte di primavera",
+                  "festival delle offerte")
+P_SCONTO = ("sconto", "sconti", "scontato", "scontati", "in offerta", "offerte", "ribasso",
+            "minimo storico", "meta prezzo", "a prezzo ridotto", "price drop", "discount",
+            "deals", "on sale")
+
+# --- uscite ed esclusive ---
+P_ESCLUSIVA = ("esclusiva", "esclusivo", "esclusivi", "esclusive", "exclusive", "first party",
+               "first-party", "playstation studios")
+# gli studi di Sony: se ne parla, e' gia' una notizia PlayStation
+P_STUDI = ("naughty dog", "insomniac", "santa monica studio", "guerrilla games", "sucker punch",
+           "housemarque", "bungie", "bend studio", "polyphony", "team asobi", "media molecule",
+           "haven studios", "firesprite", "nixxes", "bluepoint", "fairgames")
+# le serie di Sony
+P_SERIE_SONY = ("god of war", "the last of us", "uncharted", "horizon forbidden", "horizon zero",
+                "horizon steel", "spider-man", "spiderman", "ghost of tsushima", "ghost of yotei",
+                "gran turismo", "ratchet", "returnal", "saros", "astro bot", "marathon",
+                "intergalactic", "wolverine", "death stranding", "days gone", "demons souls",
+                "destiny 2", "helldivers", "killzone", "infamous", "sackboy", "mlb the show",
+                "until dawn", "stellar blade", "rise of the ronin")
+# le grandi serie degli altri: quelle che di solito si chiamano «tripla A»
+P_GRANDI_SERIE = ("gta 6", "gta vi", "grand theft auto", "call of duty", "assassins creed",
+                  "resident evil", "final fantasy", "metal gear", "elden ring", "fromsoftware",
+                  "battlefield", "ea sports fc", "monster hunter", "red dead", "elder scrolls",
+                  "cyberpunk", "the witcher", "street fighter", "tekken", "mortal kombat",
+                  "kingdom hearts", "dragon quest", "silent hill", "star wars", "hogwarts legacy",
+                  "batman", "007 first light", "borderlands", "indiana jones", "black myth",
+                  "crimson desert", "ghost recon", "far cry", "tomb raider", "mass effect",
+                  "dragon age", "hitman", "the elder scrolls")
+P_TRIPLA_A = ("tripla a", "tripla-a", "aaa", "kolossal", "blockbuster")
+# i riepiloghi delle uscite: «i giochi in uscita a dicembre», «le uscite della settimana»
+P_RIEPILOGO = ("giochi in uscita", "uscite della settimana", "uscite del mese", "nuove uscite",
+               "new releases", "releases this week", "in arrivo questa settimana") + \
+              tuple(f"uscite di {m}" for m in MESI_IT) + tuple(f"in uscita a {m}" for m in MESI_IT)
+
+CONSOLE = ("console", "playstation", "sony", "xbox", "ps5", "ps6", "nintendo")
+
+# Quanti giorni di silenzio dopo un avviso subito. Senza queste pause, una sola
+# notizia (i giochi del mese, i saldi di Natale) diventerebbe dieci notifiche,
+# perche' ogni sito la riprende con parole sue nei giorni successivi.
+PAUSA_PLUS = 20     # annuncio e disponibilita' dei giochi del mese: un evento solo
+PAUSA_SALDI = 10    # un grande saldo dura 1-3 settimane: un avviso all'inizio basta
+
+# Il riassunto della sera parte una volta al giorno, in questa finestra.
+SERA_DALLE = (18, 30)   # ore, minuti
+
 # Domini di cui ci si fida. Il primo gruppo e' Sony stessa: la' e' tutto ufficiale.
 DOMINI_UFFICIALI = ("blog.playstation.com", "blog.it.playstation.com", "playstation.com",
                     "direct.playstation.com", "sonyinteractive.com", "sie.com", "sony.com",
@@ -178,6 +258,27 @@ FONTI = [
     {"nome": "Eurogamer e Multiplayer (via Google News)", "tema": "ps6",
      "url": gnews('(site:eurogamer.it OR site:multiplayer.it OR site:spaziogames.it) '
                   '("PS6" OR "PlayStation 6") when:7d', "it")},
+
+    # --- giochi, sconti e PS Plus (aggiunti l'11 dicembre 2026) ---
+    # Il PlayStation Blog qui sopra e' la fonte ufficiale di tutte e tre le cose:
+    # annuncia i giochi del mese, il catalogo Extra/Premium e i saldi. Queste
+    # ricerche servono a prendere anche chi ne parla prima o meglio.
+    {"nome": "Google News (PS Plus, giochi del mese)", "tema": "plus",
+     "url": gnews('("PlayStation Plus" OR "PS Plus") ("giochi del mese" OR "giochi gratis" '
+                  'OR Essential OR mensili) when:7d', "it")},
+    {"nome": "Google News (PS Plus Extra e Premium)", "tema": "plus",
+     "url": gnews('("PlayStation Plus" OR "PS Plus") (Extra OR Premium) (catalogo OR giochi) when:7d', "it")},
+    {"nome": "Google News (sconti PS Store)", "tema": "sconti",
+     "url": gnews('("PlayStation Store" OR "PS Store") (saldi OR sconti OR offerte OR promozione) when:3d', "it")},
+    {"nome": "Google News (esclusive PlayStation)", "tema": "giochi",
+     "url": gnews('(PS5 OR PlayStation) (esclusiva OR "PlayStation Studios" OR "first party") when:3d', "it")},
+    {"nome": "Google News (studi Sony)", "tema": "giochi",
+     "url": gnews('("Naughty Dog" OR Insomniac OR "Santa Monica Studio" OR "Guerrilla Games" '
+                  'OR "Sucker Punch" OR Housemarque OR Bungie OR "Bend Studio" OR Polyphony '
+                  'OR "Team Asobi") when:3d', "en")},
+    {"nome": "Google News (uscite PS5)", "tema": "giochi",
+     "url": gnews('(PS5 OR PlayStation) ("giochi in uscita" OR "uscite della settimana" '
+                  'OR "nuove uscite" OR "tripla A") when:7d', "it")},
 ]
 
 # Pagine sorvegliate: si guarda se compare la PS6 dove si compra.
@@ -193,11 +294,28 @@ FONTI = [
 #
 P_SENTINELLA = (r"\bplaystation\s*6\b", r"\bps\s*6\b", r"\bplaystation\s*six\b")
 
+# Per dire «si puo' preordinare» non basta che PS6 compaia nella pagina: deve
+# esserci vicino un pulsante d'acquisto. Una pagina puo' nominare la PS6 per mille
+# motivi (un banner «in arrivo», un articolo); solo con «preordina» accanto e'
+# davvero il momento.
+#
+# Solo parole da PREORDINE: «aggiungi al carrello» c'e' sotto ogni PS5 in vendita,
+# e un banner «PS6 in arrivo» accanto a una PS5 farebbe scattare un falso allarme.
+# Il giorno buono, sul pulsante ci sara' scritto «Preordina».
+P_COMPRA = ("preordina", "pre-ordina", "preordine", "pre-order", "preorder",
+            "prenota ora", "prenotala")
+VICINO = 120   # caratteri di distanza massima tra «PS6» e il pulsante
+
 SENTINELLE = [
     {"nome": "PlayStation Direct", "url": "https://direct.playstation.com/it-it/",
      "controllo": "playstation"},
-    {"nome": "Amazon.it", "url": "https://www.amazon.it/s?k=playstation+6",
-     "controllo": "playstation"},
+    # AMAZON TOLTO l'11 dicembre 2026. Cercavo «playstation 6» nella ricerca di
+    # Amazon e poi controllavo se la pagina conteneva «playstation 6»: ovviamente
+    # si', perche' Amazon scrive «Risultati per: playstation 6». Un circolo vizioso.
+    # In tre giorni: due falsi allarmi (8 dicembre rosso, 9 dicembre giallo) e zero
+    # segnali veri, piu' meta' delle volte la porta chiusa (503). Per Amazon vale
+    # l'email «Avvisami», che arriva da loro.
+    #
     # MediaWorld (403), GameStop (irraggiungibile) e Unieuro (pagina diversa) bloccano
     # i programmi automatici: al primo controllo erano tutti e tre rossi. Tolti, perche'
     # tre righe sempre rosse insegnano solo a non guardare piu' il pannello. Per quei
@@ -276,13 +394,21 @@ def in_elenco(dom, nome, elenco):
     if dom and any(d in dom for d in elenco):
         return True
     n = re.sub(r"[^a-z0-9]", "", piatto(nome))
-    if len(n) < 4:
+    n = NOMI_BREVI.get(n, n)
+    if len(n) < 3:
         return False
     for d in elenco:
         r = radice(d)
-        if len(r) >= 4 and (n == r or (len(n) > 5 and n in r) or (len(r) > 5 and r in n)):
+        # uguaglianza esatta anche per i nomi di tre lettere (IGN, WSJ); i pezzi
+        # di parola solo per i nomi lunghi, altrimenti «ign» starebbe ovunque
+        if len(r) >= 3 and (n == r or (len(n) > 5 and n in r) or (len(r) > 5 and r in n)):
             return True
     return False
+
+
+# Sigle con cui Google News a volte chiama i siti, quando non manda l'indirizzo.
+NOMI_BREVI = {"vgc": "videogameschronicle", "gi": "gamesindustry", "df": "digitalfoundry",
+              "psblog": "playstation"}
 
 
 def chiave_url(url):
@@ -392,12 +518,32 @@ def notizia_da_voce(voce, fonte):
     }
 
 
+def parla_di_ps6(testo):
+    """La domanda che viene prima di tutte le altre.
+
+    Solo le notizie che parlano di PS6 possono muovere il semaforo dei preordini.
+    Prima dell'allargamento non serviva chiederselo, perche' passavano solo notizie
+    PS6; adesso passano anche i giochi, e «i preordini di Saros sono aperti» non
+    deve far gridare «PREORDINA ADESSO».
+    """
+    return contiene(testo, P_PS6 + P_NUOVA)
+
+
+def parla_di_playstation(testo):
+    if contiene(testo, P_PLAYSTATION):
+        return True
+    # «Sony» da sola puo' essere televisori o telefoni: serve anche un gioco
+    return contiene(testo, ("sony",)) and contiene(
+        testo, ("gioco", "giochi", "game", "videogioc", "console"))
+
+
 def pertinente(n):
     """Tiene fuori il rumore, senza farsi scappare il pesce grosso."""
     testo = n["titolo"] + " " + n["riassunto"]
     dom = n.get("dominio") or dominio(n["url"])
     ufficiale = n.get("ufficiale_per_dominio") or in_elenco(dom, n["fonte"], DOMINI_UFFICIALI)
 
+    # --- PS6 ---
     # dice «PS6» o «PlayStation 6»: passa sempre
     if contiene(testo, P_PS6):
         return True
@@ -405,32 +551,65 @@ def pertinente(n):
     # o se la notizia nomina Sony o PlayStation
     if contiene(testo, P_NUOVA) and (ufficiale or contiene(testo, ("playstation", "sony"))):
         return True
-    # sul blog di Sony passano anche i preordini e i grandi eventi: e' li' che si annuncia
-    if ufficiale and contiene(testo, P_PRE + P_GRANDE_EVENTO):
-        return True
     # caro chip: solo se tocca le console
-    if n["tema"] == "chip" and contiene(testo, P_CHIP) and contiene(
-            testo, ("console", "playstation", "sony", "xbox", "ps5", "ps6")):
+    if n["tema"] == "chip" and contiene(testo, P_CHIP) and contiene(testo, CONSOLE):
+        return True
+
+    # --- PS Plus e PlayStation Store ---
+    if contiene(testo, P_PLUS):
+        return True
+    if contiene(testo, P_STORE) and contiene(testo, P_SCONTO + P_SALDI_GRANDI):
+        return True
+
+    # --- uscite ed esclusive ---
+    # gli studi e le serie di Sony sono PlayStation per definizione
+    if contiene(testo, P_STUDI + P_SERIE_SONY):
+        return True
+    # il resto solo se c'entra PlayStation, e solo se e' grosso: esclusive, tripla A,
+    # grandi serie, grandi eventi, o i riepiloghi delle uscite. Le singole uscite
+    # dei giochi piccoli restano fuori: sul blog di Sony ce ne sono dieci al giorno.
+    if (ufficiale or parla_di_playstation(testo)) and contiene(
+            testo, P_ESCLUSIVA + P_GRANDI_SERIE + P_TRIPLA_A + P_GRANDE_EVENTO + P_RIEPILOGO):
         return True
     return False
 
 
 def classifica(n):
-    """Decide attendibilita' e importanza. Nessuna IA: solo le regole qui sopra."""
+    """Decide tema, attendibilita', importanza e quando avvisare.
+
+    Nessuna IA: solo le regole qui sopra. Il campo «avviso» dice cosa farne:
+      subito  -> notifica appena trovata
+      sera    -> nel riassunto della sera
+      pagina  -> solo nella pagina, nessuna notifica
+    «importanza» invece decide l'etichetta rossa «Importante» nella pagina e,
+    quando e' «bassa», che la notizia viene da un sito che non conosciamo.
+    """
     testo = n["titolo"] + " " + n["riassunto"]
     dom = n.get("dominio") or dominio(n["url"])
     ufficiale_sony = n.get("ufficiale_per_dominio") or in_elenco(dom, n["fonte"], DOMINI_UFFICIALI)
     serio = ufficiale_sony or in_elenco(dom, n["fonte"], DOMINI_SERI)
+    ps6 = parla_di_ps6(testo)
 
-    # tema
-    if contiene(testo, P_PRE):
-        n["tema"] = "preordini"
-    elif contiene(testo, P_CHIP) and not contiene(testo, P_PS6):
-        n["tema"] = "chip"
-    elif n["tema"] not in ("ps6", "chip", "preordini"):
-        n["tema"] = "ps6"
+    # --- tema: PS6 prima di tutto, poi il resto ---
+    if ps6 and contiene(testo, P_PRE):
+        tema = "preordini"
+    elif ps6:
+        tema = "ps6"
+    elif contiene(testo, P_STORE) and contiene(testo, P_SALDI_GRANDI):
+        tema = "sconti"        # i grandi saldi vincono anche se nominano PS Plus
+    elif contiene(testo, P_PLUS):
+        tema = "plus"
+    elif contiene(testo, P_STORE) and contiene(testo, P_SCONTO):
+        tema = "sconti"
+    elif contiene(testo, P_CHIP) and contiene(testo, CONSOLE):
+        tema = "chip"
+    else:
+        # quello che la fonte cercava, purche' non sia PS6: una notizia senza la
+        # parola PS6 non puo' finire tra le notizie PS6
+        tema = n["tema"] if n["tema"] in ("chip", "plus", "sconti", "giochi") else "giochi"
+    n["tema"] = tema
 
-    # attendibilita'
+    # --- attendibilita' ---
     if ufficiale_sony or (serio and contiene(testo, P_UFFICIALE) and not contiene(testo, P_VOCE)):
         n["tag"] = "ufficiale"
     elif contiene(testo, P_ANALISI) and not contiene(testo, P_VOCE):
@@ -438,21 +617,42 @@ def classifica(n):
     else:
         n["tag"] = "indiscrezione"
 
-    # importanza
-    if ufficiale_sony and contiene(testo, P_PS6 + P_NUOVA + P_GRANDE_EVENTO):
-        n["importanza"] = "alta"
-    elif contiene(testo, P_PRE_APERTI) or contiene(testo, P_PRE_PRONTI):
-        n["importanza"] = "alta"
-    elif n["tag"] == "ufficiale" and contiene(testo, P_DATA_PREZZO + P_EVENTO):
-        n["importanza"] = "alta"
-    elif serio and contiene(testo, P_RINVIO):
-        n["importanza"] = "alta"
-    elif serio and (contiene(testo, P_DATA_PREZZO) or n["tema"] == "chip"):
-        n["importanza"] = "media"
-    elif serio:
-        n["importanza"] = "media"
+    # --- importanza e avviso, tema per tema ---
+    if not serio:
+        imp = "bassa"
+    elif tema in ("ps6", "preordini"):
+        if ufficiale_sony and contiene(testo, P_PS6 + P_NUOVA + P_GRANDE_EVENTO):
+            imp = "alta"
+        elif contiene(testo, P_PRE_APERTI) or contiene(testo, P_PRE_PRONTI):
+            imp = "alta"
+        elif n["tag"] == "ufficiale" and contiene(testo, P_DATA_PREZZO + P_EVENTO):
+            imp = "alta"
+        elif contiene(testo, P_RINVIO):
+            imp = "alta"
+        else:
+            imp = "media"
+    elif tema == "chip":
+        # un aumento di prezzo delle console per colpa delle memorie tocca il budget
+        imp = "alta" if contiene(testo, P_RINVIO) else "media"
+    elif tema == "plus":
+        mese = contiene(testo, P_PLUS_MESE) and not contiene(testo, P_PLUS_CATALOGO)
+        imp = "alta" if mese else "media"
+    elif tema == "sconti":
+        imp = "alta" if contiene(testo, P_SALDI_GRANDI) else "media"
+    else:  # giochi
+        grosso = (contiene(testo, P_ESCLUSIVA + P_STUDI + P_SERIE_SONY + P_TRIPLA_A)
+                  or (ufficiale_sony and contiene(testo, P_GRANDE_EVENTO)))
+        imp = "alta" if grosso else "media"
+    n["importanza"] = imp
+
+    if imp == "bassa":
+        n["avviso"] = "pagina"
+    elif tema in ("ps6", "preordini"):
+        n["avviso"] = "subito"                       # PS6: sempre subito, come prima
+    elif tema in ("plus", "sconti", "chip") and imp == "alta":
+        n["avviso"] = "subito"                       # giochi del mese, grandi saldi, rincari
     else:
-        n["importanza"] = "bassa"
+        n["avviso"] = "sera"                         # tutto il resto, la sera
 
     n.pop("ufficiale_per_dominio", None)
     n.pop("dominio", None)
@@ -475,10 +675,19 @@ def testo_visibile(html):
     return piatto(pulisci(h))
 
 
+def si_puo_comprare(testo):
+    """Vero se accanto a «PS6» c'e' un pulsante d'acquisto o di preordine."""
+    for m in re.finditer("|".join(P_SENTINELLA), testo):
+        finestra = testo[max(0, m.start() - VICINO): m.end() + VICINO]
+        if any(p in finestra for p in P_COMPRA):
+            return True
+    return False
+
+
 def guarda_sentinelle():
     esiti = []
     for s in SENTINELLE:
-        e = {"nome": s["nome"], "url": s["url"], "stato": "", "trovato": False}
+        e = {"nome": s["nome"], "url": s["url"], "stato": "", "trovato": False, "compra": False}
         try:
             r = requests.get(s["url"], timeout=ATTESA, headers={
                 "User-Agent": UA,
@@ -492,8 +701,10 @@ def guarda_sentinelle():
                 if s["controllo"] and s["controllo"] not in testo:
                     e["stato"] = "da controllare (pagina diversa dal previsto)"
                 elif any(re.search(p, testo) for p in P_SENTINELLA):
-                    e["stato"] = "PS6 compare nella pagina"
                     e["trovato"] = True
+                    e["compra"] = si_puo_comprare(testo)
+                    e["stato"] = ("PS6 compare con un pulsante di preordine" if e["compra"]
+                                  else "PS6 compare nella pagina (senza pulsante d'acquisto)")
                 else:
                     e["stato"] = "nessun segnale"
         except requests.Timeout:
@@ -508,62 +719,111 @@ def guarda_sentinelle():
 # Semaforo e fase
 # ----------------------------------------------------------------------------
 
+ORE_RIENTRO = 48   # dopo quante ore un giallo da solo avvistamento si spegne
+
+
 def aggiorna_semaforo(stato, nuove, sentinelle):
     """Il semaforo sale da solo, ma non scende mai da solo: scendere e' una decisione
-    tua, non di uno script. Si corregge a mano in docs/dati.json se serve."""
+    tua, non di uno script. Si corregge a mano in docs/dati.json se serve.
+
+    UNA eccezione, nata dal 9 dicembre 2026: un giallo acceso SOLTANTO da un
+    avvistamento in negozio, che non si ripete e che nessuna notizia conferma, si
+    spegne da solo dopo ORE_RIENTRO ore. Quel giorno un falso avvistamento su Amazon
+    ha lasciato il semaforo giallo per tre giorni, con scritto «ci siamo quasi».
+    """
     ordine = ["non-ancora", "preparati", "adesso", "chiusi"]
     prima = stato.get("preordine", "non-ancora")
     if prima not in ordine:
         prima = "non-ancora"
-    dopo = prima
-    motivo = ""
 
-    serie = [n for n in nuove if n["tag"] in ("ufficiale", "analisi") or n["importanza"] != "bassa"]
+    # Possono muovere il semaforo solo le notizie che (1) parlano di PS6 e (2) vengono
+    # da una fonte seria o ufficiale. La (1) e' nuova: con giochi e sconti dentro,
+    # «i preordini di Saros sono aperti» dal blog di Sony accendeva il rosso. La (2)
+    # evita che un sito sconosciuto basti da solo a gridare «adesso».
+    serie = [n for n in nuove
+             if n["importanza"] != "bassa" and parla_di_ps6(n["titolo"] + " " + n["riassunto"])]
 
-    # Due conferme di fila prima di gridare «adesso». Una pagina puo' ingannare una
-    # volta sola per sbaglio, e gridare al lupo e' il modo piu' sicuro per far
-    # ignorare l'avviso vero. Al primo avvistamento si passa al giallo e si avvisa
-    # comunque subito, quindi non si perde tempo: cambia solo il tono.
+    # --- cosa dicono i negozi ---
+    # Due conferme di fila prima di gridare «adesso», e conta solo PS6 accanto a un
+    # pulsante di preordine. Una pagina puo' ingannare una volta sola per sbaglio,
+    # e gridare al lupo e' il modo piu' sicuro per far ignorare l'avviso vero. Al
+    # primo avvistamento si passa al giallo e si avvisa comunque subito, quindi non
+    # si perde tempo: cambia solo il tono.
     conferme = dict(stato.get("confermeNegozi") or {})
+    acquisto = dict(stato.get("confermeAcquisto") or {})
     for s in sentinelle:
         conferme[s["nome"]] = (conferme.get(s["nome"], 0) + 1) if s["trovato"] else 0
-    stato["confermeNegozi"] = conferme
+        acquisto[s["nome"]] = (acquisto.get(s["nome"], 0) + 1) if s.get("compra") else 0
+    # i negozi tolti non devono restare in memoria con un contatore vecchio
+    nomi = {s["nome"] for s in sentinelle}
+    stato["confermeNegozi"] = {k: v for k, v in conferme.items() if k in nomi}
+    stato["confermeAcquisto"] = {k: v for k, v in acquisto.items() if k in nomi}
     colpiti = [s["nome"] for s in sentinelle if s["trovato"]]
-    sicuri = [n for n in colpiti if conferme.get(n, 0) >= 2]
-    avvistamento = bool(colpiti) and not sicuri and any(conferme[n] == 1 for n in colpiti)
+    sicuri = [n for n in colpiti if acquisto.get(n, 0) >= 2]
+    avvistamento = bool(colpiti) and not sicuri and any(conferme.get(n) == 1 for n in colpiti)
 
+    livello_negozi, motivo_negozi = None, ""
     if sicuri:
-        dopo = "adesso"
-        motivo = f"PS6 e' comparsa su {', '.join(sicuri)}, confermato due volte di fila"
+        livello_negozi = "adesso"
+        motivo_negozi = f"PS6 si puo' preordinare su {', '.join(sicuri)}: confermato due volte di fila"
     elif colpiti:
-        if prima == "non-ancora":
-            dopo = "preparati"
-        motivo = f"PS6 sembra comparsa su {', '.join(colpiti)}: vai a controllare di persona"
+        livello_negozi = "preparati"
+        motivo_negozi = f"PS6 sembra comparsa su {', '.join(colpiti)}: vai a controllare di persona"
+
+    # --- cosa dicono le notizie (contano anche se un negozio ha gia' parlato) ---
+    livello_notizie, motivo_notizie = None, ""
+    for n in serie:
+        if contiene(n["titolo"] + " " + n["riassunto"], P_PRE_APERTI):
+            livello_notizie, motivo_notizie = "adesso", n["titolo"]
+            break
     else:
         for n in serie:
-            if contiene(n["titolo"] + " " + n["riassunto"], P_PRE_APERTI):
-                dopo, motivo = "adesso", n["titolo"]
+            t = n["titolo"] + " " + n["riassunto"]
+            if contiene(t, P_PRE_PRONTI) or (n["tag"] == "ufficiale" and contiene(t, P_EVENTO)):
+                livello_notizie, motivo_notizie = "preparati", n["titolo"]
                 break
-        else:
-            for n in serie:
-                t = n["titolo"] + " " + n["riassunto"]
-                if contiene(t, P_PRE_PRONTI) or (n["tag"] == "ufficiale" and contiene(t, P_EVENTO)):
-                    if prima == "non-ancora":
-                        dopo, motivo = "preparati", n["titolo"]
-                    break
 
-    if ordine.index(dopo) < ordine.index(prima):
-        dopo, motivo = prima, ""
+    # --- il piu' alto vince, e non si scende mai (salvo il rientro qui sotto) ---
+    dopo = max([prima] + [x for x in (livello_negozi, livello_notizie) if x], key=ordine.index)
+    if livello_notizie and ordine.index(livello_notizie) >= ordine.index(livello_negozi or "non-ancora"):
+        motivo = motivo_notizie
+    else:
+        motivo = motivo_negozi
 
-    # la fase del percorso sale di conseguenza, mai all'indietro
-    fase = int(stato.get("fase") or 1)
+    # ricordo se il giallo e' nato SOLO da un avvistamento, per poterlo spegnere
+    fase_base = int(stato.get("fase") or 1)
+    if livello_notizie or dopo == "adesso":
+        stato.pop("gialloDaAvvistamento", None)        # confermato da altro: resta
+    elif prima == "non-ancora" and dopo == "preparati":
+        stato["gialloDaAvvistamento"] = {"quando": iso(), "fase": fase_base}
+
+    giallo = stato.get("gialloDaAvvistamento")
+    # le 48 ore si contano dall'ULTIMO avvistamento: se si ripete, il conto riparte
+    if colpiti and isinstance(giallo, dict) and not livello_notizie and dopo == "preparati":
+        giallo["quando"] = iso()
+    if (prima == "preparati" and dopo == "preparati" and not colpiti
+            and isinstance(giallo, dict)):
+        try:
+            acceso = datetime.fromisoformat(giallo.get("quando") or "")
+            scaduto = adesso() - acceso >= timedelta(hours=ORE_RIENTRO)
+        except (ValueError, TypeError):
+            scaduto = False
+        if scaduto:
+            dopo = "non-ancora"
+            motivo = ("l'avvistamento in negozio non si e' piu' ripetuto e nessuna notizia "
+                      "lo ha confermato: era un falso allarme")
+            fase_base = int(giallo.get("fase") or 1)
+            stato.pop("gialloDaAvvistamento", None)
+
+    # la fase del percorso sale di conseguenza, mai all'indietro (salvo il rientro)
+    fase = fase_base
     if dopo == "adesso":
         fase = max(fase, 4)
     elif dopo == "preparati":
         fase = max(fase, 2)
-    for n in nuove:
+    for n in serie:
         t = n["titolo"] + " " + n["riassunto"]
-        if n["tag"] == "ufficiale" and contiene(t, P_PS6 + P_NUOVA):
+        if n["tag"] == "ufficiale":
             fase = max(fase, 2)
             if contiene(t, P_DATA_PREZZO):
                 fase = max(fase, 3)
@@ -616,11 +876,20 @@ def manda_notifica(titolo, corpo, priorita="default", click="", tag="satellite")
         return f"non partita ({type(e).__name__})"
 
 
+TEMI_PS6 = ("ps6", "preordini", "chip")
+
+
 def componi(nuove, semaforo, prima, motivo, pagina, avvistamento=False):
-    """Il testo della notifica: poche righe, la cosa piu' importante per prima."""
-    alte = [n for n in nuove if n["importanza"] == "alta"]
-    medie = [n for n in nuove if n["importanza"] == "media"]
+    """La notifica PS6: poche righe, la cosa piu' importante per prima.
+
+    Guarda solo le notizie PS6 (e i rincari da caro chip) da avvisare subito:
+    giochi, sconti e PS Plus hanno le loro notifiche, o vanno nel riassunto.
+    """
+    da_dire = [n for n in nuove if n.get("tema") in TEMI_PS6 and n.get("avviso") == "subito"]
+    alte = [n for n in da_dire if n["importanza"] == "alta"]
+    medie = [n for n in da_dire if n["importanza"] == "media"]
     forti = alte or medie
+    nuove = da_dire   # «e altre N novita'» conta solo queste
 
     if semaforo == "adesso" and semaforo != prima:
         prima_riga = "PS6 – PREORDINA ADESSO"
@@ -637,10 +906,14 @@ def componi(nuove, semaforo, prima, motivo, pagina, avvistamento=False):
                 "high", pagina, "warning")
 
     if semaforo != prima:
-        nomi = {"preparati": "Preparati al preordine", "chiusi": "Preordini esauriti"}
+        nomi = {"preparati": "Preparati al preordine", "chiusi": "Preordini esauriti",
+                "non-ancora": "falso allarme rientrato"}
+        rientro = semaforo == "non-ancora"
         return ("PS6: " + nomi.get(semaforo, semaforo),
-                (motivo or "") + "\n" + cosa_fare(semaforo, {}), "high",
-                (forti[0]["url"] if forti else pagina), "warning")
+                (motivo or "") + "\n" + cosa_fare(semaforo, {}),
+                "default" if rientro else "high",
+                pagina if rientro else (forti[0]["url"] if forti else pagina),
+                "white_check_mark" if rientro else "warning")
 
     if alte:
         n = alte[0]
@@ -655,6 +928,93 @@ def componi(nuove, semaforo, prima, motivo, pagina, avvistamento=False):
                 (n["riassunto"] or n["fonte"]) + resto, "default", n["url"], "satellite")
 
     return "", "", "", "", ""
+
+
+ORDINE_IMP = {"alta": 0, "media": 1, "bassa": 2}
+
+
+def componi_tema(voci, prefisso, priorita, tag, gia_detto=()):
+    """Notifica subito per i giochi del mese o per i grandi saldi: la notizia piu'
+    forte, e quante altre ne parlano.
+
+    gia_detto: se il titolo nomina gia' il tema, il prefisso non si aggiunge,
+    altrimenti si legge «PS Plus: PS Plus gennaio...».
+    """
+    n = sorted(voci, key=lambda x: ORDINE_IMP.get(x["importanza"], 3))[0]
+    titolo = pulisci(n["titolo"], 80)
+    if not contiene(titolo, gia_detto):
+        titolo = prefisso + titolo
+    resto = f"\n(ne parlano altre {len(voci) - 1})" if len(voci) > 1 else ""
+    return (titolo, (n["riassunto"] or n["fonte"]) + resto, priorita, n["url"], tag)
+
+
+def in_pausa(stato, chiave, giorni, ora):
+    """Vero se l'ultimo avviso di questo tipo e' piu' recente di «giorni»."""
+    try:
+        quando = datetime.fromisoformat(stato.get(chiave) or "")
+        return (ora - quando) < timedelta(days=giorni)
+    except (ValueError, TypeError):
+        return False
+
+
+TITOLI_RIASSUNTO = {
+    "plus": "PS Plus",
+    "sconti": "Sconti PS Store",
+    "giochi": "Uscite e giochi",
+    "chip": "Caro chip",
+    "ps6": "PS6",
+    "preordini": "Preordini",
+}
+
+
+def riassunto_serale(notizie, stato, ora):
+    """Il messaggio della sera: tutto quello che non e' stato detto subito.
+
+    Parte una volta al giorno, alla prima esecuzione dopo le 18:30. Se una sera
+    nessun controllo cade nella finestra, niente si perde: la sera dopo il
+    riassunto raccoglie anche il giorno prima (fino a tre giorni indietro).
+    Se non c'e' niente da dire, non manda niente.
+    Restituisce (titolo, corpo, quante) oppure None.
+    """
+    if (ora.hour, ora.minute) < SERA_DALLE:
+        return None
+    oggi = ora.strftime("%Y-%m-%d")
+    if str(stato.get("ultimoRiassunto") or "")[:10] == oggi:
+        return None
+
+    dal = ora - timedelta(hours=24)
+    try:
+        dal = max(datetime.fromisoformat(stato["ultimoRiassunto"]), ora - timedelta(days=3))
+    except (KeyError, TypeError, ValueError):
+        pass
+
+    voci = []
+    for n in notizie:
+        if n.get("avviso") != "sera":
+            continue
+        try:
+            if datetime.fromisoformat(n.get("trovata") or "") > dal:
+                voci.append(n)
+        except (ValueError, TypeError):   # TypeError: una data senza fuso orario
+            continue
+
+    stato["ultimoRiassunto"] = iso(ora)
+    if not voci:
+        stato["riassuntoEsito"] = f"nessuna novità da riassumere ({ora:%d/%m alle %H:%M})"
+        return None
+
+    righe = []
+    for tema in TITOLI_RIASSUNTO:
+        gruppo = sorted((n for n in voci if n.get("tema") == tema),
+                        key=lambda x: ORDINE_IMP.get(x["importanza"], 3))
+        if not gruppo:
+            continue
+        righe.append(f"{TITOLI_RIASSUNTO[tema]} ({len(gruppo)})")
+        for n in gruppo[:3]:
+            righe.append("· " + pulisci(n["titolo"], 78))
+        if len(gruppo) > 3:
+            righe.append(f"  …e altre {len(gruppo) - 3} nella pagina")
+    return f"PlayStation oggi: {len(voci)} novità", "\n".join(righe), len(voci)
 
 
 # ----------------------------------------------------------------------------
@@ -725,8 +1085,9 @@ def main():
             # Dopo il primo controllo vero: «bassa» ormai vuol dire «sito che non
             # conosciamo», e sono quasi sempre aggregatori che riscrivono notizie
             # altrui. Riempivano la pagina di nulla, quindi restano fuori. Fanno
-            # eccezione i preordini: li' conta la velocita', non chi lo scrive.
-            if n["importanza"] == "bassa" and not contiene(n["titolo"] + " " + n["riassunto"], P_PRE):
+            # eccezione i preordini PS6: li' conta la velocita', non chi lo scrive
+            # (restano visibili in pagina, ma non possono muovere il semaforo).
+            if n["importanza"] == "bassa" and n["tema"] != "preordini":
                 visti.add(k)
                 scartate += 1
                 continue
@@ -778,15 +1139,56 @@ def main():
         dati["repo"] = f"https://github.com/{REPO}"
         dati["pagina"] = indirizzo_pagina()
 
-    # --- notifica (prima di salvare, cosi' l'esito finisce nella pagina) ---
-    # Toccando la notifica si apre il Radar, mai il codice su GitHub.
+    # --- notifiche (prima di salvare, cosi' l'esito finisce nella pagina) ---
+    # Toccando una notifica si apre l'articolo o il Radar, mai il codice su GitHub.
     pagina = dati.get("pagina") or indirizzo_pagina()
+    ora = adesso()
+    esiti = []
+
+    def manda(titolo, corpo, prio, click, tag):
+        esito = str(manda_notifica(titolo, corpo, prio, click or pagina, tag))
+        esiti.append(f"{esito} — «{pulisci(titolo, 70)}»")
+        return esito.startswith("inviata")
+
+    # 1. PS6: come sempre, subito
     titolo, corpo, prio, click, tag = componi(nuove, semaforo, prima, motivo, pagina, avvistamento)
     if titolo:
-        esito = manda_notifica(titolo, corpo, prio, click or pagina, tag)
-        stato["ultimaNotifica"] = f"{esito} — «{pulisci(titolo, 70)}»"
+        manda(titolo, corpo, prio, click, tag)
+
+    # 2. i giochi del mese PS Plus e 3. i grandi saldi: subito, ma una volta per evento.
+    #    Se sono in pausa, o se la notifica non parte, finiscono nel riassunto della
+    #    sera: cosi' non si perdono mai.
+    for tema, chiave, giorni, prefisso, prio, tag, gia_detto in (
+            ("plus", "ultimoAvvisoPlus", PAUSA_PLUS, "PS Plus: ", "high", "gift", P_PLUS),
+            ("sconti", "ultimoAvvisoSaldi", PAUSA_SALDI, "PS Store: ", "default", "moneybag", P_STORE)):
+        voci = [n for n in nuove if n.get("tema") == tema and n.get("avviso") == "subito"]
+        if not voci:
+            continue
+        if in_pausa(stato, chiave, giorni, ora):
+            print(f"[{tema}] gia' avvisato da meno di {giorni} giorni: va nel riassunto")
+            inviata = False
+        else:
+            inviata = manda(*componi_tema(voci, prefisso, prio, tag, gia_detto))
+            if inviata:
+                stato[chiave] = iso(ora)
+        if not inviata:
+            for n in voci:
+                n["avviso"] = "sera"
+
+    # 4. il riassunto della sera: tutto il resto, in un solo messaggio
+    r = riassunto_serale(nuove + vecchie, stato, ora)
+    if r:
+        t_r, c_r, quante = r
+        inviato = manda(t_r, c_r, "default", pagina, "video_game")
+        stato["riassuntoEsito"] = (f"{'inviato' if inviato else 'NON inviato'} il "
+                                   f"{ora:%d/%m alle %H:%M}, con {quante} novità")
+    elif not stato.get("riassuntoEsito"):
+        stato["riassuntoEsito"] = "il primo partirà stasera dopo le 18:30"
+
+    if esiti:
+        stato["ultimaNotifica"] = " · ".join(esiti)
     else:
-        print("[esito] Nessuna novita' importante: niente notifica.")
+        print("[esito] Niente da avvisare subito.")
         stato["ultimaNotifica"] = "nessuna: niente di importante da dire"
 
     # Notifica di prova: serve solo a controllare che il telefono suoni ancora.
@@ -798,7 +1200,11 @@ def main():
             f"Controllo delle {stato['ultimoControllo'][11:16]}: "
             f"{len(nuove)} notizie nuove, {len(dati['notizie'])} in pagina.",
             "default", pagina, "white_check_mark")
-        stato["ultimaNotifica"] = f"{esito} — notifica di prova"
+        # si AGGIUNGE all'elenco, non lo sostituisce: il 9 dicembre la prova aveva
+        # cancellato dal registro l'avviso vero «controlla i negozi» partito insieme
+        prova = f"{esito} — notifica di prova"
+        vere = stato.get("ultimaNotifica", "")
+        stato["ultimaNotifica"] = prova if vere.startswith("nessuna") else f"{vere} · {prova}"
 
     salva(FILE_DATI, dati)
     salva(FILE_VISTI, {"chiavi": sorted(visti)[-MAX_VISTI:]})

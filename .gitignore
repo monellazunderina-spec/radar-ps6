@@ -1,0 +1,3 @@
+# file che Python crea da solo: non servono e cambiano a ogni esecuzione
+__pycache__/
+*.pyc
