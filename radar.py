@@ -72,7 +72,9 @@ P_NUOVA = ("next playstation", "next-gen playstation", "next gen playstation",
            "prossima generazione di console", "console di prossima generazione")
 
 # Solo i grandi appuntamenti: e' li' che si annuncia una console, non nei post sui giochi.
-P_GRANDE_EVENTO = ("state of play", "playstation showcase", "showcase")
+# NON «showcase» da solo: «God of War: il nuovo trailer showcases...» contiene
+# «showcase», e cosi' un trailer era finito tra le notizie PS6 con importanza alta.
+P_GRANDE_EVENTO = ("state of play", "playstation showcase")
 
 # preordini: "aperti" fa scattare l'allarme rosso, "pronti" fa scattare il giallo
 P_PRE_APERTI = ("preordini aperti", "preordini sono aperti", "preordine aperto", "preordinabile",
@@ -87,9 +89,18 @@ P_PRE_PRONTI = ("preordini apriranno", "apertura dei preordini", "data dei preor
                 "preorder registration", "invito per il preordine", "queue")
 P_PRE = P_PRE_APERTI + P_PRE_PRONTI + ("preordin", "pre-ordin", "preorder", "pre-order", "prenotazion")
 
-P_CHIP = ("dram", "nand", "gddr", "hbm", "memorie", "memoria", " ram", "ram ", "chip",
+P_CHIP = ("dram", "nand", "gddr", "hbm", "memorie", "memoria", "chip",
           "wafer", "foundry", "trendforce", "prezzi della memoria", "memory price",
           "memory prices", "caro chip", "costo delle memorie")
+# «RAM» va cercata come parola intera. Prima era nella lista come " ram", con lo
+# spazio davanti: ma contiene() toglie gli spazi dagli schemi, e «ram» trovava
+# «framerate», «programma», «Instagram». Cosi' «GTA 6 crasha, come risolvere i
+# problemi di framerate» era finito nel caro chip.
+RE_RAM = re.compile(r"\bram\b")
+
+
+def parla_di_chip(testo):
+    return contiene(testo, P_CHIP) or bool(RE_RAM.search(piatto(testo)))
 
 P_EVENTO = ("state of play", "playstation showcase", "showcase", "presentazione",
             "evento", "conferenza", "reveal", "annuncio")
@@ -134,14 +145,75 @@ P_PLUS_MESE = ("giochi del mese", "giochi mensili", "giochi gratis", "giochi gra
 P_PLUS_CATALOGO = ("plus extra", "plus premium", "extra e premium", "extra/premium",
                    "extra o premium", "extra and premium", "catalogo", "game catalog",
                    "game catalogue", "classics", "classici")
+# Per avvisare subito serve un ANNUNCIO, non un articolo che ne parla. L'11 dicembre
+# 2026 il primo controllo vero ha avvisato per «previsioni e speculazioni sui giochi
+# gratis di gennaio» e «quando saranno annunciati?»: tre speculazioni, zero annunci,
+# e la pausa di 20 giorni avrebbe poi zittito l'annuncio vero.
+P_ANNUNCIO = ("annunciat", "svelat", "ufficial", "ecco i giochi", "ecco i nuovi", "ecco l'elenco",
+              "elenco completo", "lista completa", "sono disponibili", "disponibili da",
+              "disponibili ora", "ora disponibili", "riscattabili", "da riscattare",
+              "announced", "revealed", "confirmed", "available now", "giochi mensili")
+# Speculazioni e domande: valgono per PS Plus e per i saldi
+P_SPECULAZIONE = ("previsioni", "previsione", "speculazion", "pronostic", "predizion",
+                  "prediction", "quando saranno", "quando annunciano", "quando arrivano",
+                  "quando escono", "quando iniziano", "quando partono", "quali saranno",
+                  "potrebbero", "could be", "might be", "rumor", "rumour", "leak", "indiscrezion",
+                  "wishlist", "speriamo", "vorremmo", "ci aspettiamo", "cosa aspettarsi")
+
+
+def e_speculazione(titolo, testo):
+    """Un titolo con il punto interrogativo non annuncia niente: chiede."""
+    return "?" in titolo or contiene(testo, P_SPECULAZIONE)
+
+
+# Per il semaforo PS6 serve una regola piu' stretta di P_SPECULAZIONE, che contiene
+# «quando arrivano»: «I preordini PS6 sono aperti, ecco quando arrivano le console»
+# e' una notizia vera e non deve essere zittita.
+#
+# IL DIFETTO PIU' GRAVE TROVATO, presente dall'8 dicembre: «PS6 preorders: when will
+# they go live at PlayStation Direct?» contiene «go live» e accendeva il ROSSO con
+# «PREORDINA ADESSO». Nei mesi prima del lancio articoli cosi' escono a decine. E poi,
+# il giorno vero, il semaforo era gia' rosso e la notizia vera non suonava piu'.
+P_SPECULAZIONE_PS6 = ("when will", "when do", "when does", "when are", "could open",
+                      "could go live", "might", "expected to", "rumor", "rumour", "leak",
+                      "indiscrezion", "previsioni", "potrebbero", "dovrebbero", "si dice",
+                      "insider", "reportedly", "speculazion", "pronostic")
+
+
+def e_speculazione_ps6(titolo, testo):
+    return "?" in titolo or contiene(testo, P_SPECULAZIONE_PS6)
 
 # --- PlayStation Store ---
 P_STORE = ("playstation store", "ps store", "psstore")
-# i grandi saldi: avviso subito, ma una volta sola per evento (vedi PAUSA_SALDI)
+# i grandi saldi: avviso subito, ma una volta sola per evento (vedi PAUSA_SALDI).
+# «al via», «dà il via», «the game awards» aggiunti dopo il primo controllo vero:
+# «Il PlayStation Store dà il via agli sconti dei The Game Awards» era un saldo
+# su tutto il negozio, fino al 90%, e non era stato riconosciuto.
 P_SALDI_GRANDI = ("saldi", "days of play", "black friday", "cyber monday", "mega march",
                   "mid-year", "meta anno", "holiday sale", "spring sale", "summer sale",
                   "offerte di natale", "offerte di fine anno", "offerte di primavera",
-                  "festival delle offerte")
+                  "festival delle offerte", "al via", "da il via", "partono gli sconti",
+                  "iniziano gli sconti", "the game awards", "sconti di fine anno", "promozione")
+# Ogni saldo ha il suo nome: la pausa vale per QUEL saldo. I saldi dei The Game
+# Awards a meta' dicembre non devono zittire quelli di fine anno una settimana dopo.
+SALDI_EVENTI = (
+    ("game awards", ("game awards",)),
+    ("natale", ("natale", "natalizi", "christmas", "holiday")),
+    ("fine anno", ("fine anno", "capodanno", "end of year", "new year")),
+    ("days of play", ("days of play",)),
+    ("black friday", ("black friday", "cyber monday")),
+    ("mega march", ("mega march",)),
+    ("meta anno", ("meta anno", "mid-year", "mid year")),
+    ("primavera", ("primavera", "spring")),
+    ("estate", ("estate", "estivi", "summer")),
+)
+
+
+def evento_saldi(testo):
+    for nome, parole in SALDI_EVENTI:
+        if contiene(testo, parole):
+            return nome
+    return "generico"
 P_SCONTO = ("sconto", "sconti", "scontato", "scontati", "in offerta", "offerte", "ribasso",
             "minimo storico", "meta prezzo", "a prezzo ridotto", "price drop", "discount",
             "deals", "on sale")
@@ -170,6 +242,23 @@ P_GRANDI_SERIE = ("gta 6", "gta vi", "grand theft auto", "call of duty", "assass
                   "crimson desert", "ghost recon", "far cry", "tomb raider", "mass effect",
                   "dragon age", "hitman", "the elder scrolls")
 P_TRIPLA_A = ("tripla a", "tripla-a", "aaa", "kolossal", "blockbuster")
+# «Importante» tra le uscite solo per le notizie vere: annunci, date, rinvii,
+# grandi eventi, vendite. Al primo controllo vero era «importante» tutto quello
+# che nominava una serie Sony, compresi un anniversario e una promo di patatine.
+P_NOTIZIA_GROSSA = ("annunciat", "annuncio", "announced", "announces", "announcement",
+                    "reveal", "svelat", "data di uscita", "release date", "uscira",
+                    "uscita fissata", "arriva il", "in arrivo il", "esce il", "rinviat",
+                    "rimandat", "delay", "slitta", "state of play", "playstation showcase",
+                    "showcase dedicat", "evento dedicat", "presentat", "disponibile da oggi",
+                    "disponibile ora", "ora disponibile", "out now", "launches today",
+                    "available now", "copie vendute", "milioni di copie", "vendite")
+# Cose che non sono notizie: guide, anniversari, gadget, offerte su Amazon, regali.
+# Valgono per tutto tranne PS6: «guida al preordine PS6» resta dentro.
+P_RUMORE = ("come risolvere", "risolvere i problemi", "la guida", "guida ai", "guida al",
+            "guida completa", "guida per", "trucchi", "walkthrough", "how to", "tips and tricks",
+            "collectors edition", "su amazon", "snack", "merchandise", "action figure",
+            "gadget", "wrap-up", "wrap up", "statistiche playstation", "compie", "anniversario",
+            "anni fa", "regali", "gift guide", "quiz", "sondaggio", "meme")
 # i riepiloghi delle uscite: «i giochi in uscita a dicembre», «le uscite della settimana»
 P_RIEPILOGO = ("giochi in uscita", "uscite della settimana", "uscite del mese", "nuove uscite",
                "new releases", "releases this week", "in arrivo questa settimana") + \
@@ -245,9 +334,13 @@ FONTI = [
     # --- fonti dirette. Se una smette di rispondere, la pagina lo dice. ---
     {"nome": "PlayStation Blog Italia", "tema": "ps6", "ufficiale": True,
      "url": "https://blog.it.playstation.com/feed/", "solo_se_pertinente": True},
-    {"nome": "PlayStation Blog", "tema": "ps6", "ufficiale": True,
+    # Il blog inglese e VGC solo per PS6: per giochi, sconti e PS Plus basta il blog
+    # italiano. Al primo controllo vero il blog pubblicava lo stesso articolo in due
+    # lingue («Gran Turismo 7 Spec IV arriva domani» / «...launches today») e il
+    # radar li prendeva tutti e due, perche' il confronto dei titoli non vede le lingue.
+    {"nome": "PlayStation Blog", "tema": "ps6", "ufficiale": True, "solo_ps6": True,
      "url": "https://blog.playstation.com/feed/", "solo_se_pertinente": True},
-    {"nome": "Video Games Chronicle", "tema": "ps6",
+    {"nome": "Video Games Chronicle", "tema": "ps6", "solo_ps6": True,
      "url": "https://www.videogameschronicle.com/feed/", "solo_se_pertinente": True},
     {"nome": "Multiplayer.it", "tema": "ps6",
      "url": "https://multiplayer.it/feed/rss/news/", "solo_se_pertinente": True},
@@ -272,10 +365,12 @@ FONTI = [
      "url": gnews('("PlayStation Store" OR "PS Store") (saldi OR sconti OR offerte OR promozione) when:3d', "it")},
     {"nome": "Google News (esclusive PlayStation)", "tema": "giochi",
      "url": gnews('(PS5 OR PlayStation) (esclusiva OR "PlayStation Studios" OR "first party") when:3d', "it")},
+    # in italiano: in inglese restituiva 45 voci, 35 da siti sconosciuti, e le stesse
+    # notizie gia' coperte dai siti italiani
     {"nome": "Google News (studi Sony)", "tema": "giochi",
      "url": gnews('("Naughty Dog" OR Insomniac OR "Santa Monica Studio" OR "Guerrilla Games" '
                   'OR "Sucker Punch" OR Housemarque OR Bungie OR "Bend Studio" OR Polyphony '
-                  'OR "Team Asobi") when:3d', "en")},
+                  'OR "Team Asobi") when:3d', "it")},
     {"nome": "Google News (uscite PS5)", "tema": "giochi",
      "url": gnews('(PS5 OR PlayStation) ("giochi in uscita" OR "uscite della settimana" '
                   'OR "nuove uscite" OR "tripla A") when:7d', "it")},
@@ -435,6 +530,30 @@ def somiglianza(a, b):
     return len(a & b) / len(a | b)
 
 
+def e_doppione(titolo, testo, tok, titoli_recenti):
+    """Stessa notizia gia' vista, ripresa da un altro sito con parole sue?
+
+    ATTENZIONE, il difetto piu' grave trovato l'11 dicembre 2026, presente dall'8:
+    «PS6 preorders are live now at PlayStation Direct» somiglia 0,62 a «PS6
+    preorders: when will they go live at PlayStation Direct?», uscito giorni prima.
+    Con la soglia a 0,55 la notizia dei preordini aperti sarebbe stata SCARTATA come
+    doppione. Per questo le notizie PS6 sui preordini non si scartano mai per
+    somiglianza: meglio un doppione in pagina che perdere l'avviso.
+    """
+    ps6 = parla_di_ps6(testo)
+    if ps6 and contiene(testo, P_PRE_APERTI + P_PRE_PRONTI + P_PRE):
+        return False
+    for t in titoli_recenti:
+        if somiglianza(tok, t) >= 0.55:
+            return True
+        # Fuori da PS6 si e' piu' severi: se il titolo piu' corto sta quasi tutto
+        # dentro l'altro, e' la stessa notizia («God of War Laufey torna con il
+        # trailer della storia» / «Il nuovo trailer della storia di God of War Laufey»).
+        if not ps6 and min(len(tok), len(t)) >= 4 and len(tok & t) / min(len(tok), len(t)) >= 0.75:
+            return True
+    return False
+
+
 def contiene(testo, parole):
     """Vero se nel testo c'e' almeno una delle parole. Appiattisce anche gli schemi,
     cosi' accenti e apostrofi non possono piu' far fallire un confronto."""
@@ -552,8 +671,12 @@ def pertinente(n):
     if contiene(testo, P_NUOVA) and (ufficiale or contiene(testo, ("playstation", "sony"))):
         return True
     # caro chip: solo se tocca le console
-    if n["tema"] == "chip" and contiene(testo, P_CHIP) and contiene(testo, CONSOLE):
-        return True
+    if n["tema"] == "chip" and parla_di_chip(testo) and contiene(testo, CONSOLE):
+        return not contiene(testo, P_RUMORE)
+
+    # --- da qui in giu' niente PS6: guide, anniversari, gadget e regali restano fuori ---
+    if contiene(testo, P_RUMORE):
+        return False
 
     # --- PS Plus e PlayStation Store ---
     if contiene(testo, P_PLUS):
@@ -601,7 +724,7 @@ def classifica(n):
         tema = "plus"
     elif contiene(testo, P_STORE) and contiene(testo, P_SCONTO):
         tema = "sconti"
-    elif contiene(testo, P_CHIP) and contiene(testo, CONSOLE):
+    elif parla_di_chip(testo) and contiene(testo, CONSOLE):
         tema = "chip"
     else:
         # quello che la fonte cercava, purche' non sia PS6: una notizia senza la
@@ -623,7 +746,8 @@ def classifica(n):
     elif tema in ("ps6", "preordini"):
         if ufficiale_sony and contiene(testo, P_PS6 + P_NUOVA + P_GRANDE_EVENTO):
             imp = "alta"
-        elif contiene(testo, P_PRE_APERTI) or contiene(testo, P_PRE_PRONTI):
+        elif ((contiene(testo, P_PRE_APERTI) or contiene(testo, P_PRE_PRONTI))
+              and not e_speculazione_ps6(n["titolo"], testo)):
             imp = "alta"
         elif n["tag"] == "ufficiale" and contiene(testo, P_DATA_PREZZO + P_EVENTO):
             imp = "alta"
@@ -635,14 +759,20 @@ def classifica(n):
         # un aumento di prezzo delle console per colpa delle memorie tocca il budget
         imp = "alta" if contiene(testo, P_RINVIO) else "media"
     elif tema == "plus":
+        # subito solo l'ANNUNCIO dei giochi del mese: dal blog di Sony, o con parole
+        # da annuncio, e mai se e' una domanda o una previsione
         mese = contiene(testo, P_PLUS_MESE) and not contiene(testo, P_PLUS_CATALOGO)
-        imp = "alta" if mese else "media"
+        annuncio = (ufficiale_sony or contiene(testo, P_ANNUNCIO)) and not e_speculazione(n["titolo"], testo)
+        imp = "alta" if (mese and annuncio) else "media"
     elif tema == "sconti":
-        imp = "alta" if contiene(testo, P_SALDI_GRANDI) else "media"
+        grande = contiene(testo, P_SALDI_GRANDI) and not e_speculazione(n["titolo"], testo)
+        imp = "alta" if grande else "media"
     else:  # giochi
-        grosso = (contiene(testo, P_ESCLUSIVA + P_STUDI + P_SERIE_SONY + P_TRIPLA_A)
-                  or (ufficiale_sony and contiene(testo, P_GRANDE_EVENTO)))
-        imp = "alta" if grosso else "media"
+        # «importante» solo se e' un gioco grosso E una notizia vera (annuncio, data,
+        # rinvio, grande evento, vendite): non basta nominare God of War
+        grosso = contiene(testo, P_ESCLUSIVA + P_STUDI + P_SERIE_SONY + P_GRANDI_SERIE + P_TRIPLA_A)
+        notizia = contiene(testo, P_NOTIZIA_GROSSA) or (ufficiale_sony and contiene(testo, P_GRANDE_EVENTO))
+        imp = "alta" if (grosso and notizia) else "media"
     n["importanza"] = imp
 
     if imp == "bassa":
@@ -740,8 +870,11 @@ def aggiorna_semaforo(stato, nuove, sentinelle):
     # da una fonte seria o ufficiale. La (1) e' nuova: con giochi e sconti dentro,
     # «i preordini di Saros sono aperti» dal blog di Sony accendeva il rosso. La (2)
     # evita che un sito sconosciuto basti da solo a gridare «adesso».
+    # E (3): non e' una domanda ne' una speculazione. «Quando apriranno i preordini?»
+    # non dice che sono aperti.
     serie = [n for n in nuove
-             if n["importanza"] != "bassa" and parla_di_ps6(n["titolo"] + " " + n["riassunto"])]
+             if n["importanza"] != "bassa" and parla_di_ps6(n["titolo"] + " " + n["riassunto"])
+             and not e_speculazione_ps6(n["titolo"], n["titolo"] + " " + n["riassunto"])]
 
     # --- cosa dicono i negozi ---
     # Due conferme di fila prima di gridare «adesso», e conta solo PS6 accanto a un
@@ -1010,10 +1143,11 @@ def riassunto_serale(notizie, stato, ora):
         if not gruppo:
             continue
         righe.append(f"{TITOLI_RIASSUNTO[tema]} ({len(gruppo)})")
-        for n in gruppo[:3]:
+        quante_righe = 5 if tema == "giochi" else 3     # le uscite sono le piu' numerose
+        for n in gruppo[:quante_righe]:
             righe.append("· " + pulisci(n["titolo"], 78))
-        if len(gruppo) > 3:
-            righe.append(f"  …e altre {len(gruppo) - 3} nella pagina")
+        if len(gruppo) > quante_righe:
+            righe.append(f"  …e altre {len(gruppo) - quante_righe} nella pagina")
     return f"PlayStation oggi: {len(voci)} novità", "\n".join(righe), len(voci)
 
 
@@ -1074,11 +1208,13 @@ def main():
                 continue
             if fonte.get("solo_se_pertinente", True) and not pertinente(n):
                 continue
+            if fonte.get("solo_ps6") and not parla_di_ps6(n["titolo"] + " " + n["riassunto"]):
+                continue
             k = chiave_url(n["url"])
             if k in visti:
                 continue
             tok = parole_chiave(n["titolo"])
-            if any(somiglianza(tok, t) >= 0.55 for t in titoli_recenti):
+            if e_doppione(n["titolo"], n["titolo"] + " " + n["riassunto"], tok, titoli_recenti):
                 visti.add(k)
                 continue
             classifica(n)
@@ -1155,25 +1291,46 @@ def main():
     if titolo:
         manda(titolo, corpo, prio, click, tag)
 
-    # 2. i giochi del mese PS Plus e 3. i grandi saldi: subito, ma una volta per evento.
+    # 2. i giochi del mese PS Plus: subito, ma una volta per mese.
     #    Se sono in pausa, o se la notifica non parte, finiscono nel riassunto della
     #    sera: cosi' non si perdono mai.
-    for tema, chiave, giorni, prefisso, prio, tag, gia_detto in (
-            ("plus", "ultimoAvvisoPlus", PAUSA_PLUS, "PS Plus: ", "high", "gift", P_PLUS),
-            ("sconti", "ultimoAvvisoSaldi", PAUSA_SALDI, "PS Store: ", "default", "moneybag", P_STORE)):
-        voci = [n for n in nuove if n.get("tema") == tema and n.get("avviso") == "subito"]
-        if not voci:
-            continue
-        if in_pausa(stato, chiave, giorni, ora):
-            print(f"[{tema}] gia' avvisato da meno di {giorni} giorni: va nel riassunto")
+    voci = [n for n in nuove if n.get("tema") == "plus" and n.get("avviso") == "subito"]
+    if voci:
+        if in_pausa(stato, "ultimoAvvisoPlus", PAUSA_PLUS, ora):
+            print(f"[plus] gia' avvisato da meno di {PAUSA_PLUS} giorni: va nel riassunto")
             inviata = False
         else:
-            inviata = manda(*componi_tema(voci, prefisso, prio, tag, gia_detto))
+            inviata = manda(*componi_tema(voci, "PS Plus: ", "high", "gift", P_PLUS))
             if inviata:
-                stato[chiave] = iso(ora)
+                stato["ultimoAvvisoPlus"] = iso(ora)
         if not inviata:
             for n in voci:
                 n["avviso"] = "sera"
+
+    # 3. i grandi saldi: subito, ma una volta per SALDO. La pausa vale per quel
+    #    saldo: i The Game Awards non zittiscono i saldi di fine anno. Gli articoli
+    #    sui saldi senza un nome («ultimi giorni dei saldi») stanno zitti se un
+    #    qualunque saldo e' stato appena avvisato: parlano quasi sempre di quello.
+    voci = [n for n in nuove if n.get("tema") == "sconti" and n.get("avviso") == "subito"]
+    avvisati = {k: v for k, v in (stato.get("saldiAvvisati") or {}).items()
+                if in_pausa({k: v}, k, PAUSA_SALDI, ora)}          # dimentica i vecchi
+    gruppi = {}
+    for n in voci:
+        gruppi.setdefault(evento_saldi(n["titolo"] + " " + n["riassunto"]), []).append(n)
+    for evento, gruppo in gruppi.items():
+        zitto = evento in avvisati or (evento == "generico" and bool(avvisati))
+        if zitto:
+            print(f"[sconti] saldo «{evento}» gia' avvisato: va nel riassunto")
+            inviata = False
+        else:
+            inviata = manda(*componi_tema(gruppo, "PS Store: ", "default", "moneybag", P_STORE))
+            if inviata:
+                avvisati[evento] = iso(ora)
+        if not inviata:
+            for n in gruppo:
+                n["avviso"] = "sera"
+    stato["saldiAvvisati"] = avvisati
+    stato.pop("ultimoAvvisoSaldi", None)
 
     # 4. il riassunto della sera: tutto il resto, in un solo messaggio
     r = riassunto_serale(nuove + vecchie, stato, ora)

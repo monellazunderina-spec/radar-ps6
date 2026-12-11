@@ -110,7 +110,11 @@ g1 = {
         voce("A Look at the Future of PlayStation", "https://blog.playstation.com/2026/12/07/future-of-playstation/",
              0, "Sony shares the first details of the next PlayStation console."),
         voce("Astro Bot update out now", "https://blog.playstation.com/2026/12/07/astro-bot-update/",
-             0, "A new level for Astro Bot."),
+             0, "A new level for Astro Bot."),                     # blog inglese: solo PS6
+    ],
+    U["PlayStation Blog Italia"]: [
+        voce("Astro Bot: il nuovo livello è disponibile da oggi", "https://blog.it.playstation.com/2026/12/07/astro-bot-livello/",
+             0, "Un nuovo livello per Astro Bot."),
     ],
     U["Google News (PS6, italiano)"]: [
         voce("Sony svela il futuro di PlayStation: PS6 è ufficiale - Multiplayer.it",
@@ -144,7 +148,9 @@ controlla("la stessa notizia ripresa da 3 siti italiani entra una volta sola",
               "https://multiplayer.it/notizie/ps6-ufficiale-sony.html",
               "https://www.everyeye.it/notizie/ps6-ufficiale-futuro-playstation.html",
               "https://www.spaziogames.it/ps6-ufficiale-sony-conferma/")) == 1)
-astro = per_url(n1, "astro-bot")
+controlla("dal blog INGLESE entra solo PS6: l'Astro Bot inglese resta fuori",
+          per_url(n1, "astro-bot-update") is None)
+astro = per_url(n1, "astro-bot-livello")
 controlla("Astro Bot entra, ma come GIOCO e non come notizia PS6",
           astro and astro["tema"] == "giochi")
 controlla("Astro Bot va nel riassunto della sera, non avvisa subito",
@@ -296,11 +302,11 @@ controlla("«PS6» come parola intera nel testo visibile SI'",
 # ---------------------------------------------------------------- giro 9
 # Il difetto nascosto trovato allargando il radar: i preordini di un GIOCO, e un
 # State of Play senza PS6, non devono toccare il semaforo dei preordini PS6.
-g9 = {U["PlayStation Blog"]: [
-    voce("Saros pre-orders are live now", "https://blog.playstation.com/2026/12/11/saros-preorders/",
-         0, "Pre-order Saros today on PlayStation Store."),
-    voce("State of Play returns this Thursday", "https://blog.playstation.com/2026/12/11/state-of-play/",
-         0, "Tune in for 40 minutes of announcements."),
+g9 = {U["PlayStation Blog Italia"]: [
+    voce("I preordini di Saros sono aperti", "https://blog.it.playstation.com/2026/12/11/saros-preordini/",
+         0, "Preordina Saros da oggi su PlayStation Store."),
+    voce("Lo State of Play torna giovedì", "https://blog.it.playstation.com/2026/12/11/state-of-play/",
+         0, "Sintonizzatevi per 40 minuti di annunci."),
 ]}
 d9, n9, a9 = giro("GIRO 9 — preordini di un GIOCO e uno State of Play senza PS6", g9, azzera=True)
 print()
@@ -372,7 +378,8 @@ controlla("arriva UNA notifica, anche se ne parlano due siti", len(a13) == 1)
 controlla("e' una notifica sul PlayStation Store", a13 and radar.contiene(a13[0][1], radar.P_STORE))
 controlla("senza il doppione «PS Store: PlayStation Store ...»",
           a13 and not a13[0][1].startswith("PS Store: PlayStation Store"))
-controlla("si ricorda di aver avvisato (per la pausa)", bool(d13["stato"].get("ultimoAvvisoSaldi")))
+controlla("si ricorda di aver avvisato QUEL saldo (Natale)",
+          "natale" in (d13["stato"].get("saldiAvvisati") or {}))
 
 # ---------------------------------------------------------------- giro 14
 g14 = {U["Google News (sconti PS Store)"]: [
@@ -444,6 +451,149 @@ d19, n19, a19 = giro("GIRO 19 — due giorni dopo, sera, nessuna novita'", {},
 print()
 controlla("nelle sere senza novita' nessun messaggio", len(a19) == 0)
 controlla("la pagina lo dice", "nessuna novità" in str(d19["stato"].get("riassuntoEsito", "")))
+
+# ============================================================================
+#  TERZA PARTE: i difetti trovati l'11 dicembre sul primo controllo vero.
+#  Dove possibile, con i titoli VERI di quel giorno.
+# ============================================================================
+
+# ---------------------------------------------------------------- giro 20
+# IL PIU' GRAVE: la notizia dei preordini aperti scartata come doppione di una
+# speculazione uscita giorni prima (somiglianza 0,62, soglia 0,55).
+g20a = {U["Google News (preordini, inglese)"]: [
+    voce("PS6 preorders: when will they go live at PlayStation Direct? - VGC",
+         "https://www.videogameschronicle.com/news/ps6-preorders-when/", 2, "", "VGC")]}
+d20a, _, a20a = giro("GIRO 20a — giorni prima: un articolo che SPECULA sui preordini", g20a, azzera=True)
+print()
+controlla("una DOMANDA sui preordini NON accende il rosso", d20a["stato"]["preordine"] == "non-ancora")
+controlla("e non grida «PREORDINA ADESSO»", not any("PREORDINA" in t for _, t, _ in a20a))
+controlla("al massimo una notifica PS6 normale, non urgente",
+          all(p != "urgent" for p, _, _ in a20a))
+g20x = {U["Google News (preordini, italiano)"]: [
+    voce("PS6, quando aprono i preordini? Ecco cosa sappiamo - SpazioGames",
+         "https://www.spaziogames.it/ps6-quando-preordini/", 1, "", "SpazioGames"),
+    voce("PS6: i preordini dovrebbero aprire a marzo secondo un insider - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps6-preordini-marzo-insider.html", 1, "", "Everyeye.it")]}
+d20x, _, _ = giro("GIRO 20x — altre speculazioni: una domanda e un insider", g20x, ora=alle(11))
+print()
+controlla("domande e voci di insider non accendono nemmeno il GIALLO",
+          d20x["stato"]["preordine"] == "non-ancora")
+g20b = {U["Google News (preordini, inglese)"]: [
+    voce("PS6 preorders are live now at PlayStation Direct - IGN",
+         "https://www.ign.com/articles/ps6-preorders-live-now", 0, "", "IGN")]}
+d20, n20, a20 = giro("GIRO 20b — il giorno X: i preordini sono APERTI", g20b, ora=alle(10, giorni=2))
+print()
+controlla("la notizia dei preordini aperti NON viene scartata come doppione",
+          per_url(n20, "ps6-preorders-live-now") is not None)
+controlla("e il semaforo diventa ROSSO", d20["stato"]["preordine"] == "adesso")
+controlla("con la notifica PREORDINA ADESSO", a20 and "PREORDINA ADESSO" in a20[0][1])
+
+# ---------------------------------------------------------------- giro 21
+g21 = {U["Google News (PS Plus, giochi del mese)"]: [
+    voce("PlayStation Plus: previsioni e speculazioni sui giochi gratis di gennaio 2027 - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-plus-previsioni-gennaio-2027.html", 0, "", "Everyeye.it"),
+    voce("PS Plus, quando saranno annunciati i giochi gratis di gennaio 2027? - SpazioGames",
+         "https://www.spaziogames.it/ps-plus-quando-annunciati-gennaio-2027/", 0, "", "SpazioGames"),
+    voce("PlayStation Plus: quando annunciano i nuovi giochi gratis di gennaio 2027? - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-plus-quando-annunciano-gennaio.html", 0, "", "Everyeye.it"),
+]}
+d21, n21, a21 = giro("GIRO 21 — i TRE titoli veri dell'11 dicembre: speculazioni, non annunci", g21,
+                     azzera=True)
+print()
+controlla("nessuna notifica per le speculazioni sui giochi del mese", len(a21) == 0)
+controlla("e nessuna pausa avviata: l'annuncio vero potra' suonare",
+          not d21["stato"].get("ultimoAvvisoPlus"))
+controlla("le speculazioni restano in pagina, nel riassunto della sera",
+          n21 and all(n["avviso"] == "sera" for n in n21))
+
+g21b = {U["PlayStation Blog Italia"]: [
+    voce("I giochi mensili di PlayStation Plus per gennaio: Ghost of Tsushima, Stray e altri",
+         "https://blog.it.playstation.com/2026/12/30/giochi-mensili-ps-plus-gennaio/", 0, "")]}
+d21b, n21b, a21b = giro("GIRO 21b — l'annuncio VERO sul blog di Sony", g21b, ora=alle(17, giorni=2))
+print()
+controlla("l'annuncio ufficiale dei giochi del mese suona subito", len(a21b) == 1
+          and a21b[0][0] == "high")
+
+# ---------------------------------------------------------------- giro 22
+g22 = {U["Google News (sconti PS Store)"]: [
+    voce("PlayStation Store scatenato per i The Game Awards: sconti fino al 90% su PS4 e PS5 - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-store-the-game-awards-sconti.html", 0, "", "Everyeye.it"),
+    voce("Il PlayStation Store dà il via agli sconti dei The Game Awards - Multiplayer.it",
+         "https://multiplayer.it/notizie/ps-store-via-sconti-game-awards.html", 0, "", "Multiplayer.it"),
+]}
+d22, n22, a22 = giro("GIRO 22 — i saldi dei The Game Awards (titoli veri)", g22, azzera=True)
+print()
+controlla("i saldi dei The Game Awards sono riconosciuti come grande saldo", len(a22) == 1)
+g22b = {U["Google News (sconti PS Store)"]: [
+    voce("PS Store, al via i Saldi di fine anno: centinaia di giochi scontati - Everyeye.it",
+         "https://www.everyeye.it/notizie/ps-store-saldi-fine-anno.html", 0, "", "Everyeye.it")]}
+d22b, _, a22b = giro("GIRO 22b — una settimana dopo: i saldi di FINE ANNO", g22b, ora=alle(10, giorni=7))
+print()
+controlla("un saldo DIVERSO dentro i 10 giorni suona lo stesso", len(a22b) == 1)
+g22c = {U["Google News (sconti PS Store)"]: [
+    voce("Saldi PS Store: gli ultimi giorni per approfittarne - SpazioGames",
+         "https://www.spaziogames.it/saldi-ps-store-ultimi-giorni-bis/", 0, "", "SpazioGames")]}
+d22c, _, a22c = giro("GIRO 22c — un articolo sui saldi senza nome", g22c, ora=alle(11, giorni=8))
+print()
+controlla("un articolo sui saldi senza nome NON suona se un saldo e' appena stato avvisato",
+          len(a22c) == 0)
+g22d = {U["Google News (sconti PS Store)"]: [
+    voce("PS Store: quando iniziano i saldi di primavera? - Everyeye.it",
+         "https://www.everyeye.it/notizie/quando-saldi-primavera.html", 0, "", "Everyeye.it")]}
+_, _, a22d = giro("GIRO 22d — una DOMANDA sui saldi", g22d, ora=alle(11, giorni=30))
+print()
+controlla("una domanda sui saldi non suona", len(a22d) == 0)
+
+# ---------------------------------------------------------------- giro 23
+g23 = {
+    U["Google News (esclusive PlayStation)"]: [
+        voce("Jak and Daxter compie 25 anni: Naughty Dog festeggia con un tema PS5 - Everyeye.it",
+             "https://www.everyeye.it/notizie/jak-daxter-25-anni.html", 0, "", "Everyeye.it"),
+        voce("PlayStation e San Carlo: Snack and Play porta PS5 e Astro Bot nei supermercati - CorriereNerd.it",
+             "https://www.corrierenerd.it/san-carlo-snack-play/", 0, "", "Multiplayer.it"),
+        voce("Invincible VS Collector's Edition per PS5 è su Amazon al minimo storico - Multiplayer.it",
+             "https://multiplayer.it/notizie/invincible-collector-amazon.html", 0, "", "Multiplayer.it"),
+        voce("God of War Laufey rimandato al 20 maggio 2027 - Everyeye.it",
+             "https://www.everyeye.it/notizie/god-of-war-laufey-rimandato.html", 0, "", "Everyeye.it"),
+        voce("God of War Laufey torna con il trailer della storia - Multiplayer.it",
+             "https://multiplayer.it/notizie/god-of-war-laufey-trailer-storia.html", 0, "", "Multiplayer.it"),
+        voce("Il nuovo trailer della storia di God of War Laufey presenta la magia di Faye - SpazioGames",
+             "https://www.spaziogames.it/god-of-war-laufey-nuovo-trailer-storia/", 0, "", "SpazioGames"),
+    ],
+    U["Google News (caro chip, italiano)"]: [
+        voce("GTA 6 su PS5 crasha e scatta? Ecco come risolvere i problemi di framerate - Everyeye.it",
+             "https://www.everyeye.it/notizie/gta-6-framerate.html", 0, "", "Everyeye.it"),
+        voce("Prezzi della RAM alle stelle: console più care nel 2027 - HDblog",
+             "https://www.hdblog.it/ram-prezzi-console-2027/", 0, "", "HDblog"),
+    ],
+}
+d23, n23, a23 = giro("GIRO 23 — le uscite vere dell'11 dicembre, col rumore dentro", g23, azzera=True)
+print()
+controlla("l'anniversario di Jak and Daxter resta fuori", per_url(n23, "jak-daxter") is None)
+controlla("la promo delle patatine resta fuori", per_url(n23, "san-carlo") is None)
+controlla("l'offerta su Amazon resta fuori (non e' il PS Store)", per_url(n23, "invincible") is None)
+rinvio = per_url(n23, "rimandato")
+controlla("il rinvio di God of War e' «importante»", rinvio and rinvio["importanza"] == "alta")
+trailer = [n for n in n23 if "trailer" in n["url"]]
+controlla("lo stesso trailer raccontato da due siti entra una volta sola", len(trailer) == 1)
+controlla("e un trailer NON e' «importante»", trailer and trailer[0]["importanza"] == "media")
+controlla("«framerate» NON e' caro chip: «ram» va cercata come parola intera",
+          per_url(n23, "gta-6-framerate") is None or per_url(n23, "gta-6-framerate")["tema"] != "chip")
+ram = per_url(n23, "ram-prezzi")
+controlla("«prezzi della RAM» invece si'", ram and ram["tema"] == "chip")
+
+# ---------------------------------------------------------------- giro 24
+g24 = {U["PlayStation Blog"]: [
+    voce("Gran Turismo 7 Spec IV (Part 2) launches today", "https://blog.playstation.com/2026/12/11/gt7-spec-iv/",
+         0, "The Player's update is here."),
+    voce("PlayStation 6: our first look at the next generation", "https://blog.playstation.com/2027/02/01/ps6-first-look/",
+         0, "Today we share the first details of PlayStation 6."),
+]}
+_, n24, _ = giro("GIRO 24 — il blog inglese: un gioco e una notizia PS6", g24, azzera=True)
+print()
+controlla("dal blog inglese il gioco resta fuori (c'e' gia' il blog italiano)",
+          per_url(n24, "gt7-spec-iv") is None)
+controlla("ma la notizia PS6 entra", per_url(n24, "ps6-first-look") is not None)
 
 # ---------------------------------------------------------------- resoconto
 print("\n" + "=" * 78)

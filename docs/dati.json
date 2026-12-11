@@ -187,12 +187,12 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PlayStation Plus: previsioni e speculazioni sui giochi gratis di…»",
+  "ultimaNotifica": "inviata stamattina per sbaglio («previsioni e speculazioni sui giochi gratis di gennaio»): corretto, l'annuncio vero suonerà",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
   "riassuntoEsito": "il primo partirà stasera dopo le 18:30",
-  "ultimoAvvisoPlus": "2026-12-11T10:09:54+01:00"
+  "saldiAvvisati": {}
  },
  "notizie": [
   {
@@ -204,7 +204,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -228,7 +228,7 @@
    "trovata": "2026-12-11T10:09:51+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -236,18 +236,6 @@
    "url": "https://multiplayer.it/notizie/fromsoftware-ha-annunciato-armored-core-prisoners-vigil-il-capitolo-piu-grande-della-serie.html",
    "fonte": "Multiplayer.it",
    "riassunto": "FromSoftware e Bandai Namco hanno annunciato Armored Core: Prisoner's Vigil, nuovo episodio della serie di mech in uscita nel 2027 su PlayStation 5, Xbox Series X e S e PC.",
-   "data": "2026-12-11",
-   "trovata": "2026-12-11T10:09:51+01:00",
-   "tema": "giochi",
-   "tag": "indiscrezione",
-   "importanza": "media",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "God of War Laufey torna con il trailer della storia",
-   "url": "https://multiplayer.it/notizie/god-of-war-laufey-torna-con-il-trailer-della-storia.html",
-   "fonte": "Multiplayer.it",
-   "riassunto": "Santa Monica Studio e Sony Interactive Entertainment hanno pubblicato il trailer della storia di God of War Laufey, in arrivo su PlayStation 5 il 20 maggio 2027.",
    "data": "2026-12-11",
    "trovata": "2026-12-11T10:09:51+01:00",
    "tema": "giochi",
@@ -300,19 +288,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "Invincible VS Collector's Edition per PS5 è su Amazon al minimo storico con diversi contenuti esclusivi",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVdNd21fdmMyaU8ybV9fZ3JHbHJwMVFKWnl0OXV2Q2czNEZTV2FXQjEtQXY5S2FOTUY5VE1sRlBCeFpkSHVXQU1yTjFMbVl5MDJ2TzdjY0ZfSmJadW9XZjQwSlB4QnZnMjVVM0dwNFM5aFdFeDZ5bXNuVUxZQW5zQ0c5dklXM1JGb0FkSlV2UVNzY25Vd01TdE9PYllobFc4VTJ3dDV1bDIwMGhDUzVSV1Z5UGVEWENGb19FcWpPUV85MW1MU2FXdjFyV09XdHZmQWduSw?oc=5",
-   "fonte": "Multiplayer",
-   "riassunto": "Invincible VS Collector's Edition per PS5 è su Amazon al minimo storico con diversi contenuti esclusivi Multiplayer",
-   "data": "2026-12-10",
-   "trovata": "2026-12-11T10:09:53+01:00",
-   "tema": "giochi",
-   "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -324,7 +300,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -348,7 +324,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -360,7 +336,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -380,18 +356,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1lGMzNQX1c3NlA1LTB3M1pnWlJmd0V0UXl3bE9nTlNPeHR2cmU2LXNzWWFvRE44X25wcEdIUlR1d2NJNDY1OVI0djc5c2N6RFFvVzJHOFJrLUJVa0xhcDRjT2h1Y1d1bWhlaUFrNHY2ZkUtTDZsRGNxcEpHcXJkTU5MZ2VaR0trd1hGRVM4VQ?oc=5",
    "fonte": "SpazioGames",
    "riassunto": "PlayStation Plus, dicembre porta in catalogo un GOTY SpazioGames",
-   "data": "2026-12-10",
-   "trovata": "2026-12-11T10:09:52+01:00",
-   "tema": "plus",
-   "tag": "indiscrezione",
-   "importanza": "media",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "Natale 2026: la guida ai regali PlayStation tra GTA VI, giochi PS5, accessori e LEGO",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RNmZ5a2V2cHZQc1dxa1lVbGduaTU4c2pkRE1WbGtWbHJjaTVWSlI3Sll4bkRDaDR6Wmp4cGpMTXlZNUd5aGw2VU9vSWlTUnZEQ0RjZXlQMUQ5bFFmRTFMUkZn?oc=5",
-   "fonte": "CorriereNerd.it",
-   "riassunto": "Natale 2026: la guida ai regali PlayStation tra GTA VI, giochi PS5, accessori e LEGO CorriereNerd.it",
    "data": "2026-12-10",
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "plus",
@@ -420,7 +384,7 @@
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "sconti",
    "tag": "indiscrezione",
-   "importanza": "media",
+   "importanza": "alta",
    "avviso": "sera"
   },
   {
@@ -432,7 +396,7 @@
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "sconti",
    "tag": "indiscrezione",
-   "importanza": "media",
+   "importanza": "alta",
    "avviso": "sera"
   },
   {
@@ -444,7 +408,7 @@
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "sconti",
    "tag": "indiscrezione",
-   "importanza": "media",
+   "importanza": "alta",
    "avviso": "sera"
   },
   {
@@ -456,7 +420,7 @@
    "trovata": "2026-12-11T10:09:50+01:00",
    "tema": "giochi",
    "tag": "ufficiale",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -469,18 +433,6 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "GTA 6 su PS5 crasha e scatta? Ecco come risolvere i problemi di framerate",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmh4ZEgwQThMallvdDRKM2VxN0gzSE50ZTVieTl4OXFlY1ozVmFXenlLYVNBVWZoRTF1NTlWaGhmQWFSdWJhODYzYlB3OTFVelJ0OHZ6aDFWY1pxUXZCODJQNFNqazlOeXluWXkzcXgzTmRLUlR4cE9YUVRqVVY4VFhPdnhwTWtIa05Id3JROExia0hHWWhZUkh4OWtZR1hKbjdV?oc=5",
-   "fonte": "Everyeye.it",
-   "riassunto": "GTA 6 su PS5 crasha e scatta? Ecco come risolvere i problemi di framerate Everyeye.it",
-   "data": "2026-12-09",
-   "trovata": "2026-12-11T10:09:53+01:00",
-   "tema": "chip",
-   "tag": "indiscrezione",
-   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -504,7 +456,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -516,7 +468,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -552,7 +504,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "ufficiale",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -564,8 +516,8 @@
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "plus",
    "tag": "analisi",
-   "importanza": "alta",
-   "avviso": "subito"
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "I giochi di PS Plus Extra e Premium di dicembre 2026 includono anche Astro Bot",
@@ -580,42 +532,6 @@
    "avviso": "sera"
   },
   {
-   "titolo": "Sony annuncia i giochi PS Plus Extra e Premium di dicembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaU5UZjBjbkNyZ1Z0RlJ6bGFMUUt2VUpvVGNYa3B3anE2bnpMZ19oUVc2a0JWSEJBM0ZSSlQ1LTl4MWZTd2VHbV92cGJIdWxHekhNbm54c0p4d3pwVUdwTFhNaExWX1l5NXFaS3NjclYxYW1ybUFDdHZxWQ?oc=5",
-   "fonte": "Videogiochitalia",
-   "riassunto": "Sony annuncia i giochi PS Plus Extra e Premium di dicembre 2026 Videogiochitalia",
-   "data": "2026-12-09",
-   "trovata": "2026-12-11T10:09:52+01:00",
-   "tema": "plus",
-   "tag": "ufficiale",
-   "importanza": "media",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "PlayStation Plus Extra e Premium: arriva Astro Bot! Ecco l'elenco completo dei giochi di dicembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVhNRzZ1MzFsajVVc2Zsb24yaDUxcDVNTm5ONENoa3Y4OGFvTXlvd1otRzhKYkdmQ0pRYTRnTlBhWUVuN25nZGhJYXhmdVlYdHJrVEFWaWNEMWkwQWRSUFI1VlVXYll2RWY5NlVtY3JVM3g1SnNETjUyQVQwVXdmNWk0UWRPc1NqNkVPa2RVTVZScFlUOHVoRXF2ZUdZSnRmZEtRRXZXdHV3RXR4LVNZRTRkY3JtR1dMVjFqUjJWUF9ucUNBSFZV?oc=5",
-   "fonte": "Everyeye.it",
-   "riassunto": "PlayStation Plus Extra e Premium: arriva Astro Bot! Ecco l'elenco completo dei giochi di dicembre 2026 Everyeye.it",
-   "data": "2026-12-09",
-   "trovata": "2026-12-11T10:09:52+01:00",
-   "tema": "plus",
-   "tag": "indiscrezione",
-   "importanza": "media",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6LXBmQXA0M1RWczduMmxEaUprb2FNUENJZHIwa2J5VFZXQUlfSVhLZGtmcnlqTkhGZ3pldmgwcXU1Unp2Sm9QMEpfSm9MbFR4S2EtSnBYSjE5eWV3QU1RV19n?oc=5",
-   "fonte": "CorriereNerd.it",
-   "riassunto": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack CorriereNerd.it",
-   "data": "2026-12-09",
-   "trovata": "2026-12-11T10:09:50+01:00",
-   "tema": "giochi",
-   "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "sera"
-  },
-  {
    "titolo": "Gran Turismo 7 Spec IV (Parte 2) arriva domani",
    "url": "https://blog.it.playstation.com/2026/12/09/gran-turismo-7-spec-iv-parte-2-arriva-domani/",
    "fonte": "PlayStation Blog Italia",
@@ -624,7 +540,7 @@
    "trovata": "2026-12-11T10:09:50+01:00",
    "tema": "giochi",
    "tag": "ufficiale",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -694,7 +610,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -706,19 +622,7 @@
    "trovata": "2026-12-11T10:09:53+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "Rivivi il tuo anno di gioco con le Statistiche PlayStation 2026, disponibili a partire da questa settimana",
-   "url": "https://blog.it.playstation.com/2026/12/08/rivivi-il-tuo-anno-di-gioco-con-le-statistiche-playstation-2026-disponibili-a-partire-da-questa-settimana/",
-   "fonte": "PlayStation Blog Italia",
-   "riassunto": "Che anno di gioco! Il 2026 è stato un anno ricco di uscite incredibili, come Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant e, naturalmente, Grand Theft Auto VI, per non citarne che alcuni. Per festeggiare e…",
-   "data": "2026-12-08",
-   "trovata": "2026-12-11T10:09:50+01:00",
-   "tema": "giochi",
-   "tag": "ufficiale",
-   "importanza": "alta",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -726,18 +630,6 @@
    "url": "https://blog.it.playstation.com/2026/12/08/linvasione-degli-automaton-nel-grande-aggiornamento-ali-dellapocalisse-di-helldivers-2-disponibile-ora/",
    "fonte": "PlayStation Blog Italia",
    "riassunto": "Sin dai tempi della battaglia di Cyberstan e dell'operazione Valido pretesto, sapevamo che gli Automaton assetati di sangue avrebbero un giorno minacciato la nostra sovranità con le loro macchine da guerra. Oggi, Helldiver, quel giorno è arrivato. In…",
-   "data": "2026-12-08",
-   "trovata": "2026-12-11T10:09:50+01:00",
-   "tema": "giochi",
-   "tag": "ufficiale",
-   "importanza": "alta",
-   "avviso": "sera"
-  },
-  {
-   "titolo": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-   "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-   "fonte": "PlayStation Blog",
-   "riassunto": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and of course, Grand Theft Auto VI, among many others.&#160; To celebrate and look…",
    "data": "2026-12-08",
    "trovata": "2026-12-11T10:09:50+01:00",
    "tema": "giochi",
@@ -788,20 +680,8 @@
    "trovata": "2026-12-11T10:09:52+01:00",
    "tema": "plus",
    "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "subito"
-  },
-  {
-   "titolo": "PlayStation Plus: quando annunciano i nuovi giochi gratis di gennaio 2027?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNllCT1gxekZFZF91dC1aRzZPclgxXy1BVzFoT21oSV94b2hRbmxVRU8zYU5ZY2VPTGhkUWtBOG40T3VHZ2lLLThKOHE5WGViVWE1RlZWdTc1Q0hlN1pqYktWcTYtT3JhTnlqNW1RMXVONms0dnF1dHFudWhpZlQ0eVgtMHFvYjdEQVFjcU1EaFFKbXY2UDgwVy1UY3YwLW5GbnA3LTU2ZEY?oc=5",
-   "fonte": "Everyeye.it",
-   "riassunto": "PlayStation Plus: quando annunciano i nuovi giochi gratis di gennaio 2027? Everyeye.it",
-   "data": "2026-12-07",
-   "trovata": "2026-12-11T10:09:52+01:00",
-   "tema": "plus",
-   "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "subito"
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "PlayStation Plus Extra e Premium, due giochi di dicembre sono già stati annunciati",
@@ -881,18 +761,6 @@
    "tema": "ps6",
    "tag": "ufficiale",
    "importanza": "alta"
-  },
-  {
-   "titolo": "Jak and Daxter compie 25 anni: Naughty Dog festeggia con un tema PS5, avatar e sfondi gratis",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR1VMUEFRdjVWQnIxTVliWEo3SlMxc1FnQ0ZaaVVHcTNuZGw4VDVIUHZpN2Z1QlNDekJUZms1eERzVFZUb2NKVDIzdjEydE91MDFDZWRNT0tNTXhWdkNxNk8tNE55dnpERXFNVjNyX3hmQnVNOFNQckV2blVsNGg3Yl9qd3BrcHA5Z1BEQ1BKRDhvZ0owbm5yS0cwQlBOM2s1X3ZTNDU2aXdfYmlrSjdCMkZKak1ITS1sWGdxLWV3dzZXQ2c?oc=5",
-   "fonte": "Everyeye.it",
-   "riassunto": "Jak and Daxter compie 25 anni: Naughty Dog festeggia con un tema PS5, avatar e sfondi gratis Everyeye.it",
-   "data": "2026-12-04",
-   "trovata": "2026-12-11T10:09:53+01:00",
-   "tema": "giochi",
-   "tag": "indiscrezione",
-   "importanza": "alta",
-   "avviso": "sera"
   },
   {
    "titolo": "PS6: data di uscita, prezzo e cosa sappiamo",
