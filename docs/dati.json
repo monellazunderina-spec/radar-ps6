@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
-  "ultimoControllo": "2026-12-11T09:44:21+01:00",
+  "novita": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack",
+  "ultimoControllo": "2026-12-11T10:09:54+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "35 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,19 +120,19 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "66 voci, 0 nuove"
+    "stato": "65 voci, 0 nuove, 6 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "20 voci, 1 nuove, 9 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 5 nuove"
    },
    {
     "nome": "PlayStation Blog",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 4 nuove"
    },
    {
     "nome": "Video Games Chronicle",
@@ -140,15 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 3 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
     "stato": "6 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (PS Plus, giochi del mese)",
+    "stato": "20 voci, 9 nuove, 4 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (PS Plus Extra e Premium)",
+    "stato": "43 voci, 3 nuove, 14 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (sconti PS Store)",
+    "stato": "8 voci, 3 nuove, 1 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (esclusive PlayStation)",
+    "stato": "51 voci, 10 nuove, 6 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (studi Sony)",
+    "stato": "45 voci, 8 nuove, 35 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (uscite PS5)",
+    "stato": "13 voci, 1 nuove"
    }
   ],
   "sentinelle": [
@@ -156,19 +180,105 @@
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
     "stato": "nessun segnale",
-    "trovato": false
+    "trovato": false,
+    "compra": false
    }
   ],
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PlayStation Plus: previsioni e speculazioni sui giochi gratis di…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "il primo partirà stasera dopo le 18:30"
+  "riassuntoEsito": "il primo partirà stasera dopo le 18:30",
+  "ultimoAvvisoPlus": "2026-12-11T10:09:54+01:00"
  },
  "notizie": [
+  {
+   "titolo": "God of War Laufey: storia e gameplay nello spettacolare trailer dei TGA 2026",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNW11QVdYV0hFRUlSdzRvN2d4ak5PMlVrWlVOLTBHcDUzRjFPejZubXl5dDItcy15R1poalFwczFPdVlMVVdhaVIwc1MxSVRiODNQUTFTamcwTXNfWnoxNHVPWU9YY0laVjZjNzQybUFZT0FIaU1VSGc5LUNxMXdXbFNHS190UlM5aXdjWGRaMkl2QkxkVzRLcGhySkZBZ1NpY1JLcm5Ed1RWcWc?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "God of War Laufey: storia e gameplay nello spettacolare trailer dei TGA 2026 Everyeye.it",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Naughty Dog Vet Reveals the Bonkers Sci-Fi Behind 2027's Weirdest New Shooter",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01R1IyeTZzTERlMC02OFE0Sm44OVAtOHd6NkwxUzFMTlR4NG1WcGFpRkc2elkwNjI1NkJIVklwZFNYamh5MjU3X3o4ZkZoX19tclRsX3czRWtyQVpRdkVQc1dXekRPMWR0SnU0S2wwQjc3ajRQUzBRNQ?oc=5",
+   "fonte": "Polygon.com",
+   "riassunto": "Naughty Dog Vet Reveals the Bonkers Sci-Fi Behind 2027's Weirdest New Shooter Polygon.com",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 cambia scenario ma richiama il Dr. Hill: nuovo trailer e data di lancio vicina",
+   "url": "https://multiplayer.it/notizie/until-dawn-2-cambia-scenario-ma-richiama-il-dr-hill-nuovo-trailer-e-data-di-lancio-vicina.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Until Dawn 2 si mostra in un nuovo trailer ai Game Awards 2026, a poche settimane dall'arrivo su PlayStation 5, previsto per il 28 gennaio.",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:51+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "FromSoftware ha annunciato Armored Core: Prisoner's Vigil, il capitolo più grande della serie",
+   "url": "https://multiplayer.it/notizie/fromsoftware-ha-annunciato-armored-core-prisoners-vigil-il-capitolo-piu-grande-della-serie.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "FromSoftware e Bandai Namco hanno annunciato Armored Core: Prisoner's Vigil, nuovo episodio della serie di mech in uscita nel 2027 su PlayStation 5, Xbox Series X e S e PC.",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:51+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "God of War Laufey torna con il trailer della storia",
+   "url": "https://multiplayer.it/notizie/god-of-war-laufey-torna-con-il-trailer-della-storia.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Santa Monica Studio e Sony Interactive Entertainment hanno pubblicato il trailer della storia di God of War Laufey, in arrivo su PlayStation 5 il 20 maggio 2027.",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:51+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Il nuovo trailer della storia di God of War Laufey presenta le micidiali abilità magiche di Faye",
+   "url": "https://blog.it.playstation.com/2026/12/11/il-nuovo-trailer-della-storia-di-god-of-war-laufey-presenta-le-micidiali-abilita-magiche-di-faye/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Il trailer della storia di God of War Laufey è stato presentato ai The Game Awards, e ha svelato nuovissimi dettagli sull'avventura di Faye nell'aldilà degli dèi, che potrete vivere dal 20 maggio 2027! Dopo essersi svegliata inaspettatamente in una strana…",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "[Asia] PlayStation Store: November 2026’s top downloads",
+   "url": "https://blog.playstation.com/2026/12/10/20261211-top/",
+   "fonte": "PlayStation Blog",
+   "riassunto": "It's time to see which PS5, PS4, PS VR2, and free-to-play games topped last month's download charts. In November, Grand Theft Auto VI led the PS5 charts in Asia and in US/Canada, while Phantom Blade Zero took number 2 in the PS5 charts in Asia.&#160; Check…",
+   "data": "2026-12-11",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
    "url": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
@@ -179,6 +289,366 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Studios lancia l’allarme sui budget dei videogiochi",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbm12RzNZRTUzclZBZnFZVk12TFlxVDNlUUxjdDhtRGxtTE5jV2VseWY1U2pkUklHS2hkSzBoZTlpbENHQk9fX0lZUkJvVURRR2hfWW9EcFI5d0l1enYyalhjT3NnM2NjZlYtUVg2V05XcVZSYmc3MllBbEJZeXFmUzFuMDEtMnl6NWN6REc2eU1xZzBzVE1PTUctYV9HZw?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PlayStation Studios lancia l’allarme sui budget dei videogiochi SpazioGames",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Invincible VS Collector's Edition per PS5 è su Amazon al minimo storico con diversi contenuti esclusivi",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVdNd21fdmMyaU8ybV9fZ3JHbHJwMVFKWnl0OXV2Q2czNEZTV2FXQjEtQXY5S2FOTUY5VE1sRlBCeFpkSHVXQU1yTjFMbVl5MDJ2TzdjY0ZfSmJadW9XZjQwSlB4QnZnMjVVM0dwNFM5aFdFeDZ5bXNuVUxZQW5zQ0c5dklXM1JGb0FkSlV2UVNzY25Vd01TdE9PYllobFc4VTJ3dDV1bDIwMGhDUzVSV1Z5UGVEWENGb19FcWpPUV85MW1MU2FXdjFyV09XdHZmQWduSw?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Invincible VS Collector's Edition per PS5 è su Amazon al minimo storico con diversi contenuti esclusivi Multiplayer",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGYxYVRDVng5eTEwbl85bUxqeHhNWGtMdmQ2d2F3eS1zaXhBVFZwdER2VnIxYk1kVGpoM3FMc01yWG5nTmhucnZZblY1aUxxVmpwNWNKQm5sSC10RGY4LVp2eVNQRlQ2STdGVVI4OE1Cb004S01HZExuYnRtRnpVUmVrajhuclE1ZTAyQ1JmbzBrYzlESFBHUnVSOTNtR21vQ0s4OGZYcEpVZ0FvLWJabXRKRTdsU3FfWHJ0MFREMlpvQWhl?oc=5",
+   "fonte": "Video Games Chronicle",
+   "riassunto": "Housemarque explains why Saros didn’t get co-op: ‘We wanted to create something new’ Video Games Chronicle",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marathon Player Count Surges on Steam as Bungie Introduces New Symbiosis Update",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYThzbjRObFpvUzktbkNpeU9jeGVoOEtteUp1STZGZVBZQnRmdHd5VC1IZ2dBMTl4bVdSZ1g4VXU1T19Ja3RkTkFoUGt4NVY5WjJwRTJ6RURxQjgtMk5UVFlPallBd0xaS1hzNmd3Tng5V0FqTUowUVVSWlJtY3FXaGowWjVSQTB2NUhUbVA3dmxyR3J4SzVrR1VEbGVuaVhTaFVxZjNYaF9PS1ExS1RxOVFvelI?oc=5",
+   "fonte": "IGN India",
+   "riassunto": "Marathon Player Count Surges on Steam as Bungie Introduces New Symbiosis Update IGN India",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY2M0a0l2MXNsNzFaRGZZUUV0Y1MtQ05YMV9Ra21ocUw3QWhyb0stQWphbWo4Ukt3dUljRVZRZWlWTkxpcDN5V3hKTnZxSjNUcVhxMkM5NHM5M1RlUmxFbGRtNXlVaE82cF9adFBiLTNjNWRZaXlmVjJXY05ua2I1dA?oc=5",
+   "fonte": "Eurogamer.net",
+   "riassunto": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis Eurogamer.net",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Destiny 2 preservation projects shut down after meeting with Bungie: \"This is actually the best possible outcome\"",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTzV6ZmxHX1cyYmE5WF9UZHc0VEFKX0tLVWJXVFo5WFZ0ZGhBa0E0U2NzbFhNQ3dJWURSaV9CeXJQd0lUcXpkUW9nZm5hVm45eWNUdDdUaUtGOUs1dkE0TWpPNkduVHQwUE02ZHJiOTl0MVBLZHNRSEp0OTU1QTI2NUZiTFhuSTI1NXpLNnlkNVV5MHRIeF9XNU9DS3RSRVdreHJlVHNHa0puR3ZnOE11eFlLSVppSlhvcW5IQ042MG01NFl5dlNVWmE5dXJjM195aTUtdXBXUDVBMUpGaHlYSUxUcU5BYm8?oc=5",
+   "fonte": "GamesRadar+",
+   "riassunto": "Destiny 2 preservation projects shut down after meeting with Bungie: \"This is actually the best possible outcome\" GamesRadar+",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus Extra/Premium, svelati i giochi di febbraio: in arrivo nove titoli tra cui Astro Bot",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX1BkaXdxVHM4MmtwNGZqUkFIQ0RWcjB1Y1Iwajl6QXQ0eDFzLTBDZ2JXRXNwd1RpZ3RWbDAyT2ltWnd5TTNkMGs1Qm9sOFhobTdkX3dJazlLY3NTaVllU2Y4ZmdsWHJpalExTm5sMWVuV2V0VW9icmtObHJZNDY5Vk5LNlJVQ2k0LTFNZ3I0M05GMGJ1V0FjZU1pRWItTGM2WGVFeXo2bDVvV3VuZjB1VzFWN1Z5ajRTLWRuMnNnLV9vRDhHTmlOYTVoTnI?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "PS Plus Extra/Premium, svelati i giochi di febbraio: in arrivo nove titoli tra cui Astro Bot IGN Italia",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus, dicembre porta in catalogo un GOTY",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX1lGMzNQX1c3NlA1LTB3M1pnWlJmd0V0UXl3bE9nTlNPeHR2cmU2LXNzWWFvRE44X25wcEdIUlR1d2NJNDY1OVI0djc5c2N6RFFvVzJHOFJrLUJVa0xhcDRjT2h1Y1d1bWhlaUFrNHY2ZkUtTDZsRGNxcEpHcXJkTU5MZ2VaR0trd1hGRVM4VQ?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PlayStation Plus, dicembre porta in catalogo un GOTY SpazioGames",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Natale 2026: la guida ai regali PlayStation tra GTA VI, giochi PS5, accessori e LEGO",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RNmZ5a2V2cHZQc1dxa1lVbGduaTU4c2pkRE1WbGtWbHJjaTVWSlI3Sll4bkRDaDR6Wmp4cGpMTXlZNUd5aGw2VU9vSWlTUnZEQ0RjZXlQMUQ5bFFmRTFMUkZn?oc=5",
+   "fonte": "CorriereNerd.it",
+   "riassunto": "Natale 2026: la guida ai regali PlayStation tra GTA VI, giochi PS5, accessori e LEGO CorriereNerd.it",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony annuncia 9 nuovi giochi in arrivo su PlayStation Plus",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOUNYV2dTMVFXenByTTQycThwRzF1ZmVBaGVuMmxJYU9aaDI1ZjJrdWlZUXJRTTJkci0tMmk1aFY2a1NHcjNweGtLTkJjQkh2R1dyNjZVcFhNa1p3cjA3VmxlcEhlS3EtS2ZKdTBoRVlDbi1GLTZGUGRwUUpIQ1A3aVVvOHVDbDZOVXJOdElrSjhURl81YzFoanE5V2ZMSURtX3l6Zg?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Sony annuncia 9 nuovi giochi in arrivo su PlayStation Plus Notebookcheck.it",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Store scatenato per i The Game Awards: sconti fino al 90% su PS4 e PS5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTllxV0pUYThMTTV1SnM2ajRRbWYtS0s2V3dVdXFObkg3MEI0T0NGTGYzR2s5bFpyQUhPbTVwVExzN0dSZEt1OGcxWEpsRzBHb0tLME9HZlljUlRJaGVHTHJxWHM3OFZnaG5XOEFwMXk0dFo4c0w5cm01MXI3VnZDV19MQTgzak5JWW9mVWRLTHZPRVFiM3Y1eVlnYUJUOWV4ZmVCdDdidk4?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Store scatenato per i The Game Awards: sconti fino al 90% su PS4 e PS5 Everyeye.it",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Il PlayStation Store dà il via agli sconti dei The Game Awards: Death Stranding 2, 007 First Light e non solo",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmtZckVxdXE2ZzBCRnZST1ZYLXBxV2k5MGNIdDdrVGZYbHRhbURzLXlBOEhWYWFDRENrNUhQYmRzdWpTSHNRQmdVTEF2eVZPT0RucjFOVDk5MnowMFJaMF9mN2c0WllBYS15bF9mYmU0Mlg3RkdpWlBPTnRuajZBai0ySXllQ0JydzFXdkJlanQ1N2lvRkwxQURZOUgzaUprOFdGUFVZWWF1UndtNnR0T3RXQjhYNUZDM2Fv?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Il PlayStation Store dà il via agli sconti dei The Game Awards: Death Stranding 2, 007 First Light e non solo Multiplayer",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Ricaricatevi per gli Sconti di fine anno su PS4 e PS5: Gift Card PlayStation Store in offerta su Instant Gaming",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNFU3cHBYV24zTFJkWWFnNlpRSGswX0RsYUtBamxfLWtfOC1lOENMeXNsVzA3T3YyUENtMFZWUWVyRkR5SDFSQ2xYR3BIM1RCR1BtSndKdkpkTS0xOE5YN0t1c3d5UWlVMm1KUmhGdmZFSGNqdmNJbkc1ZnI3Y1pNNVZmWFphVTNqQXAwRVljNmZfUDY1dVc2SFlyYmVkRG10bFpadW5QTXZFODRqTjNyWFpKbE80UW8?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Ricaricatevi per gli Sconti di fine anno su PS4 e PS5: Gift Card PlayStation Store in offerta su Instant Gaming Multiplayer",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Dietro all’aggiornamento Gran Turismo 7 Spec IV: un’intervista con il produttore della serie Kazunori Yamauchi",
+   "url": "https://blog.it.playstation.com/2026/12/10/dietro-allaggiornamento-gran-turismo-7-spec-iv-unintervista-con-il-produttore-della-serie-kazunori-yamauchi/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "La parte 2 dell’aggiornamento gratuito Gran Turismo 7 Spec IV arriva oggi, il 10 dicembre. Insieme al ritorno del classico circuito originale Autumn Ring, ora con nuovi schemi, l’aggiornamento introduce sette nuove automobili e la modalità Famiglia, una…",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Behind the Gran Turismo 7 Spec IV Update: An Interview with Series Producer Kazunori Yamauchi",
+   "url": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+   "fonte": "PlayStation Blog",
+   "riassunto": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, December 10. Along with the return of the classic original circuit Autumn Ring—now featuring new layouts—the update introduces seven new cars and Family Mode, a&#160; feature designed to help…",
+   "data": "2026-12-10",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "GTA 6 su PS5 crasha e scatta? Ecco come risolvere i problemi di framerate",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmh4ZEgwQThMallvdDRKM2VxN0gzSE50ZTVieTl4OXFlY1ozVmFXenlLYVNBVWZoRTF1NTlWaGhmQWFSdWJhODYzYlB3OTFVelJ0OHZ6aDFWY1pxUXZCODJQNFNqazlOeXluWXkzcXgzTmRLUlR4cE9YUVRqVVY4VFhPdnhwTWtIa05Id3JROExia0hHWWhZUkh4OWtZR1hKbjdV?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "GTA 6 su PS5 crasha e scatta? Ecco come risolvere i problemi di framerate Everyeye.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 sarà al centro di uno showcase dedicato l'11 dicembre",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOFJZRHVVRm1Qa2huR0tDcnFSMXpXc1I5ZWx1LVpFUnZQRl9kZEZ1VEtTZXZiU25EUFJfXy1WcGxuckV2emRTWUE0djVvM3JhSUJmUEZJX2dabDNLZWgyV3pnMGo0OXk1eDJiVGpCZ3U0elJRWU9tOUVtdXhnQ0tfUUFLVnJFYllELS1QQW5lcEUyU1d0cGljWXh0dTcydC0zUzRMZHA4djQxUQ?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Until Dawn 2 sarà al centro di uno showcase dedicato l'11 dicembre IGN Italia",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Il trailer live action di Marvel's Wolverine è una storia fatta di parallelismi",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQakF1UFdXVG9VMFBwNUJqNEZmT3VmcDVId0k2a2FNMFRsUFhjU1lTU25QSU1nU0dETnJrMUw1c0Q3ajdWSFBuY1R5QUJvNnVvOHBrMkVmVE5hLVlEeWdKSVYtaC1CaDRkRGtYbzgyVFRnbkc4SnVvbHdjUThUNV9OMklqZ3hkbzc3Q180Y1BNeVVxOUFWbjM1SFFqa1V6N2tVNXpqbE8yWHRQb3hHMVRiOA?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Il trailer live action di Marvel's Wolverine è una storia fatta di parallelismi Multiplayer",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Gran Turismo 7 Spec IV Part 2 è disponibile: ecco tutte le novità dell'Update di fine 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1psTWwzYzRub1lwZGFfLUp0VXpmazBNY3Iwd1lJeUR3Z3FlcGE3bUlndFZkVDlLR2pVemRSODl6S2NTZDlORGdvRF9ZSHBfNUkyYXJRTFgwUWt0QnE4blB2LUlPRTZwVFplRWN6RUhpYVNfN19zcnZQWm84cDRXdldpdXdRRUlPRGtkbVpFX0lYbmM3YnBpQzYxTjBrampqZV8xblRVaw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Gran Turismo 7 Spec IV Part 2 è disponibile: ecco tutte le novità dell'Update di fine 2026 Everyeye.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marvels Wolverine: vendite a quota 2,4 milioni di copie",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkE3VEMyTDZFNnh0OWYxZmozUDZDR0ZlNjBjVGJ3TDRzUUFjZDQ5ZnMzUkxZS0FJVU9OQWJIMVpNRjh3U1daWEdTQVNYZkd2MWZKUmVGTnpvTW9kbHp6UzZoVzVQbUlBWjREaHZwQW9GWU03cFdhN0J5emxJdElqTDRMNS1tbE5pOGwwc1ZB?oc=5",
+   "fonte": "GamingPark | Il meglio dal mondo dei videogiochi",
+   "riassunto": "Marvels Wolverine: vendite a quota 2,4 milioni di copie GamingPark | Il meglio dal mondo dei videogiochi",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "God of War Laufey rimandato al 20 maggio 2027",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVUlTLTZ3OVFUMVJoaEVmcTFYNTVNMEZvX1VnLW52TnNrNzI4Y0tkODFJWS1fcDdLTkstMUNNMjN4dWgtNXZoQ2FSLTdWdE9qU2RJQkI2VF9JdEg4WXY4VGZPUVp5c3RCOGN6Ulg0ZmQyaEpLZlhHTTNyajRpQ08tZmo5NA?oc=5",
+   "fonte": "GamingPark | Il meglio dal mondo dei videogiochi",
+   "riassunto": "God of War Laufey rimandato al 20 maggio 2027 GamingPark | Il meglio dal mondo dei videogiochi",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marathon Officially Resurges on Steam as Fans Rave About New Update",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMXZ5WUNDcEpncXhncGZpMjJMREFQZGRrSnhDTGc4cndidHVCT1p4VUVUU3pXc1B0ZVoyR0F4SDlWVzBzb3RBQlQ0N280d3ZPMHh1WlZPeVRQamVubXltSkwtNmN2Rm02WENwRU9hUQ?oc=5",
+   "fonte": "Polygon.com",
+   "riassunto": "Marathon Officially Resurges on Steam as Fans Rave About New Update Polygon.com",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus: previsioni e speculazioni sui giochi gratis di gennaio 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTA1MWtSU29tMmRvOG5sVkRhSnpjc1J6N2F1YWZ4U042V3U2QnVqM0EzS25hVzVndy1TODBaRTA1bEhtaVNnSVRnbWRXb0szdFctR1FwSndDanZlRU1CcmM4UUJQSEswRkdDYjVIeTd4SmRnV0RHZ0pLaFEzREREWElJVXg2WnpmUHd4SlZmd0h5MmdNdUg4Vjh6TC1FV2lxM3Bja1hNWEY5Z0hOOW9uNA?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Plus: previsioni e speculazioni sui giochi gratis di gennaio 2027 Everyeye.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "analisi",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "I giochi di PS Plus Extra e Premium di dicembre 2026 includono anche Astro Bot",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNelVZMTRiMjB3QlhOcVBZUW5vZGJacE41UUNmR3QtVUQ2QVlMa1NmS2VFMERyaFJiVVQyYmRoVmh0MUp4VHdUbnd3bXhvU2NaOU9fakhpM3pFQVVmQm0tOGtQcEw0bk1selZIeGMzZ2UxZkhtczJhUXRkbUtuR2ZhLWZSTG1Memp0WElxUzlFZlRWZw?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "I giochi di PS Plus Extra e Premium di dicembre 2026 includono anche Astro Bot Multiplayer",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony annuncia i giochi PS Plus Extra e Premium di dicembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaaU5UZjBjbkNyZ1Z0RlJ6bGFMUUt2VUpvVGNYa3B3anE2bnpMZ19oUVc2a0JWSEJBM0ZSSlQ1LTl4MWZTd2VHbV92cGJIdWxHekhNbm54c0p4d3pwVUdwTFhNaExWX1l5NXFaS3NjclYxYW1ybUFDdHZxWQ?oc=5",
+   "fonte": "Videogiochitalia",
+   "riassunto": "Sony annuncia i giochi PS Plus Extra e Premium di dicembre 2026 Videogiochitalia",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus Extra e Premium: arriva Astro Bot! Ecco l'elenco completo dei giochi di dicembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVhNRzZ1MzFsajVVc2Zsb24yaDUxcDVNTm5ONENoa3Y4OGFvTXlvd1otRzhKYkdmQ0pRYTRnTlBhWUVuN25nZGhJYXhmdVlYdHJrVEFWaWNEMWkwQWRSUFI1VlVXYll2RWY5NlVtY3JVM3g1SnNETjUyQVQwVXdmNWk0UWRPc1NqNkVPa2RVTVZScFlUOHVoRXF2ZUdZSnRmZEtRRXZXdHV3RXR4LVNZRTRkY3JtR1dMVjFqUjJWUF9ucUNBSFZV?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Plus Extra e Premium: arriva Astro Bot! Ecco l'elenco completo dei giochi di dicembre 2026 Everyeye.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6LXBmQXA0M1RWczduMmxEaUprb2FNUENJZHIwa2J5VFZXQUlfSVhLZGtmcnlqTkhGZ3pldmgwcXU1Unp2Sm9QMEpfSm9MbFR4S2EtSnBYSjE5eWV3QU1RV19n?oc=5",
+   "fonte": "CorriereNerd.it",
+   "riassunto": "PlayStation e San Carlo: Snack and Play porta PS5, Astro Bot e Dixi nella pausa snack CorriereNerd.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Gran Turismo 7 Spec IV (Parte 2) arriva domani",
+   "url": "https://blog.it.playstation.com/2026/12/09/gran-turismo-7-spec-iv-parte-2-arriva-domani/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "L'esperienza di Gran Turismo 7 continua a crescere con l'arrivo dell'aggiornamento Spec IV Parte 2, che introduce nuove auto, sfide inedite e altri modi per condividere la gioia di guidare. Dal ritorno dell'iconico circuito Autumn Ring all'introduzione della…",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Gran Turismo 7 Spec IV (Part 2) launches today, The Playerbase winner announced",
+   "url": "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced/",
+   "fonte": "PlayStation Blog",
+   "riassunto": "The Gran Turismo 7 experience continues to grow as Spec IV Part 2 arrives today, bringing new cars, fresh challenges, and more ways to share the joy of driving. From the return of the iconic Autumn Ring circuit to the introduction of Family Mode, this update…",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWndaVFlkME9YSTl2Q1BGYndobUctT0NqS1lwRGtNRGYybFQtY24xNlFjblJTUW5tSXNnODRkSnQ5Y054Q3RvNmtCdXd3ZFViMDY0c0FYbkdKOWE2Vk5xOEJBOW5mVFU1QThXZk1OdjhWVVVSZUdpb0s4MkNYdzlTRDdYV2lhT1ZUbHJ4R3N4UG5JUGpTdG45QUEzYlE3TWtEdGd4aWNQMUhUNlhoQjlrTWpzR2dZXzJ0NVBqV2JOaERtckZHVjdWZlpFSjZUTnQ1dm5sUFpqLUNFTjFHQWtTbHB4Y2hlYlk2MDBlbXFB?oc=5",
+   "fonte": "PlayStation.Blog",
+   "riassunto": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more PlayStation.Blog",
+   "data": "2026-12-09",
+   "trovata": "2026-12-11T10:09:48+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -204,6 +674,90 @@
    "importanza": "media"
   },
   {
+   "titolo": "Il gameplay di Until Dawn 2 verrà presentato fra pochi giorni, ecco data e ora",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2ljNFpHUEpzcGMwVWExQUVHTWQzQUdLbm9kSGFsVElBSE11cU9kZjJhNndPc1hIRmlJVHNUcTgtU2d2Vm9VRnAyVlJFWTRVa1lBTVVDVVFxUU5yZk03dmRoVUJmNXV1cmYtUGNBQXA4ZldWbC1sU3l0d0h2d3JTOXdnQU5VMnhWTWhaZWI4UE9fSEotS3JKbldSR3p4ZGMzcUVmYVVOR2g?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "Il gameplay di Until Dawn 2 verrà presentato fra pochi giorni, ecco data e ora Multiplayer",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd2VqeXpCcm5xYUtfc0V6U3VKU2V0eDNLTWx3ZWxqNUpEekMxSXlrbVBUWS1wTTlEMHRZRzYtNDh4bjFTbTF6V2t1UU5JWkU0Y001MWUwS0xYc2RRWXB0QnlJVDBxRHJZS2ZOVW16N0V6c0V0a29vSlZSUDJlZ29iYzBnUmpySjNIQVVLWG9Zai1NS1p2bTV3VDE3ZW5UMHpaQVhRbjRFekxxQmM?oc=5",
+   "fonte": "PC Gamer",
+   "riassunto": "Bungie's head of product says frustration over Destiny's fate is 'justified' PC Gamer",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Bungie dev calls restoring Destiny 2 a 'life mission,' but the campaigns are unlikely to return before 2028",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNW9Ga3pxWUdjRGs4d3JadkdjV3dsSXZGdzBnV1M5YnVyRmNCN3F2NFRsb1hIa2RhaWVqb0Vud0pPVXMxR1NCRm40bWhqSFViT1dvZnJCbTlTZnYzT3JoOWVPZlk2MmVYOXFnT1RrUjNQZXBRSmxvZmV4Y0FQTm9nVmFPMzRoWW1LOG5CNTN0a1hJZWhYUV9FWFh3VG9kRU9LTXo4UE55TkgxMnRiVnlZTU5ZWmlUZlVXY05fdUxiaDlwWlB0RVk2VFJVTV9OT0NaQWJqTW5wcUFIOG1xTHVnSERuSQ?oc=5",
+   "fonte": "Notebookcheck",
+   "riassunto": "Bungie dev calls restoring Destiny 2 a 'life mission,' but the campaigns are unlikely to return before 2028 Notebookcheck",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Rivivi il tuo anno di gioco con le Statistiche PlayStation 2026, disponibili a partire da questa settimana",
+   "url": "https://blog.it.playstation.com/2026/12/08/rivivi-il-tuo-anno-di-gioco-con-le-statistiche-playstation-2026-disponibili-a-partire-da-questa-settimana/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Che anno di gioco! Il 2026 è stato un anno ricco di uscite incredibili, come Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant e, naturalmente, Grand Theft Auto VI, per non citarne che alcuni. Per festeggiare e…",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "L’invasione degli Automaton nel grande aggiornamento Ali dell’Apocalisse di Helldivers 2, disponibile ora",
+   "url": "https://blog.it.playstation.com/2026/12/08/linvasione-degli-automaton-nel-grande-aggiornamento-ali-dellapocalisse-di-helldivers-2-disponibile-ora/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Sin dai tempi della battaglia di Cyberstan e dell'operazione Valido pretesto, sapevamo che gli Automaton assetati di sangue avrebbero un giorno minacciato la nostra sovranità con le loro macchine da guerra. Oggi, Helldiver, quel giorno è arrivato. In…",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+   "url": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+   "fonte": "PlayStation Blog",
+   "riassunto": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and of course, Grand Theft Auto VI, among many others.&#160; To celebrate and look…",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:50+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony recommits to ending PS5 discs, with GTA 6 digital code-in-box a path forward",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVW02TW5OaHRmQW1TMkhuYmNEaV8wZXhOdkNFbXAyRXV4UjBHOWtyQ1Z2aXRLRUpMX19TeW5OdVhYUUF1bDRpbVliejlKRGZkNkZTNENSY0h4ZFpMdExyVTU3dmxXNEZSY0lqUEE4OHpsN2pmZ0cyN3lTTlBteWpxR2N2YXVTRmpmTXFXcHlIUVdDYS1qMUlYWGJIM0ZlTERyWUJ0a1VvMHZZVmIzVEJJX3FHckVRNWdTaG9IQnoxTzhNZEE?oc=5",
+   "fonte": "Notebookcheck",
+   "riassunto": "Sony recommits to ending PS5 discs, with GTA 6 digital code-in-box a path forward Notebookcheck",
+   "data": "2026-12-08",
+   "trovata": "2026-12-11T10:09:48+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
    "titolo": "Sony's 'Adaptive Super Resolution' could unlock 4K 120FPS with ray tracing on PS6",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQazc2M2x1X0k4WnBPbzEzcDQ2MlkzcWxPTzZIUWp2S1FyOWJ4NmVIaVpiREk0R0o4VGlZNE1tWFd3ekV6OUZ2OFAwTlIxX28zcXFhWnd6ZWVPTEliNUNzSk8zZ1NQNjhuaGhDbjJtdjlkeDhoN3V1WEdQUko2N1pXcUxKZHdsR3pnWWtxZ2R6cmdES1BJeGtyOUotVGJ2SUdSekt6cXoxbEs5azdIVHpIRF9CV21aVGptZndIQlE4bUE5eTRwdXc?oc=5",
    "fonte": "TweakTown",
@@ -224,6 +778,54 @@
    "tema": "ps6",
    "tag": "indiscrezione",
    "importanza": "media"
+  },
+  {
+   "titolo": "PS Plus, quando saranno annunciati i giochi gratis di gennaio 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSUJxYVdFMHFjYkRnMVNlUjV1a1FwWV9haG5HR2lOX0xiRHd2R1NGMEh4dk1UUlNXZzJtQ0l0cUNxdS14NDMtYnMxQkpwNzVFX0V2NjZ1aVFMVEFXd3lTVFhjanZvZjFFLW1GSFYwZTJ3WnE4SUlnRGlxbDlnX3NaXy1Rbzh0WFJPSThHUlpaQmVGTEN2UXZhd0F4cVQxX1pGYlE?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PS Plus, quando saranno annunciati i giochi gratis di gennaio 2027? SpazioGames",
+   "data": "2026-12-07",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation Plus: quando annunciano i nuovi giochi gratis di gennaio 2027?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNllCT1gxekZFZF91dC1aRzZPclgxXy1BVzFoT21oSV94b2hRbmxVRU8zYU5ZY2VPTGhkUWtBOG40T3VHZ2lLLThKOHE5WGViVWE1RlZWdTc1Q0hlN1pqYktWcTYtT3JhTnlqNW1RMXVONms0dnF1dHFudWhpZlQ0eVgtMHFvYjdEQVFjcU1EaFFKbXY2UDgwVy1UY3YwLW5GbnA3LTU2ZEY?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Plus: quando annunciano i nuovi giochi gratis di gennaio 2027? Everyeye.it",
+   "data": "2026-12-07",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation Plus Extra e Premium, due giochi di dicembre sono già stati annunciati",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3B6RDA3N3oyRWd1TEptcHY2eER5M1l2bzlDRmJMRm9WTHJMOXhSa0VMNEJBak9xQnpKSTc5Mlg1RlB5TWo4UHZLbDFKemg2N09vZjVjUTFFY1k0MDJTZ21Tclppdy1FNGRGTW1PWVFYY09uc3N3Q0x4eVY2YUpRNjVSeTJ5OGVndmxzZlQ2am00THMwNm8wZmxnQ2JWbjlxYzhCRkhjTEs1QVZyM0N2bnMyRDVTNzE2YnNMVnNTaw?oc=5",
+   "fonte": "Multiplayer",
+   "riassunto": "PlayStation Plus Extra e Premium, due giochi di dicembre sono già stati annunciati Multiplayer",
+   "data": "2026-12-07",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Due titoli del catalogo giochi di dicembre di PlayStation Plus sono stati svelati in anticipo",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3J5WmgwaFVwaFBPM1NreldjS2JuYkxiWGJYcnRXeUVONElvV0JqcDdvRWRjeFZfSV8yQTU1WU9ybXNmeFhfOU9yM1BlbEJmWmczQS1ZMy1wSWgza3FpaVpPSHpyaE9FMk1SZ3dIcjRRQkZ3REw2SXNrNW5sZGhGYl9tbWtZblAwTFJ4RUxWNndWekszYzV1Uk1Oc2ZBeWpxMEpOUWtMeEQ1WDFJa2gySGdWTGs4MUNNandJaFF5dDlCQ0EzRjZDYUR3SFVPRXJZNmxj?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Due titoli del catalogo giochi di dicembre di PlayStation Plus sono stati svelati in anticipo Notebookcheck.it",
+   "data": "2026-12-07",
+   "trovata": "2026-12-11T10:09:52+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "RAM Scarcity and GTA 6 Have Sony Doing Something Unprecedented",
@@ -279,6 +881,18 @@
    "tema": "ps6",
    "tag": "ufficiale",
    "importanza": "alta"
+  },
+  {
+   "titolo": "Jak and Daxter compie 25 anni: Naughty Dog festeggia con un tema PS5, avatar e sfondi gratis",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR1VMUEFRdjVWQnIxTVliWEo3SlMxc1FnQ0ZaaVVHcTNuZGw4VDVIUHZpN2Z1QlNDekJUZms1eERzVFZUb2NKVDIzdjEydE91MDFDZWRNT0tNTXhWdkNxNk8tNE55dnpERXFNVjNyX3hmQnVNOFNQckV2blVsNGg3Yl9qd3BrcHA5Z1BEQ1BKRDhvZ0owbm5yS0cwQlBOM2s1X3ZTNDU2aXdfYmlrSjdCMkZKak1ITS1sWGdxLWV3dzZXQ2c?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Jak and Daxter compie 25 anni: Naughty Dog festeggia con un tema PS5, avatar e sfondi gratis Everyeye.it",
+   "data": "2026-12-04",
+   "trovata": "2026-12-11T10:09:53+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
   },
   {
    "titolo": "PS6: data di uscita, prezzo e cosa sappiamo",
@@ -358,7 +972,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-11T09:44:21+01:00",
+ "generato": "2026-12-11T10:09:54+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
