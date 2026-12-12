@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "La musica di Until Dawn 2: svelato il compositore, dettagli sulla colonna sonora",
-  "ultimoControllo": "2026-12-12T18:58:34+01:00",
+  "novita": "Intergalactic: The Heretic Prophet rinviato? Un noto leaker dice la sua",
+  "ultimoControllo": "2026-12-12T21:00:06+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove"
+    "stato": "62 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "47 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "46 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "53 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "53 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PlayStation oggi: 5 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -222,11 +222,39 @@
    {
     "quando": "2026-12-12T18:58:34+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-12T21:00:06+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Quando esce Intergalactic, la nuova esclusiva PS5 di Naughty Dog? Noto insider rassicura i fan",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSENkcUhWYWN4N0RfR0FRQmh1OGxOZHFCNmNqRHlkeWZxbXhXOU4yNmdSd3RCcXlaRWtpenVBelJoQlNsLW9DWmIxUzY4VFU1ZnhzdWtYZTRUdndnaUNPakRtUzZac0dmUlpqcUV3bkJTdVpGemdXUFN6aFpFS2dxTXJzYzdLYkNJeG1ncUctU21RZkhRdGZqaUpyVnpza1lYZFZ3Qll5bEpuQlpPSDhmb1VuVjVmR2tyTF96MWFHRQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Quando esce Intergalactic, la nuova esclusiva PS5 di Naughty Dog? Noto insider rassicura i fan Everyeye.it",
+   "data": "2026-12-12",
+   "trovata": "2026-12-12T21:00:04+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Intergalactic: The Heretic Prophet rinviato? Un noto leaker dice la sua",
+   "url": "https://multiplayer.it/notizie/intergalactic-the-heretic-prophet-rinviato-un-noto-leaker-dice-la-sua.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Sembra che Intergalactic: The Heretic Prophet sia ancora previsto verso la fine del 2027, in base a quanto riferito da un noto leaker che smentisce un posticipo per il gioco.",
+   "data": "2026-12-12",
+   "trovata": "2026-12-12T21:00:03+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "La musica di Until Dawn 2: svelato il compositore, dettagli sulla colonna sonora",
    "url": "https://blog.it.playstation.com/2026/12/12/la-musica-di-until-dawn-2-svelato-il-compositore-dettagli-sulla-colonna-sonora/",
@@ -1040,7 +1068,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-12T18:58:34+01:00",
+ "generato": "2026-12-12T21:00:06+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
