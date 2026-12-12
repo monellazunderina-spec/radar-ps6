@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM",
-  "ultimoControllo": "2026-12-12T03:23:08+01:00",
+  "ultimoControllo": "2026-12-12T04:40:48+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "Nessun preordine"
+    "stato": "da controllare (risposta 403)"
    },
    {
     "nome": "Amazon.it",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "24 voci, 2 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "64 voci, 1 nuove, 3 da siti sconosciuti"
+    "stato": "64 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "24 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -148,11 +148,11 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "54 voci, 1 nuove, 4 da siti sconosciuti"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "28 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -179,7 +179,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "nessun segnale",
+    "stato": "da controllare (risposta 403)",
     "trovato": false,
     "compra": false
    }
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -205,6 +205,10 @@
    },
    {
     "quando": "2026-12-12T03:23:08+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-12T04:40:48+01:00",
     "origine": "orario GitHub"
    }
   ]
@@ -999,7 +1003,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-12T03:23:08+01:00",
+ "generato": "2026-12-12T04:40:48+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
