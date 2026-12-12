@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM",
-  "ultimoControllo": "2026-12-12T04:40:48+01:00",
+  "novita": "La musica di Until Dawn 2: svelato il compositore, dettagli sulla colonna sonora",
+  "ultimoControllo": "2026-12-12T10:17:09+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,19 +116,19 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "64 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "64 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -144,15 +144,15 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -164,22 +164,22 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "54 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -193,7 +193,7 @@
   },
   "riassuntoEsito": "il primo partirà stasera dopo le 18:30",
   "saldiAvvisati": {},
-  "origine": "orario GitHub",
+  "origine": "sveglia",
   "registro": [
    {
     "quando": "2026-12-11T10:46:09+01:00",
@@ -210,10 +210,38 @@
    {
     "quando": "2026-12-12T04:40:48+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-12T10:17:09+01:00",
+    "origine": "sveglia"
    }
   ]
  },
  "notizie": [
+  {
+   "titolo": "La musica di Until Dawn 2: svelato il compositore, dettagli sulla colonna sonora",
+   "url": "https://blog.it.playstation.com/2026/12/12/la-musica-di-until-dawn-2-svelato-il-compositore-dettagli-sulla-colonna-sonora/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "L'evento di presentazione live di oggi di Until Dawn 2 all'Alamo Drafthouse ha offerto uno sguardo più approfondito all'inquietante paradiso dell'isola di Akishima, con nuovo gameplay, un panel con il cast e altro ancora. Se non hai visto la diretta, qui…",
+   "data": "2026-12-12",
+   "trovata": "2026-12-12T10:17:04+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2: l’incubo di Yoona, ghost hunter e scelte mortali nel nuovo horror per PS5",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TZ1k5YjhTbzd0b2xPNFZNOGN0dXhjbDk3RjQ1TU5ERVdWem9ZWU5wZHFIaHNfMzctSnRWc0dKRkd4Smt0bFJ4dWVGS3R6ZDRIOHBJ?oc=5",
+   "fonte": "CorriereNerd.it",
+   "riassunto": "Until Dawn 2: l’incubo di Yoona, ghost hunter e scelte mortali nel nuovo horror per PS5 CorriereNerd.it",
+   "data": "2026-12-11",
+   "trovata": "2026-12-12T10:17:07+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Until Dawn 2, PlayStation organizza un Gameplay Showcase interattivo per decidere la storia",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0twNnF5WkNhN0ZEV3RlWUVQU25yOVJEbjBMZUh1VW1vRTZsT1BHZ0dWUm04WWtscFZlOU1SVDlBcUxQbGhoWWpONlo4QzBHZHpJRUM5dWJVV0JmSnNnQU0xVUJFeTNlXzI4TUZDTUs1ODdDVjFwTXQwZy0yU3RkWlR5aWxzVTV2aWxWaG9zM0tlcExhM0lCbHJkSDJ4THNJSk1OQVgtdlZkMFVLc3NPQjVINURqeUREU0Q2U2RjT0tZVXNjR0JRTU95VnJyRjgyejRTajJkeHY4amc?oc=5",
@@ -1003,7 +1031,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-12T04:40:48+01:00",
+ "generato": "2026-12-12T10:17:09+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
