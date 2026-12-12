@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Astro Bot – il gioco entra nel catalogo del PlayStation Plus Extra/Premium di dicembre",
-  "ultimoControllo": "2026-12-11T10:51:32+01:00",
+  "novita": "PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM",
+  "ultimoControllo": "2026-12-12T03:23:08+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "24 voci, 2 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove"
+    "stato": "64 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "24 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "43 voci, 0 nuove"
+    "stato": "45 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "50 voci, 0 nuove"
+    "stato": "54 voci, 1 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 1 nuove"
+    "stato": "28 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -202,10 +202,50 @@
    {
     "quando": "2026-12-11T10:51:32+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-12T03:23:08+01:00",
+    "origine": "orario GitHub"
    }
   ]
  },
  "notizie": [
+  {
+   "titolo": "Until Dawn 2, PlayStation organizza un Gameplay Showcase interattivo per decidere la storia",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0twNnF5WkNhN0ZEV3RlWUVQU25yOVJEbjBMZUh1VW1vRTZsT1BHZ0dWUm04WWtscFZlOU1SVDlBcUxQbGhoWWpONlo4QzBHZHpJRUM5dWJVV0JmSnNnQU0xVUJFeTNlXzI4TUZDTUs1ODdDVjFwTXQwZy0yU3RkWlR5aWxzVTV2aWxWaG9zM0tlcExhM0lCbHJkSDJ4THNJSk1OQVgtdlZkMFVLc3NPQjVINURqeUREU0Q2U2RjT0tZVXNjR0JRTU95VnJyRjgyejRTajJkeHY4amc?oc=5",
+   "fonte": "PlayStationBit",
+   "riassunto": "Until Dawn 2, PlayStation organizza un Gameplay Showcase interattivo per decidere la storia PlayStationBit",
+   "data": "2026-12-11",
+   "trovata": "2026-12-12T03:23:03+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Una grafica su misura per ogni giocatore: la tecnologia Sony per PS6",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWtqa0c2X2YxalY1c2RNODVTYnA1Y183SF9mOGdCOU5BcnpTdU1xWEdaanZIZVl2Q3dFTlBaeFZNSG1lNVZOd3FfREQtaGlqOVZ5bGVldEFBWi1SaXpUUmpXRGZaRjFHTkNEWTdqZXo3T19zM3JPUzFCcUszXzVvU0dXMklBWkFONXdwSGxRb0NPQQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Una grafica su misura per ogni giocatore: la tecnologia Sony per PS6 Everyeye.it",
+   "data": "2026-12-11",
+   "trovata": "2026-12-12T03:23:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zOVYyV3lVSmQ4ZWFlX3NLOWpMb3luNmVVcWVBSG9PQ0p5anRpYlQybmVINjhOd1VqS0lBblVybWZ0SmtsUkR5ekIzYzRpODlwUmNyblhRVUR5aGFtVHdFQVlZY1gwMFBicWhWQ29QZVF3eGFx?oc=5",
+   "fonte": "Techzilla.it",
+   "riassunto": "PS6 nel 2028 o nel 2029? Sony valuta il rinvio per la RAM Techzilla.it",
+   "data": "2026-12-11",
+   "trovata": "2026-12-12T03:23:00+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
   {
    "titolo": "Crossfire, abbiamo visto il debutto degli ex Naughty Dog: due rivali costretti ad allearsi",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamR6cGViZDk4aW9tbVdKNk1sN0FaTjg3SmRtRS1Sa3Z3bWMtckNkWEpUR3dhTnNtYzNuOFFoenFzZkdfTUtCYWlTQnZzTVNCQWpjeDdyS2ExNk5YSzdodmYwR1pBeGYzd1RIVThFYkQ4Z19ZbC1QZnpvSW5EMGExNXVqZmZGTk04ck8wZlN6eGltTFVxM3RVNGZwcHAyWmNvV0Z1UlNGRkNFZkU?oc=5",
@@ -468,6 +508,30 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2: nella notte del 12 dicembre ci sarà uno speciale showcase con gameplay",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTVsV2ItMi1Gcm1zYnVOUURfcmpYdFE2TXo5M1oxWDJuNGJfX3RHc3NDemdfUE9iWmVJVGc0d0xyNW1QRDBfN1RGSTdseVdkRUJLZzZ3SEpxQTYxMEttX2VIc2Y0WUJaQlBLQXc2VjdOMUdxenlzSTB5RGxLZlY5TlFwY25TRFVDdUVxUWNJcS1CTFlKalJhelhkYzlhS0xyeFZJZDMtbHpLcGI1VXptczFTcWNxbEY1eWlEbQ?oc=5",
+   "fonte": "GamesVillage.it",
+   "riassunto": "Until Dawn 2: nella notte del 12 dicembre ci sarà uno speciale showcase con gameplay GamesVillage.it",
+   "data": "2026-12-09",
+   "trovata": "2026-12-12T03:23:06+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus Premium games list for December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWGt5c2tuMi1QTndjaHYyUkxZVzRNTHFTZlVwT3kzd2lPaUd0SjluYTVkRUFQa3U4cE5ncXNZSjZvazNpc0lIVkswQjI2TFhBakJNa0JKbmNyS2xuRzQweXRBRzhsT3NqR3dwN2JGRjVxVDhFUDI4My04OHdsRkxJc1BUTlpqaWg5Z2pN?oc=5",
+   "fonte": "Eurogamer.net",
+   "riassunto": "PlayStation Plus Premium games list for December 2026 Eurogamer.net",
+   "data": "2026-12-09",
+   "trovata": "2026-12-12T03:23:02+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -935,7 +999,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-11T10:51:32+01:00",
+ "generato": "2026-12-12T03:23:08+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
