@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Marathon ha ormai venduto 1,8 milioni di copie, generando 60,5 milioni di dollari di ricavi",
-  "ultimoControllo": "2026-12-13T08:30:27+01:00",
+  "ultimoControllo": "2026-12-13T09:52:14+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "57 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "55 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -229,6 +229,10 @@
    },
    {
     "quando": "2026-12-13T08:30:27+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-13T09:52:14+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -1096,7 +1100,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-13T08:30:27+01:00",
+ "generato": "2026-12-13T09:52:14+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
