@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Marathon ha ormai venduto 1,8 milioni di copie, generando 60,5 milioni di dollari di ricavi",
-  "ultimoControllo": "2026-12-13T09:52:14+01:00",
+  "novita": "GTA 6 segue l'approccio narrativo di Naughty Dog, secondo un ex sviluppatore dello studio",
+  "ultimoControllo": "2026-12-14T00:42:41+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
-   },
-   {
-    "nome": "Google News (preordini, inglese)",
     "stato": "1 voci, 0 nuove"
    },
    {
+    "nome": "Google News (preordini, inglese)",
+    "stato": "nessuna voce"
+   },
+   {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "57 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "39 voci, 0 nuove"
+    "stato": "46 voci, 1 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "48 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -234,11 +234,39 @@
    {
     "quando": "2026-12-13T09:52:14+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-14T00:42:41+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Questo titolo PlayStation Plus è migliorato rispetto alla versione originale per PS2",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlNkeS1YTlVoYWd6Z21PNnV4NmlIN2pHYmlVZ0EzMjgyLWR5WXpqS3ZmaDV5MVVHTDZmUVl3UkN2U1JPYThCR2R1Z3U2OG0yUEVtWGN2VkRGVk1mWU1BQnRjcXQ4OGl0OWxDZ1VHZ0NJdHpWZmhUaEFIMmtWSVpDSnIyWTR3VFMycVRiM0VJRURHenNNbTBqNEt3?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Questo titolo PlayStation Plus è migliorato rispetto alla versione originale per PS2 Everyeye.it",
+   "data": "2026-12-13",
+   "trovata": "2026-12-14T00:42:39+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "GTA 6 segue l'approccio narrativo di Naughty Dog, secondo un ex sviluppatore dello studio",
+   "url": "https://multiplayer.it/notizie/gta-6-segue-lapproccio-narrativo-di-naughty-dog-secondo-un-ex-sviluppatore-dello-studio.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Secondo Taylor Kurosaki, ex sviluppatore di Naughty Dog e Infinity Ward, Rockstar Games ha adottato un approccio alla narrazione che Naughty Dog utilizza e affina da molti anni per GTA 6.",
+   "data": "2026-12-13",
+   "trovata": "2026-12-14T00:42:38+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "God of War Laufey, il nuovo trailer non convince: i giocatori delusi minacciano il boicottaggio",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORklERDBGTUZhNnhEeXJqY1VkNDRhMzdXQzE0dHBuNTVZVE5vMHM0Y2FKeXNuU1p0ME03clF2WHpYTl8tX3VQMW9rQWNCamUxRFpTVTcteFRuMXNhc29rNmxGdFNtVHpfLTlYaEVJdkQtcGJEVHBGN2FmbG85X0twdTBKaFlfTHJaQUxlVkUtdkQ1LW1TZFRWazJubWFKQkpqRnBNTms2Z2pheHVWbTRCM2hGV2szVlJ5Q2luN3E0X1o?oc=5",
@@ -1100,7 +1128,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-13T09:52:14+01:00",
+ "generato": "2026-12-14T00:42:41+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
