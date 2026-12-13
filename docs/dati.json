@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Intergalactic: The Heretic Prophet rinviato? Un noto leaker dice la sua",
-  "ultimoControllo": "2026-12-12T21:00:06+01:00",
+  "novita": "Marathon ha ormai venduto 1,8 milioni di copie, generando 60,5 milioni di dollari di ricavi",
+  "ultimoControllo": "2026-12-13T08:30:27+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "23 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,23 +152,23 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "46 voci, 0 nuove"
+    "stato": "39 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "53 voci, 1 nuove"
+    "stato": "55 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "26 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -226,11 +226,27 @@
    {
     "quando": "2026-12-12T21:00:06+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-13T08:30:27+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "God of War Laufey, il nuovo trailer non convince: i giocatori delusi minacciano il boicottaggio",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORklERDBGTUZhNnhEeXJqY1VkNDRhMzdXQzE0dHBuNTVZVE5vMHM0Y2FKeXNuU1p0ME03clF2WHpYTl8tX3VQMW9rQWNCamUxRFpTVTcteFRuMXNhc29rNmxGdFNtVHpfLTlYaEVJdkQtcGJEVHBGN2FmbG85X0twdTBKaFlfTHJaQUxlVkUtdkQ1LW1TZFRWazJubWFKQkpqRnBNTms2Z2pheHVWbTRCM2hGV2szVlJ5Q2luN3E0X1o?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "God of War Laufey, il nuovo trailer non convince: i giocatori delusi minacciano il boicottaggio Everyeye.it",
+   "data": "2026-12-12",
+   "trovata": "2026-12-13T08:30:26+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Quando esce Intergalactic, la nuova esclusiva PS5 di Naughty Dog? Noto insider rassicura i fan",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSENkcUhWYWN4N0RfR0FRQmh1OGxOZHFCNmNqRHlkeWZxbXhXOU4yNmdSd3RCcXlaRWtpenVBelJoQlNsLW9DWmIxUzY4VFU1ZnhzdWtYZTRUdndnaUNPakRtUzZac0dmUlpqcUV3bkJTdVpGemdXUFN6aFpFS2dxTXJzYzdLYkNJeG1ncUctU21RZkhRdGZqaUpyVnpza1lYZFZ3Qll5bEpuQlpPSDhmb1VuVjVmR2tyTF96MWFHRQ?oc=5",
@@ -264,6 +280,18 @@
    "trovata": "2026-12-12T10:17:04+01:00",
    "tema": "giochi",
    "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marathon ha ormai venduto 1,8 milioni di copie, generando 60,5 milioni di dollari di ricavi",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaTVRajFzRzRhV2UzZUJTUmswcjdHcUVKX3dtR3pRcW96SG9xQ3lKUlJmb1hEZC10a2dTdW1RSkxJRVdJUXBLTzltclFVampVTHpYbWs4ZjlVNENCS0J4dzM2TDN3OWFEQ005eVBSa1ZkQThFUER6M2wtMi14MjJ4QVhzZWJ3M1FyWEliTU9LclNDODBXbVZDUmEzZ3lTcnIxbjRYWjQtdzdSNjR2eXZvUzJ6ZUlEcEpoYWlDNDlzc3pWbTJOY1JqakM3V0tyZ2c?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Marathon ha ormai venduto 1,8 milioni di copie, generando 60,5 milioni di dollari di ricavi Notebookcheck.it",
+   "data": "2026-12-11",
+   "trovata": "2026-12-13T08:30:26+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
    "importanza": "alta",
    "avviso": "sera"
   },
@@ -1068,7 +1096,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-12T21:00:06+01:00",
+ "generato": "2026-12-13T08:30:27+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
