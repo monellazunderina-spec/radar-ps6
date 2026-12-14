@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "GTA 6 segue l'approccio narrativo di Naughty Dog, secondo un ex sviluppatore dello studio",
-  "ultimoControllo": "2026-12-14T02:19:49+01:00",
+  "novita": "PS5 introvabile: esaurita nel 93% dei negozi dopo GTA VI",
+  "ultimoControllo": "2026-12-14T14:52:35+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "9 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "12 voci, 1 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "47 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,35 +144,35 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "44 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "41 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "18 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "9 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony Patents Its Own Take on NVIDIA DLSS Ray Reconstruction And…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -242,11 +242,63 @@
    {
     "quando": "2026-12-14T02:19:49+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-14T14:52:35+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Il design lead di God of War si inchina a GTA 6",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzV1eXEtM2c5U1lsMFQ1OGFDeXR3V2lKOFJ3WHM0WGw4Zm9RcWM1dk1yNDBqUVVSV3lVRUhYYzBDQmdFbFpjaGRDVnE4cE5IVzRUZmlHVHB5V0o2MGtGYmRnU3pNNmZkVGFXdlJ3NjFuaExZMV9oRXpkSTNicy0xNUU1V1BwVVB6T3hrTjhBaEd4bEpDeU5hOHpuQU93S3dHVUFST3B1dHc?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Il design lead di God of War si inchina a GTA 6 SpazioGames",
+   "data": "2026-12-14",
+   "trovata": "2026-12-14T14:52:34+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony Patents Its Own Take on NVIDIA DLSS Ray Reconstruction And Neural Rendering for PlayStation 6, Fueling Its 4K, 120 FPS Ambitions",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLXpiSHJuNlB0djFrclpqQnFSeGNVQjltWDVlVHVQaGxKczd2VGVjWDRUQWFURkpfZzBsWGw1Zm1LakNIRzJOdDFhdkprN3ZwNnRBUzRLeXhoU3ZtTTFxUW9DZkwwWlNOWjFIdTNCay13SjhZV1VjX291WndCbUtxaUpIN2tvTVdndTFNNnptZl9VMUR4U0xXMm1RalQ0R1FYNmtva0EwVzLSAa4BQVVfeXFMTzJrbTRzeTdSanhiUW0ycmJYYjhsMkIzTHVyTnJxeXJWOUw3dGJ1RkdlMGwweTVsYk4tZXRwYW93ZFB5dXJxbWZGZ2pCRGxIdTdyYURRZXBoQmc0ZEpOWV9GMFVkdXJtMGZSR3M1OWRQc011eXlaYUY0YS12c2pfcUxBUnZXVV94UlF6eEtiWXpGNDlDakdicnJKREhGSDBQMVdGeDh0d21pRUZBZlB3?oc=5",
+   "fonte": "Wccftech",
+   "riassunto": "Sony Patents Its Own Take on NVIDIA DLSS Ray Reconstruction And Neural Rendering for PlayStation 6, Fueling Its 4K, 120 FPS Ambitions Wccftech",
+   "data": "2026-12-14",
+   "trovata": "2026-12-14T14:52:28+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS5 introvabile: esaurita nel 93% dei negozi dopo GTA VI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaG9wR0d6ZFJvZWFlNXRrZll6UUdka2RaRndLVXZLcnhlVEVDcW5uVmJEWjdfRFBvMTRwNlRGVGtUdWlWbEpWRnB6R2wtSXo5WmozcWxMZDZLSHFWWjQ0WTA5eXZqRzJuR1FXSDFlWWxqNnNJdmp3SjBrSVoxdjRVT2xxaEdOWHNa?oc=5",
+   "fonte": "Techzilla.it",
+   "riassunto": "PS5 introvabile: esaurita nel 93% dei negozi dopo GTA VI Techzilla.it",
+   "data": "2026-12-14",
+   "trovata": "2026-12-14T14:52:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 – Presentazione del gioco e del cast",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM0RtcERZMDlVZW5vSEdQcHdWTXctekY2amp3VnJwYUxFQ00wOG1Pb2tTY2s5X2Y2UlZwTWphd2FPa2x5Q3cyajI1ek5qQ19NanlZTTZfcEQ5VUtubG5fSkZtajZoakQxeXhIOEtPM2NibDlzRFdaS3p6YlNNSVdGd3gxRjhJZ0VFTUNLMjYxZWUyQQ?oc=5",
+   "fonte": "PlayStation Zone",
+   "riassunto": "Until Dawn 2 – Presentazione del gioco e del cast PlayStation Zone",
+   "data": "2026-12-13",
+   "trovata": "2026-12-14T14:52:29+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Questo titolo PlayStation Plus è migliorato rispetto alla versione originale per PS2",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlNkeS1YTlVoYWd6Z21PNnV4NmlIN2pHYmlVZ0EzMjgyLWR5WXpqS3ZmaDV5MVVHTDZmUVl3UkN2U1JPYThCR2R1Z3U2OG0yUEVtWGN2VkRGVk1mWU1BQnRjcXQ4OGl0OWxDZ1VHZ0NJdHpWZmhUaEFIMmtWSVpDSnIyWTR3VFMycVRiM0VJRURHenNNbTBqNEt3?oc=5",
@@ -1132,7 +1184,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-14T02:19:49+01:00",
+ "generato": "2026-12-14T14:52:35+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
