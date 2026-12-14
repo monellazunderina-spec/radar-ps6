@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS5 introvabile: esaurita nel 93% dei negozi dopo GTA VI",
-  "ultimoControllo": "2026-12-14T14:52:35+01:00",
+  "novita": "Quell’oggetto del desiderio chiamato PlayStation 5: «Non si trova, ma non è solo colpa di GTA VI»",
+  "ultimoControllo": "2026-12-14T17:18:58+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "9 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "12 voci, 1 nuove"
+    "stato": "18 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "22 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 1 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,31 +144,31 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "44 voci, 0 nuove"
+    "stato": "45 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "7 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "41 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "36 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "18 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony Patents Its Own Take on NVIDIA DLSS Ray Reconstruction And…»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -246,11 +246,39 @@
    {
     "quando": "2026-12-14T14:52:35+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-14T17:18:58+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Stellar Blade per PC è a metà prezzo su Instant Gaming: costa 35 euro",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcXNKM2VOdndJRHVaYVZTNnlDRU03eDlPOWx4SVdSR29aQ0ZDX0Z6aUlGMVFOWEtsbjR2RF9yU1R5NHlLZVltMWxGZEtzcjE2REpHTDU4QW1NOG9wM2E5OUNBMXI2OTJtV2VoYVlNdG4taHI0OVJIcTYxUzdJSTlZVHhHWC1BMzFZMHRYV0tMcndSVWQzbGVwU1ZRSGYyc3M0NU9aNzYxNkRNZ0pDai1Qc3JrUHlFelBoakZGQnhKRk9LRDYwUVNF?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Stellar Blade per PC è a metà prezzo su Instant Gaming: costa 35 euro IGN Italia",
+   "data": "2026-12-14",
+   "trovata": "2026-12-14T17:18:55+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Quell’oggetto del desiderio chiamato PlayStation 5: «Non si trova, ma non è solo colpa di GTA VI»",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM2lpbV9QOEhtYVJOXzJlUkVHZm9qcDR3amtrYU5CX1dqX2VRdkRpY2VtZjE5U21WOHVleU9WVmd4amtpNlVSck0zZ2RuZWJ0dS1uVTJhYUxxejBhLXlCTXJEWWJ2U2pzUGtvSjBEcHJ2UEpfZ2UybDZvdHYtaUtHN3dhN2d0akVwaldjTHR0Si1QOS0wcUVQMmpXRTVVNVM5c2ZRenV2azRrNlZGd3UwbHJheFpSdzRTQkF3NE5PZl9IMmZtSzZWZmpVb0Y?oc=5",
+   "fonte": "Corriere del Ticino",
+   "riassunto": "Quell’oggetto del desiderio chiamato PlayStation 5: «Non si trova, ma non è solo colpa di GTA VI» Corriere del Ticino",
+   "data": "2026-12-14",
+   "trovata": "2026-12-14T17:18:51+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Il design lead di God of War si inchina a GTA 6",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVzV1eXEtM2c5U1lsMFQ1OGFDeXR3V2lKOFJ3WHM0WGw4Zm9RcWM1dk1yNDBqUVVSV3lVRUhYYzBDQmdFbFpjaGRDVnE4cE5IVzRUZmlHVHB5V0o2MGtGYmRnU3pNNmZkVGFXdlJ3NjFuaExZMV9oRXpkSTNicy0xNUU1V1BwVVB6T3hrTjhBaEd4bEpDeU5hOHpuQU93S3dHVUFST3B1dHc?oc=5",
@@ -282,6 +310,18 @@
    "riassunto": "PS5 introvabile: esaurita nel 93% dei negozi dopo GTA VI Techzilla.it",
    "data": "2026-12-14",
    "trovata": "2026-12-14T14:52:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Ghost of Yotei Complete Edition – Recensione PS5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNG9DZUhNTWNsbUJwY1A0Tm1YbTBOVmFILXlmM0VuNGctQ3JSMldjZXpXM2pLelJqbGx3OG90aHZ0cnJTVUhsM1RXc0RsMkI1RjVXQzJqaW9QQ2c5MzVkSzBsekoyQlc2dU9LaC1CRV96S0FJandGcWtsTWxJV3pHRTBuMS0wLWNKVGNqVw?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "Ghost of Yotei Complete Edition – Recensione PS5 Gamesource.it",
+   "data": "2026-12-13",
+   "trovata": "2026-12-14T17:18:56+01:00",
    "tema": "giochi",
    "tag": "indiscrezione",
    "importanza": "media",
@@ -1184,7 +1224,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-14T14:52:35+01:00",
+ "generato": "2026-12-14T17:18:58+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
