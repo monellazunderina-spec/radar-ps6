@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Quell’oggetto del desiderio chiamato PlayStation 5: «Non si trova, ma non è solo colpa di GTA VI»",
-  "ultimoControllo": "2026-12-14T17:18:58+01:00",
+  "novita": "Saros avrebbe venduto appena 556.000 copie in otto mesi, nonostante i giudizi più che positivi",
+  "ultimoControllo": "2026-12-15T12:21:02+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,35 +100,35 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "18 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "31 voci, 2 nuove, 7 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
-   },
-   {
-    "nome": "Google News (preordini, inglese)",
     "stato": "nessuna voce"
    },
    {
+    "nome": "Google News (preordini, inglese)",
+    "stato": "2 voci, 0 nuove"
+   },
+   {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "22 voci, 1 nuove"
+    "stato": "20 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "47 voci, 0 nuove"
+    "stato": "62 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "8 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 2 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "36 voci, 2 nuove, 7 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "45 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "50 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "7 voci, 1 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "36 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "21 voci, 1 nuove, 6 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony File Patents That Could Reveal The PS6’s AI-Driven Future»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -250,11 +250,147 @@
    {
     "quando": "2026-12-14T17:18:58+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-15T12:21:02+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Intergalactic: The Heretic Prophet punta ancora alla fine del 2027, secondo gli insider",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY2gtUGdOaXNQSGYxLTJ6ZF9nRVhpejBkVFN0QTFldG5TY0dZS3RYZ19CT3NWMGdLNWdrbnZ5UHljNzRzaHlOeWI0UXpjXzR5clo4TnNtTEIxSjd3dlpYbjdXV092MDVnLWV4WmRpSV8tWk10X25wb1BfWlVHbXgzdUhzaVFIQ1F0ZThHc09RMXhNeEFoemNLTHNRMmtTaFJ5TjRfQjN4aWxUVUNEbENFMEFlTFlwSlc2eGt5LTZZU29fbV9BSXpwM3JSbjhZSVhCSHVVaEpMVGI5VnhPVlE?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Intergalactic: The Heretic Prophet punta ancora alla fine del 2027, secondo gli insider IGN Italia",
+   "data": "2026-12-15",
+   "trovata": "2026-12-15T12:21:01+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus, ecco i giochi che lasceranno il catalogo a gennaio 2027",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3FwWW5rbnI3SWpQM1k4bEpTWEZmbGhiOFU5dWQ4ZzFzLVZiaXE4Y2lBdTZCT28xX3dqWXNIaGdQZV96ZlkwMmZYV1ZXajlyczh3T1FYbHlReFZZTExEcHZ1UHA5RDVHVS0xUmtyVmRUeE05MDNwY3gtZ09ydWJrTy1vNjEzQkZVWU9zek9Ma1JsTFFiaUxEM2F6VlppT2Y4TGc?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Plus, ecco i giochi che lasceranno il catalogo a gennaio 2027 Everyeye.it",
+   "data": "2026-12-15",
+   "trovata": "2026-12-15T12:21:00+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus Extra/Premium: parliamo di platini – dicembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkZzVWLXoxRDVtNE5MZE14bVB6a0RFYW9UV2tReGFWNDg0NVlBelVnSUNPVUVGeGNZX2NMR09nQ3NUZmxaNGhsTlZvSHg0V181YUFROGxFRTFuRUtsMnhmaUMwUnI0OFpHTzYzWUdTem5NRkYyTjlTd0Z3?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "PS Plus Extra/Premium: parliamo di platini – dicembre 2026 Gamesource.it",
+   "data": "2026-12-15",
+   "trovata": "2026-12-15T12:21:00+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Saros avrebbe venduto appena 556.000 copie in otto mesi, nonostante i giudizi più che positivi",
+   "url": "https://multiplayer.it/notizie/saros-avrebbe-venduto-appena-556000-copie-in-otto-mesi-nonostante-i-giudizi-piu-che-positivi.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Il nuovo gioco di Housemarque avrebbe faticato a trovare un pubblico sufficientemente ampio, fermandosi a poco più di mezzo milione di copie vendute nei primi otto mesi sul mercato.",
+   "data": "2026-12-15",
+   "trovata": "2026-12-15T12:20:59+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony File Patents That Could Reveal The PS6’s AI-Driven Future",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjRLbXJjTklOOUgwLUFUZEpySE1taHo0U2ZVOURmUFNYVmwwbENvU0NZVXV5dXpCakVod0h3YVJyZUVZR1BXTnVEMDBxVDA0MHZ4UWVtVG9zemhZc1BZNkxzQnY4YjB4bWpheS1jNHg4cWFFT1dwYjR2N2JBMUhDV2wxUmU3TjJqZnowTmY3U1FORG9Qakw4Ylp2ZjNOSUtqR1N0dEwzTy1ZZndfa204QQ?oc=5",
+   "fonte": "Kotaku",
+   "riassunto": "Sony File Patents That Could Reveal The PS6’s AI-Driven Future Kotaku",
+   "data": "2026-12-15",
+   "trovata": "2026-12-15T12:20:55+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PSPlus Essential: parliamo un po’ di platini – dicembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xSjFlV0t6M1NZZEx5Nnk3TXJEM1VYMlRtOUFSd09uTlZNb001ZTJOQUFlNkJMTFNob1lyNGV3NUY1UDFSMHVHRGRZNHEwVDg3R09mb0dsQ1dBWTJMa3lyUEpLMXprVm5LQmJQdDN6OXl2Y2dwR2l3NkZoWGVvZw?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "PSPlus Essential: parliamo un po’ di platini – dicembre 2026 Gamesource.it",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:21:00+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Grand Theft Auto 6 ha spinto molti utenti PS4 ad acquistare una PS5",
+   "url": "https://multiplayer.it/notizie/grand-theft-auto-6-ha-spinto-molti-utenti-ps4-ad-acquistare-una-ps5.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Stando alle stime di Ampere Analysis, un numero consistente di utenti PS4 ha deciso di acquistare una PS5 per giocare a Grand Theft Auto VI.",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:20:59+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zb2Q4Y2dMOEljTUpLdDZSN0tEclRMbmU0ODYzOElkQ05JSTdfeEpLVFRlWHAxMFVzeVZ1ZDUyRmZ3RHpKcEJaT1FFeTJuUDBBeGY3Rkhkbm1RTU5hMTh0VFBnSXQ0bXVHZy1pZw?oc=5",
+   "fonte": "IGN",
+   "riassunto": "Today’s Best Deals: $10 Off GTA 6 for PS5, Samsung Switch 2 Memory Card, and Silent Hill: Townfall IGN",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:20:57+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Oltre 2 milioni di giocatori PS4 sono passati a PS5 per giocare GTA 6, rivela un report",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQWxfY0E5V2V2bVJvcTZSOXlkMzNKM3FCYWFYMU4tNDU5d1BZYzZseEVhbENBS1FSWjZGR0MxWDc4c1RBbTY1WnZETElBWEl4dDFJaW13dFRYWU9zQWJnVDZTSDZGY1hvb0diSW1tY05nbnk0SFpuZUdqNE5zb1huc2lyR1R0ZXRMWGY4NDA5QnBfRjJuN3hZcFM2d3NlSDNRUHd5VmJCaWNDTnM?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Oltre 2 milioni di giocatori PS4 sono passati a PS5 per giocare GTA 6, rivela un report Everyeye.it",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:20:57+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PBA Pro Bowling 2027 arriva su PS5 il 17 dicembre",
+   "url": "https://blog.it.playstation.com/2026/12/14/pba-pro-bowling-2027-arriva-su-ps5-il-17-dicembre/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Salve community PlayStation! PBA Pro Bowling 2027 arriva su PS5 il 17 dicembre. Questa è la nostra prima uscita consecutiva della serie e volevamo spiegare perché, mostrare cosa c’è di nuovo e offrire un primo sguardo esclusivo al nostro DLC di lancio. Perché…",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:20:57+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games as new consoles like PS6 and Xbox Helix loom",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObDRVbTVyX3J3VEVhQnowOHVnaU5Oam8yTWJIU1BHS0FlbDdQZ091RF9mQ0VwZEhFOG12UEh6UTEwQnhPXzE0OG9idlplMkF4dHNFQXNVUEdlbi1VSUlZNVlUbU5lUDRnWnJLc3NBTTcxdFl4dThRcVdWYzN1UUNfT2w4RU53a05MWWV3Z3ppT0lEY00xTUM3azFTUTlwclYtTzE3VGV1b3RtR3IwTExWRW1LcXc0VWNFTXRRbG4xbHNEMkJJTzAwN3c4bkJldXhjR0NMRmktU1ZURnZjMFl2ZVR1NnRiZUR2eWJtWTlYcjFQeFJLUml6U21ma3lNZw?oc=5",
+   "fonte": "GamesRadar+",
+   "riassunto": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games as new consoles like PS6 and Xbox Helix loom GamesRadar+",
+   "data": "2026-12-14",
+   "trovata": "2026-12-15T12:20:55+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Stellar Blade per PC è a metà prezzo su Instant Gaming: costa 35 euro",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcXNKM2VOdndJRHVaYVZTNnlDRU03eDlPOWx4SVdSR29aQ0ZDX0Z6aUlGMVFOWEtsbjR2RF9yU1R5NHlLZVltMWxGZEtzcjE2REpHTDU4QW1NOG9wM2E5OUNBMXI2OTJtV2VoYVlNdG4taHI0OVJIcTYxUzdJSTlZVHhHWC1BMzFZMHRYV0tMcndSVWQzbGVwU1ZRSGYyc3M0NU9aNzYxNkRNZ0pDai1Qc3JrUHlFelBoakZGQnhKRk9LRDYwUVNF?oc=5",
@@ -1224,7 +1360,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-14T17:18:58+01:00",
+ "generato": "2026-12-15T12:21:02+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
