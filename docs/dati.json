@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Saros: vendite inferiori alle 600.000 copie in 8 mesi, si conferma un flop per Sony",
-  "ultimoControllo": "2026-12-15T13:58:50+01:00",
+  "novita": "Until Dawn 2 si mostra in uno showcase dedicato con il cast e gli sviluppatori",
+  "ultimoControllo": "2026-12-16T06:52:27+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,11 +104,11 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "29 voci, 2 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -120,15 +120,15 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "57 voci, 0 nuove"
+    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 4 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "35 voci, 1 nuove"
+    "stato": "20 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "51 voci, 0 nuove"
+    "stato": "48 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "25 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "23 voci, 3 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony patents AI ray tracing denoiser and lighting model, but…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -258,11 +258,147 @@
    {
     "quando": "2026-12-15T13:58:50+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-16T06:52:27+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony patents AI ray tracing denoiser and lighting model, but neither names the PS6",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXhxSE0waTROZG9SVWRqbVFQUTVxVDZueVFncHQxZFRvSW1QRDdZc2xRUGtpd1A1VWhZT2s1OGV5Y1h3eWQ2THI4OHdPVlVYYnJiWkNXQ0Y1NDh3d0JDOHlFWDFKMXZfSmVYSW82bHY1UWpqTnJydTd6Z0Z4UVpZOWkxRTcwa0xrUGc1bWV0bE55VjA1SFE3NkgzVjhqdGw2YkxVTlJDdENZMGpvOXhwQlE2OVVxcmh3YUU3VGlPQmlLTllJUGl4Y1Z3?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "Sony patents AI ray tracing denoiser and lighting model, but neither names the PS6 TweakTown",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T06:52:21+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation Plus Extra perde sei giochi il 19 gennaio 2027",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXVhcnBTMUJiUHBQZXFwS0otelg1bG5HWjRrTzB0REJfc09PZGV3RzN3Yjg5WFkwbGxGYUZ0ZlY5T0hBNzMtZ1ltazEwQllKM1VuZlE0akdnejVSZ3NFa0hBRUZjT2Y5M21lazZidjhnd200X0JWVXdCclpsUWNCUElJSDdZUmNyQVZhdG5aTHUzQmMwWWdxeQ?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PlayStation Plus Extra perde sei giochi il 19 gennaio 2027 SpazioGames",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:25+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Mass Effect su PS Plus: scaricarlo può farti perdere la licenza per sempre!",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYl9mY1ZEdDlmVzg3ckdqaVZxcFVnYnZrc2kxS24teWx2UTZmLTJKZkRLNUJNNDdLTVZwR3lXR1dfWGd6UTA5Y0V5dWpCSGJBM2JKbnZROWdVYjFLaW4wbFV4U1c5dHBLOElsZWppNk10ZnJQZHNmQ09kX0FNQWtzNVc1QlRraUQ5VnIwSEp6XzVqYkE4Uk5FbHFWXzF0YXJmMEtFcmt3?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Mass Effect su PS Plus: scaricarlo può farti perdere la licenza per sempre! Everyeye.it",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:25+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 si mostra in uno showcase dedicato con il cast e gli sviluppatori",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaWxkYkRnYmZSUkhEUWJ0SUw5NzAyVWdiUnNQMGx6RFpjVkxSblNaanNwYnJNOVJ5ZzZwV0FZbDZ3dkEzd19oRUdJS1hCMzY1eng3QVJzRm95dGpXTUVTb2U5bmxoOWxqVXdQQUJ6VUZ2RzFHU1NJNnExbGpRRTFBc0JUWnNrY3ZPQ1Mwa1VYdjhJNERxV0V0LUpZOHBnVC1OYWpQdmJBN3MzSThXRVBmS3dYZEZNcWd4MnY0?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Until Dawn 2 si mostra in uno showcase dedicato con il cast e gli sviluppatori IGN Italia",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:25+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Una delle skin esclusive PlayStation più rare di Fortnite sta tornando, ma non per tutti: come ottenerla gratis",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDBVTnBPRjQwcF9HTm9fUEFRdURtYnRrTV9qcWU2eEgxRjJGVGFkMmViOVA0cW5BRVlrN3NuVGlaOVNhN0tFTkZNbWF3eXZsWllaRU03YkV4YUtnTmkwazNubWF1RkJjaG1DVGpFaGxTc3Z5WmE0ZmNNY2VJTWhwcGhwZnFvOXRpcDUyaGVESF9WUWZHa1dYaGRRcXo0UEZsNXRWa09RRjdjSFlhdElnaksyMEZqTmpDdlJneDRKcFpqNU0?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Una delle skin esclusive PlayStation più rare di Fortnite sta tornando, ma non per tutti: come ottenerla gratis Everyeye.it",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:25+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Rahul Kohli frena su un ritorno nei videogiochi dopo le critiche ricevute per Saros",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejNYUVlJeUhEUXRFMlBQajNtU2dydENmTnZLSUVzYU92SUpJMHRoVHBqUk81N0VhSU1YbUhZQ0lYa0E4ejU2YXEtdkFwU2JGaWV0VVRvdjd3T2pVOWVIUWJfcUs1cU93UW1uRm5qNllHMlhFRlFSMjYtLUxkWlZCM0NrVGRvMTZRXzVuSjVIY0ROVEdOdzZzTG5qTDJIakhhVTNIY2ZHdUZpRC1ITFVCOUdRbzN3UQ?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Rahul Kohli frena su un ritorno nei videogiochi dopo le critiche ricevute per Saros IGN Italia",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:25+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus perderà almeno sei giochi a gennaio: ecco quelli già confermati",
+   "url": "https://multiplayer.it/notizie/playstation-plus-perdera-almeno-sei-giochi-a-gennaio-ecco-quelli-gia-confermati.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "In attesa di ulteriori informazioni, vediamo intanto i primi giochi che sono confermati come in uscita dal catalogo di PlayStation Plus Extra e Premium e gennaio: sono sei titoli.",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:24+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus Extra e Premium: Astro Bot e gli altri giochi di dicembre sono disponibili da oggi",
+   "url": "https://multiplayer.it/notizie/ps-plus-extra-e-premium-astro-bot-e-gli-altri-giochi-di-dicembre-sono-disponibili-da-oggi.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "I giochi di PS Plus Extra e Premium previsti per il mese di dicembre sono disponibili da oggi: vediamo dunque quali sono con un riepilogo generale delle nuove introduzioni.",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:24+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Dopo Saros, Rahul Kohli non pensa di proseguire coi videogiochi: \"non mi piace la community\"",
+   "url": "https://multiplayer.it/notizie/dopo-saros-rahul-kohli-non-pensa-di-proseguire-coi-videogiochi-non-mi-piace-la-community.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Dopo essere stato protagonista di Saros, Rahul Kohli non ha intenzione di tornare a lavorare nei videogiochi perché non apprezza la community dei videogiocatori, sempre in guerra.",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:24+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 non avrà alcuna modalità grafica e andrà a 30 fps anche su PS5 Pro",
+   "url": "https://multiplayer.it/notizie/until-dawn-2-non-avra-alcuna-modalita-grafica-e-andra-a-30-fps-anche-su-ps5-pro.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Niente modalità Prestazioni per Until Dawn 2: la pagina ufficiale PlayStation conferma che l'horror di Firesprite girerà a 30 fps su tutte le versioni di PS5.",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:24+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMFExV1B2N1c5eXRvU3RsZHI1MU0tQjRYMTZoUnIzUHROdW1xQTlHbHdhbFF1alR4OE9SbXNrVXdUdWZUeG40aF91WG54SWl0VXp3QmRtZ1oteU1nbjlJdFQwUl9RalRBSno3XzJwWUdjbUh5MmhSbGJfc193TVBEV0tjSUlqVkNSRXl3M25xcTZjTEFnd2N5VDhKQkl2Zw?oc=5",
+   "fonte": "Push Square",
+   "riassunto": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro Push Square",
+   "data": "2026-12-15",
+   "trovata": "2026-12-16T06:52:21+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Giochi PlayStation Plus: quali non sono più disponibili da gennaio 2027?",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRks2Zk9HVzlGbEFjYnhPaExlU1IzMTYxSS1SMll0WlE5UEFzdFptd3BhSVBvQ1NreWhYcG1EWnNRSldXcGE0UnNWaVpoc3Rmc0F2MGxvTWN4TmFhQm0xeE93THltUlNIQUNFMlhLREE1OGozZTdnekRBMU41OFphRmxwYXpPeTltWWsyV08tdGtTMzdQRmFkRGJfYWw?oc=5",
@@ -1400,7 +1536,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-15T13:58:50+01:00",
+ "generato": "2026-12-16T06:52:27+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
