@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Until Dawn 2 si mostra in uno showcase dedicato con il cast e gli sviluppatori",
-  "ultimoControllo": "2026-12-16T07:46:15+01:00",
+  "novita": "Saros cresce a rilento: si stimano 556.000 copie vendute, potrebbe non rientrare nei costi",
+  "ultimoControllo": "2026-12-16T18:01:48+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,27 +152,27 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "48 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "19 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "19 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove, 1 da siti sconosciuti"
    }
   ],
   "sentinelle": [
@@ -266,11 +266,51 @@
    {
     "quando": "2026-12-16T07:46:15+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-16T18:01:48+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "The Last of Us: Parte 2 Remastered, la versione PC è disponibile al prezzo più basso dall'uscita",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUGF1RWhBVHFmTkFjWS1EYmEtVnA0NW91eExBVWtzbGYwZVE2M3JuRnl1d0d5dUNsOWNwcUgtVmliR0pXaTc2Q3ZOU1hNMTkyZm5xc284MGFnaUNOVjloWEhvOWR1dlZ4TU52S2dsUGJSQjFSSzBjMTlORzlfZGd6dWJfeGxhdms2NFdJTW5fWHhMUlZwRXRHUWJ5c3J3dVh6QWpfWHpTN0UyVTY1YXpfZXlZUDdnYUZEWE5na0Z4MXpmUVJnOVJqeHhVOUpmdXRNRVlFdXJYY0lXY2k3Mmg5TEZzTzJGbXRV?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "The Last of Us: Parte 2 Remastered, la versione PC è disponibile al prezzo più basso dall'uscita IGN Italia",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T18:01:46+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Saros cresce a rilento: si stimano 556.000 copie vendute, potrebbe non rientrare nei costi",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGZXVm5vdEhoOGVIQXFOeUVKamg4WDZ2dVBQTm1BakhqbEpnSUdhZjdFMzNIR1NRV3d1a0RpTkVvSHJabVVhX1d4UFY0OU9TXzdPNlAxMUVEdzM5czR0Q1pBNXhLaEVRamNyZlZJeWpGVXkxUERaSUdPckl3MFlGX2hQcExNM1BxeFR4eWpNOTdOZ0VHblVUbTNYUGxINHY0UXFCS2dFc3ROYUx1eWE5VFhvUXJQd0JraDdz?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Saros cresce a rilento: si stimano 556.000 copie vendute, potrebbe non rientrare nei costi IGN Italia",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T18:01:46+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "L'attore di Saros contro la community: «Non mi piace»",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUxPSXo5SWVjUDl3eHFxNV9qWC1vVzVoLTgyaEZqOWZSdjhQeUZQd2d2blQwRld2ZXlvTnE4MGpyeHBfcndtQTByTVBkaTJrRkdEVncxeU5tR0NGVDY2T0dDbndlQk9LYzNVbENjSDBTaVFjeHoya3dKdjh6UjVWVUZYOTZRN2hOOEl4eXVYa0I4YXl4SlBnZXctTE50andnTmdQbnBOS1daM2VlS1pDT0t3?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "L'attore di Saros contro la community: «Non mi piace» SpazioGames",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T18:01:46+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sony patents AI ray tracing denoiser and lighting model, but neither names the PS6",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVXhxSE0waTROZG9SVWRqbVFQUTVxVDZueVFncHQxZFRvSW1QRDdZc2xRUGtpd1A1VWhZT2s1OGV5Y1h3eWQ2THI4OHdPVlVYYnJiWkNXQ0Y1NDh3d0JDOHlFWDFKMXZfSmVYSW82bHY1UWpqTnJydTd6Z0Z4UVpZOWkxRTcwa0xrUGc1bWV0bE55VjA1SFE3NkgzVjhqdGw2YkxVTlJDdENZMGpvOXhwQlE2OVVxcmh3YUU3VGlPQmlLTllJUGl4Y1Z3?oc=5",
@@ -1540,7 +1580,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-16T07:46:15+01:00",
+ "generato": "2026-12-16T18:01:48+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
