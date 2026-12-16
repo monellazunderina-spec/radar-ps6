@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Until Dawn 2 si mostra in uno showcase dedicato con il cast e gli sviluppatori",
-  "ultimoControllo": "2026-12-16T06:52:27+01:00",
+  "ultimoControllo": "2026-12-16T07:46:15+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "29 voci, 2 nuove, 2 da siti sconosciuti"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 4 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "20 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "48 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "48 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "23 voci, 3 nuove, 3 da siti sconosciuti"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony patents AI ray tracing denoiser and lighting model, but…»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -261,6 +261,10 @@
    },
    {
     "quando": "2026-12-16T06:52:27+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-16T07:46:15+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -1536,7 +1540,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-16T06:52:27+01:00",
+ "generato": "2026-12-16T07:46:15+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
