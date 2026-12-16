@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Saros cresce a rilento: si stimano 556.000 copie vendute, potrebbe non rientrare nei costi",
-  "ultimoControllo": "2026-12-16T18:01:48+01:00",
+  "novita": "Until Dawn 2, niente modalità prestazioni: resterà a 30 fps anche su PS5 Pro",
+  "ultimoControllo": "2026-12-16T19:17:41+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "55 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "16 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,27 +152,27 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "45 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "28 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "19 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "11 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "11 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 37 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 12/12 alle 18:58, con 5 novità",
+  "riassuntoEsito": "inviato il 16/12 alle 19:17, con 37 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -270,11 +270,51 @@
    {
     "quando": "2026-12-16T18:01:48+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-16T19:17:41+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-12T18:58:34+01:00"
+  "ultimoRiassunto": "2026-12-16T19:17:41+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Amazon: sconti pazzi fino a metà prezzo su giochi PS5 Marvel, c'è Spider-Man 2",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaUtBT0pvcm5fOEFFQkwyTWlRQVpKSXFQYkRFaTFrTXVRLXdmZnlvTFY4ZE5tTjB0WXhsX0VvTlN3T1RoNndkQWJHclhBRFpUUHJsNnFqZjZYOTlheVY4TEdaZFRWZko4TWpEZDQ1Y3I1R2tSNkFhNWVFM2dHdE5HZzFNbHFDS1dwZWJUQnFZZm53ajNlR2hHUjBtR0FreTlPeFNnRWxqeGhKVWhP?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Amazon: sconti pazzi fino a metà prezzo su giochi PS5 Marvel, c'è Spider-Man 2 Everyeye.it",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T19:17:40+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus, regalo di Natale da Sony agli abbonati: c’è uno dei migliori giochi degli ultimi anni",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVJSb1hFcm5PV19GX0NTMHdsdnV3WDY0TS1kMnJtMVlaRUJ0d094dmd5eUJucTJ1YWkxcGJaLUhQb21aZFZneEE5cmEzVEJqd0VpUUJOTXpFOXZra0lKRUdwbmk3aTZGdm5PX3ZnS2RQOS1hSTA5WHJQbEdLdlowVWxKaVJGcVJDRXRz?oc=5",
+   "fonte": "HDblog.it",
+   "riassunto": "PS Plus, regalo di Natale da Sony agli abbonati: c’è uno dei migliori giochi degli ultimi anni HDblog.it",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T19:17:39+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2, niente modalità prestazioni: resterà a 30 fps anche su PS5 Pro",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTS1IMlc5d0dia0JCdENLLXY0dDNjV0pXWkZoMjBxUXN3MXVCbVo2dnhlcmhoeUx6RHRUaS0tQU5uZ25PdVVPTkpvZGxCSlE0S0ZENHhTeHZOajVCTDViekhyTzNWSHhHaUxGajFvZ3ZlUjlrQTJjODY3Zlk1QWlyQUNTT0MtaUxxeTRGdlZxZTNlZ3NYVWR4RklwX05uRzg?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Until Dawn 2, niente modalità prestazioni: resterà a 30 fps anche su PS5 Pro Everyeye.it",
+   "data": "2026-12-16",
+   "trovata": "2026-12-16T19:17:35+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "The Last of Us: Parte 2 Remastered, la versione PC è disponibile al prezzo più basso dall'uscita",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUGF1RWhBVHFmTkFjWS1EYmEtVnA0NW91eExBVWtzbGYwZVE2M3JuRnl1d0d5dUNsOWNwcUgtVmliR0pXaTc2Q3ZOU1hNMTkyZm5xc284MGFnaUNOVjloWEhvOWR1dlZ4TU52S2dsUGJSQjFSSzBjMTlORzlfZGd6dWJfeGxhdms2NFdJTW5fWHhMUlZwRXRHUWJ5c3J3dVh6QWpfWHpTN0UyVTY1YXpfZXlZUDdnYUZEWE5na0Z4MXpmUVJnOVJqeHhVOUpmdXRNRVlFdXJYY0lXY2k3Mmg5TEZzTzJGbXRV?oc=5",
@@ -921,6 +961,18 @@
    "tema": "giochi",
    "tag": "ufficiale",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony celebra il lancio di Astro Bot su PlayStation Plus",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2lWQzJFQmJVSnhpMjJBX0JvZ2RaQnRwVDZRLWt1Nk5DZlVTWlV1clQ5LVRJT1MzaS1LOGtHUllvSFZJbWdvU3RweFVhZnF5QUJlaEI2RzNYRmNRdHhQNzIwUHVKUWZpTlRLT2dkYm5DSXlsR3E0enpKdlRNNl91OHNnd2ZiejhoMW5Gblcyb3RPaU1PS3FjOXNlYmVqX2RJYm45UWdkM0h1djBu?oc=5",
+   "fonte": "PlayStationBit",
+   "riassunto": "Sony celebra il lancio di Astro Bot su PlayStation Plus PlayStationBit",
+   "data": "2026-12-10",
+   "trovata": "2026-12-16T19:17:39+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -1580,7 +1632,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-16T18:01:48+01:00",
+ "generato": "2026-12-16T19:17:41+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
