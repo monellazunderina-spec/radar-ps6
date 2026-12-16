@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Until Dawn 2, niente modalità prestazioni: resterà a 30 fps anche su PS5 Pro",
-  "ultimoControllo": "2026-12-16T19:17:41+01:00",
+  "novita": "Marathon avrà una versione gratuita: Bungie annuncia la Free Starter Edition, in arrivo conll'update Evolved",
+  "ultimoControllo": "2026-12-17T00:24:13+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "55 voci, 0 nuove"
+    "stato": "62 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "16 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -152,23 +152,23 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "45 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "42 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "28 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "22 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PlayStation oggi: 37 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -274,11 +274,39 @@
    {
     "quando": "2026-12-16T19:17:41+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T00:24:13+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-16T19:17:41+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Marathon Starter Edition: quando esce, come si scarica e cosa comprende la versione gratis",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONS1mVjVsYWZ0UjRZMjdTTlNhVkVMdnR0c1RXbUxueGJ5V0IwZmxJb05oZDJRNkNZcmFFSUxkUDVBZk5ncGcwZWQ2Y043RldMSTFkVE92TFpoWFA2VVJnREx3cVRtLWw3MGg2ams2a2RLOEQ3OXZ1UUJMVi1fR3RfTFRoek1zcDV2VTFGbnhHT2FYNHEtNU4yTWxUWl9ncll0SmFHTzhhZzdFNm1SQ0gxWUxWZ3M1bGN2Y2hiSG9HRzZZdw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Marathon Starter Edition: quando esce, come si scarica e cosa comprende la versione gratis Everyeye.it",
+   "data": "2026-12-16",
+   "trovata": "2026-12-17T00:24:12+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marathon avrà una versione gratuita: Bungie annuncia la Free Starter Edition, in arrivo conll'update Evolved",
+   "url": "https://multiplayer.it/notizie/marathon-avra-una-versione-gratuita-bungie-annuncia-la-free-starter-edition-in-arrivo-conllupdate-evolved.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Bungie ha annunciato una versione gratuita di Marathon che permetterà di provare numerosi contenuti senza acquistare il gioco completo.",
+   "data": "2026-12-16",
+   "trovata": "2026-12-17T00:24:10+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "Amazon: sconti pazzi fino a metà prezzo su giochi PS5 Marvel, c'è Spider-Man 2",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaUtBT0pvcm5fOEFFQkwyTWlRQVpKSXFQYkRFaTFrTXVRLXdmZnlvTFY4ZE5tTjB0WXhsX0VvTlN3T1RoNndkQWJHclhBRFpUUHJsNnFqZjZYOTlheVY4TEdaZFRWZko4TWpEZDQ1Y3I1R2tSNkFhNWVFM2dHdE5HZzFNbHFDS1dwZWJUQnFZZm53ajNlR2hHUjBtR0FreTlPeFNnRWxqeGhKVWhP?oc=5",
@@ -1632,7 +1660,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-16T19:17:41+01:00",
+ "generato": "2026-12-17T00:24:13+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
