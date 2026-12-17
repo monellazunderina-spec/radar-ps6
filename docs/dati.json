@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\"",
-  "ultimoControllo": "2026-12-17T23:44:04+01:00",
+  "novita": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
+  "ultimoControllo": "2026-12-18T00:00:03+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "7 voci, 1 nuove, 3 da siti sconosciuti"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "40 voci, 2 nuove, 10 da siti sconosciuti"
+    "stato": "41 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,7 +112,7 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "5 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
@@ -156,15 +156,15 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "38 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "37 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "37 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony CEO says there's no rush on PS6 because PS5 is selling…»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -310,11 +310,27 @@
    {
     "quando": "2026-12-17T23:44:04+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T00:00:03+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQnpTdGZVOGVTOFREUHRtbUFLelI2V1NEcWFtQ0hLNW9BdHZ0bE1iYWk4eDVUc3dRcWhxdzFCMERFY0VjalVfMno2bTJVZzFRYnR4RFdXWUM1cmlmY0xScGNlVUZJeERTMUcwWHNYdUhSczcycnFEbzNiMUc3cUhoZVNmd0g1UTh0UENrMlY4N1doa1U3YTZRNVFTWDFqUHdsb2Q5ZEtKTFVKMlJ5NWJKT2k4cTI0azBKMldxdXZSX2FJUU5xR1BmMmxXWlVySVU2SU5YOEJqbUNHUHc?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio IGN Italia",
+   "data": "2026-12-17",
+   "trovata": "2026-12-18T00:00:02+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlibFFHRHo2QXJ2NExyNU15TE16emwxTm1LcElvNk0wRE8xal9pSzhSYkJHdW4zNkdZRG9fTW9RcTVERnZZVkN0UWFGRWo5cXdzMzdJNHp3RzVVWUYzZEx4WlhpZG53X2EzWm5WUUdHSjN5Qm9FWGU5T19leEVNYy1UX1dIekh1em8zbm4xM3Uwb05UbEEtNXFpYw?oc=5",
@@ -1884,7 +1900,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T23:44:04+01:00",
+ "generato": "2026-12-18T00:00:03+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
