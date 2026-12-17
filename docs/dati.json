@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-  "ultimoControllo": "2026-12-17T14:40:59+01:00",
+  "novita": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+  "ultimoControllo": "2026-12-17T19:19:31+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "23 voci, 2 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "57 voci, 0 nuove"
+    "stato": "52 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "41 voci, 0 nuove"
+    "stato": "42 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "42 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "43 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says» · inviata — «PlayStation oggi: 8 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 16/12 alle 19:17, con 37 novità",
+  "riassuntoEsito": "inviato il 17/12 alle 19:19, con 8 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -298,11 +298,51 @@
    {
     "quando": "2026-12-17T14:40:59+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T19:19:31+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-16T19:17:41+01:00"
+  "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Halo accoglie di nuovo uno dei suoi storici veterani per guidare la direzione narrativa",
+   "url": "https://multiplayer.it/notizie/halo-accoglie-di-nuovo-uno-dei-suoi-storici-veterani-per-guidare-la-direzione-narrativa.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "CJ Cowan torna nell'universo di Halo dopo 13 anni in Bungie: ricoprirà il ruolo di direttore narrativo del prossimo capitolo, attualmente in sviluppo presso Methodical Games.",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T19:19:27+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZHF1OHBBNTAzN2tsZ3FfTjZ1RHZ3TmdDREVJTjU5Qmk4T1RncV9lZmFkVjUwOHYzNktYSERqTlRRdnlDR0o4VjFvbWlJOURXZzVJdWFvUEktd0w1eG9NWjVmbjlMOEZ1R2g4RzdwQ0JKcXdTM0F1ZjRTUU5LU1ZFRzZ4N0tlalRPNDdn?oc=5",
+   "fonte": "Insider Gaming",
+   "riassunto": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says Insider Gaming",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T19:19:23+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVnd1bl94cWg5VGJ5czZ6V3REeDAtUFRvSEg2c3Y5QzVDN0lPeHBHM3gxUkYxbGM4TndiSjVjWHlWZVhrVV9CZnNBcTEzbEM1WEo2R0tWaG42ZTNKb2lBanRzYXdHaGRlR2ZIcElyYkZReF9weDlDTzhuRWJTcWo4Y2FPQktoZnpLUk43MVVWbTZrU3hJV1ZXV042SzJFdlRKbVk5REtzVmlaQjlGZDU3VTRORlpGVE45Z0VlamJJSzBlZ2xxSTdTQktPVkNDWTg?oc=5",
+   "fonte": "Push Square",
+   "riassunto": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks Push Square",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T19:19:23+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Marathon, la Free Starter Edition sarà gratis nel 2027",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdU5EX2tOelA5RjY3N21SQ2tJdjZCOTB2eGtfN0VpSHhrcUlYUThnNHVUX2hkamZ3dmRLNmVkVzRDUHpwMi1KTnp0X1Z1eXZfSEhQbi11SkJHQ21MZGlsUXQ5emljVS1yTlZpMHdUTy1pTU1pek1KdlQ2cGduLUZTQm1lRkhDUTAzZFEtUlhNSFoyQ2NIeFY4YUZn?oc=5",
@@ -1740,7 +1780,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T14:40:59+01:00",
+ "generato": "2026-12-17T19:19:31+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
