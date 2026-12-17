@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Marathon avrà una versione gratuita: Bungie annuncia la Free Starter Edition, in arrivo conll'update Evolved",
-  "ultimoControllo": "2026-12-17T00:24:13+01:00",
+  "novita": "PlayStation5 a 2.499 euro, l’effetto GTA VI sui prezzi di Natale",
+  "ultimoControllo": "2026-12-17T01:33:08+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "33 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "16 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove"
+    "stato": "61 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "42 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "22 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -277,6 +277,10 @@
    },
    {
     "quando": "2026-12-17T00:24:13+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T01:33:08+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -594,6 +598,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation5 a 2.499 euro, l’effetto GTA VI sui prezzi di Natale",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORVB5QVV5MEZTV0xBeG8xME9ld3JyQkZTRVVSZ0pBQm1qSGh6RDN3ZmlaVGtIYnZxN2ZrRU11WFNuR1RIOGFzcGEtbFNvUTA4b3NlSjl4NUowODdZby1lMjBka0pabHl4U2ZjTlhQSDlUMHVCRWdZVEZVUUJoc3d1bFpobkUyRUpfMnZ6ay0xRlppX0gzRXVrUEZENWJHWEhNNEdpVnhCTVBseUhyUG5jbEVJVVpWeU5s?oc=5",
+   "fonte": "La Stampa",
+   "riassunto": "PlayStation5 a 2.499 euro, l’effetto GTA VI sui prezzi di Natale La Stampa",
+   "data": "2026-12-14",
+   "trovata": "2026-12-17T01:33:01+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "Saros: vendite inferiori alle 600.000 copie in 8 mesi, si conferma un flop per Sony",
@@ -1660,7 +1676,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T00:24:13+01:00",
+ "generato": "2026-12-17T01:33:08+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
