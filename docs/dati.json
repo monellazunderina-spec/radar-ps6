@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony CEO praises PS5 console sales after price hikes, hinting at PS6 release date delay",
-  "ultimoControllo": "2026-12-17T20:14:38+01:00",
+  "novita": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\"",
+  "ultimoControllo": "2026-12-17T23:44:04+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "7 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "28 voci, 3 nuove, 7 da siti sconosciuti"
+    "stato": "40 voci, 2 nuove, 10 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,19 +112,19 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,15 +140,15 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 2 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,15 +156,15 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "41 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "42 voci, 0 nuove"
+    "stato": "37 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony CEO praises PS5 console sales after price hikes, hinting at…»",
+  "ultimaNotifica": "inviata — «PS6: Sony CEO says there's no rush on PS6 because PS5 is selling…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -306,11 +306,51 @@
    {
     "quando": "2026-12-17T20:14:38+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T23:44:04+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTlibFFHRHo2QXJ2NExyNU15TE16emwxTm1LcElvNk0wRE8xal9pSzhSYkJHdW4zNkdZRG9fTW9RcTVERnZZVkN0UWFGRWo5cXdzMzdJNHp3RzVVWUYzZEx4WlhpZG53X2EzWm5WUUdHSjN5Qm9FWGU5T19leEVNYy1UX1dIekh1em8zbm4xM3Uwb05UbEEtNXFpYw?oc=5",
+   "fonte": "GameSpot",
+   "riassunto": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well” GameSpot",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T23:43:58+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\"",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORFVLVnBzeVpaajBBLWE0TFV1S3VpM3E5STByc2hlcklZLXpBWkprVGtxcnBmejlWaHRTVEhMaF9Pc0xaNjliMFZjTGFfM0FvVXVYZXpqM3lmdGRQV0F3a2lZWTlBX1JWQnh1NkVtTnJuR3BhejB3Y3FWZld3VjNmTl9kaVBUQnVOckEyVDVucW9qbTdRTTgydGU4S0x2RVZjckoxTjJaMnZqU1VIOVA2YTNtdjBTYlZ5NWJBRzlXOEp6R2l0?oc=5",
+   "fonte": "GamesRadar+",
+   "riassunto": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\" GamesRadar+",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T23:43:58+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Perché lanciare PS6 quando PS5 vende ancora così bene? Parla il CEO di Sony",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdDVOUUhLR3YxTWFEOUlVMkxMb0hSQnAtMlF6UEpSOENFTnlkSlI3aDVnNkN4Nl94T3duUXlDZktNWk1WWkZfaWkwLUdKUFVuWWdxVlZ0d2t2dGsxdzlDUkVIdDJ6YXlfdUlodUFtaXJlRTllWThHejB0MWVQMERuNkxZQy1haTNQWmZIMnhReExORmhKQlZQNXNrdTBSY1VRRFE?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Perché lanciare PS6 quando PS5 vende ancora così bene? Parla il CEO di Sony Everyeye.it",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T23:43:57+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "PS6 arriverà nel 2027? Il CEO di Sony sembra pensarla diversamente",
    "url": "https://multiplayer.it/notizie/ps6-arrivera-nel-2027-ceo-di-sony-sembra-pensarla-diversamente.html",
@@ -1844,7 +1884,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T20:14:38+01:00",
+ "generato": "2026-12-17T23:44:04+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
