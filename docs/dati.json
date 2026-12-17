@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Until Dawn 2 punta a 30 FPS su PS5 Pro senza opzioni grafiche",
-  "ultimoControllo": "2026-12-17T07:30:02+01:00",
+  "novita": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+  "ultimoControllo": "2026-12-17T13:50:39+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "25 voci, 1 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "63 voci, 0 nuove"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,15 +144,15 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "33 voci, 1 nuove"
+    "stato": "40 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "30 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 1 nuove"
    }
   ],
   "sentinelle": [
@@ -290,11 +290,39 @@
    {
     "quando": "2026-12-17T07:30:02+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T13:50:39+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-16T19:17:41+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Marathon, la Free Starter Edition sarà gratis nel 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdU5EX2tOelA5RjY3N21SQ2tJdjZCOTB2eGtfN0VpSHhrcUlYUThnNHVUX2hkamZ3dmRLNmVkVzRDUHpwMi1KTnp0X1Z1eXZfSEhQbi11SkJHQ21MZGlsUXQ5emljVS1yTlZpMHdUTy1pTU1pek1KdlQ2cGduLUZTQm1lRkhDUTAzZFEtUlhNSFoyQ2NIeFY4YUZn?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marathon, la Free Starter Edition sarà gratis nel 2027 SpazioGames",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T13:50:38+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS4 è immortale: ecco tutti i nuovi giochi in uscita nel 2027",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMF9vQ0IwSVFjZjBSQTFTTk9yVGh6RWZ0X0xaRk5heXc0TlpwUGwtNjdWbVhoM2dBaXhwUEltbkwxMW5NdHdQaXZRZzdYRzFBM05oSC1PXzVIOTM2VEhoTFBudlJMTmh1S1Vob0V3OFdqdjVOa2w1aTN3SkwxWmNqRlVB?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PS4 è immortale: ecco tutti i nuovi giochi in uscita nel 2027 Everyeye.it",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T13:50:38+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Until Dawn 2 punta a 30 FPS su PS5 Pro senza opzioni grafiche",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEJ0d1NYWkhGSk1jaVVJaUpHN0FNV1VIYXRoZXFqWHZxMXZBalZEOVBWUXNzLTlaLTU3T0xDb3dTXzZPaXRmeWNhSGE2MUp1S1p2QXA4eldzbHNPUEhKQlF1bEVoOENxZXNMd0JHR1VPeldfZXliblRHY3lHM2ZIT0hMVU1UNXJ5ZlE5UmxxUGE3VjVoNWFUTjNHeDZweEpIQ2docWc2RF8?oc=5",
@@ -414,6 +442,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "subito"
+  },
+  {
+   "titolo": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeDNPcFhVM1Y3TGFvQjc5aGZUUHZfdnluMzFMbDh6YnJBaEVSdTJHR0RkcjkxbnBQY0E2ODgtclVhQWtvdFpiUm9lNFVuNmJXZjMtc1JIRTlWOHlqRUVjS3V6bmhTZ2NNdDhzZFp3b0RDMDI4VlktdmRQemdnQUM5R3ozVEtFQmRCT3UzeVk1S1NZWDBhVmpMMERybWtVbVZBSWFkNDVRRjFuX3BEOW5BLVo2TmxYdW5yVWVUemhuRmc?oc=5",
+   "fonte": "PlayStation.Blog",
+   "riassunto": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026 PlayStation.Blog",
+   "data": "2026-12-15",
+   "trovata": "2026-12-17T13:50:33+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "PlayStation Plus Extra perde sei giochi il 19 gennaio 2027",
@@ -1696,7 +1736,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T07:30:02+01:00",
+ "generato": "2026-12-17T13:50:39+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
