@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation5 a 2.499 euro, l’effetto GTA VI sui prezzi di Natale",
-  "ultimoControllo": "2026-12-17T06:38:51+01:00",
+  "novita": "Until Dawn 2 punta a 30 FPS su PS5 Pro senza opzioni grafiche",
+  "ultimoControllo": "2026-12-17T07:30:02+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove"
+    "stato": "63 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,15 +144,15 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "34 voci, 0 nuove"
+    "stato": "36 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "nessuna voce"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "33 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "26 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -286,11 +286,27 @@
    {
     "quando": "2026-12-17T06:38:51+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T07:30:02+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-16T19:17:41+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Until Dawn 2 punta a 30 FPS su PS5 Pro senza opzioni grafiche",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEJ0d1NYWkhGSk1jaVVJaUpHN0FNV1VIYXRoZXFqWHZxMXZBalZEOVBWUXNzLTlaLTU3T0xDb3dTXzZPaXRmeWNhSGE2MUp1S1p2QXA4eldzbHNPUEhKQlF1bEVoOENxZXNMd0JHR1VPeldfZXliblRHY3lHM2ZIT0hMVU1UNXJ5ZlE5UmxxUGE3VjVoNWFUTjNHeDZweEpIQ2docWc2RF8?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Until Dawn 2 punta a 30 FPS su PS5 Pro senza opzioni grafiche Notebookcheck.it",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T07:30:00+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Marathon Starter Edition: quando esce, come si scarica e cosa comprende la versione gratis",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONS1mVjVsYWZ0UjRZMjdTTlNhVkVMdnR0c1RXbUxueGJ5V0IwZmxJb05oZDJRNkNZcmFFSUxkUDVBZk5ncGcwZWQ2Y043RldMSTFkVE92TFpoWFA2VVJnREx3cVRtLWw3MGg2ams2a2RLOEQ3OXZ1UUJMVi1fR3RfTFRoek1zcDV2VTFGbnhHT2FYNHEtNU4yTWxUWl9ncll0SmFHTzhhZzdFNm1SQ0gxWUxWZ3M1bGN2Y2hiSG9HRzZZdw?oc=5",
@@ -1680,7 +1696,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T06:38:51+01:00",
+ "generato": "2026-12-17T07:30:02+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
