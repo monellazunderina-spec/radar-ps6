@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-  "ultimoControllo": "2026-12-17T13:50:39+01:00",
+  "ultimoControllo": "2026-12-17T14:40:59+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "25 voci, 1 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "57 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "42 voci, 0 nuove"
+    "stato": "41 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "40 voci, 0 nuove"
+    "stato": "42 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "30 voci, 1 nuove, 3 da siti sconosciuti"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 1 nuove"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -293,6 +293,10 @@
    },
    {
     "quando": "2026-12-17T13:50:39+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T14:40:59+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -1736,7 +1740,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T13:50:39+01:00",
+ "generato": "2026-12-17T14:40:59+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
