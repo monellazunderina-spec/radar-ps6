@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
-  "ultimoControllo": "2026-12-17T19:19:31+01:00",
+  "novita": "Sony CEO praises PS5 console sales after price hikes, hinting at PS6 release date delay",
+  "ultimoControllo": "2026-12-17T20:14:38+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "23 voci, 2 nuove, 3 da siti sconosciuti"
+    "stato": "28 voci, 3 nuove, 7 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "52 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,15 +140,15 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 2 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "nessuna voce"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "42 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "41 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "43 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "42 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "33 voci, 0 nuove, 4 da siti sconosciuti"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says» · inviata — «PlayStation oggi: 8 novità»",
+  "ultimaNotifica": "inviata — «PS6: Sony CEO praises PS5 console sales after price hikes, hinting at…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -302,11 +302,75 @@
    {
     "quando": "2026-12-17T19:19:31+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-17T20:14:38+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PS6 arriverà nel 2027? Il CEO di Sony sembra pensarla diversamente",
+   "url": "https://multiplayer.it/notizie/ps6-arrivera-nel-2027-ceo-di-sony-sembra-pensarla-diversamente.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Nel corso di un'intervista, il CEO di Sony, Hiroki Totoki, ha parlato del fatto che la sua azienda non ha intenzione di accelerare il passaggio generazionale: cosa significa per PS6?",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T20:14:34+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Until Dawn 2 è entrato in fase gold, lo sviluppo è ormai completo",
+   "url": "https://multiplayer.it/notizie/until-dawn-2-e-entrato-in-fase-gold-sviluppo-e-ormai-completo.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Firesprite ha annunciato che Until Dawn 2 è entrato in fase gold: lo sviluppo del nuovo capitolo della saga è completo e l'uscita avverrà senza ritardi, il prossimo 28 gennaio.",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T20:14:34+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony CEO Hiroki Totoki Hints the PS6 Isn’t Coming Anytime Soon: “We’re Not in a Situation Where We Really Need to Push a Generational Transition Aggressively”",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNkxoS3JENlg1aDgtd1RCZFBJTFd6bWpBV01SU2NDRHVndjdnZDIxd3dsbGI1WklVTzQzS3g4ZTFkWjJkUngwakIwQkRoRkVuc05saW8yMkszWlpnRWhHRmU4TnNMbEM1bzd6NDhxbHBYX0JpUXJQaWZMaW9IejBKRFE0djI4eFJNTkHSAY8BQVVfeXFMTVpkSDBPZmtONTZFc2pSRXlRQkZLZE54LVlMaWhXYjljQXdSdTYxUVlFcnlJNDFZRVh6U293bFRRa3p3cmpRUnJBV2tZc1JHS0dhcEZjWGZrbGxodkNpT1E1WGQzRnJJZGpMQlFxQWVnSF9hLUdHOUlLWjdaTno5VU9kS3lvU1ZDX3VFdlFORFk?oc=5",
+   "fonte": "Wccftech",
+   "riassunto": "Sony CEO Hiroki Totoki Hints the PS6 Isn’t Coming Anytime Soon: “We’re Not in a Situation Where We Really Need to Push a Generational Transition Aggressively” Wccftech",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T20:14:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "When Will PS6 Come Out? Sony Says PS5 Is Doing So Well, It Doesn't Need to 'Push a Generational Transition Aggressively'",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSFVkNUNjTWRyZlZ1eFU2SnVzNUxZZjhwckZodHl2TkFraHFWX3cyMHFkdnN5Yll5cFlnczNTNzdYWWN6TUpONWFKTEdXU0t4UkNJbmFNRHNiYk1wbEh4b0FkS010RExVbU54UlhaX0NRR2pZbDE0Mmk2MTJLWlJJSUxtT3pSU2Y1MWpFOFJCaGprZlQ4NXIzd3FyRFNOS3UtOEJnM1FPeUdkenRsYjNjNlk3dDBRX1gwb0NiV1FFQUVCWDVQOWlLNld6U2pRc3hCX1R5bzNyeUh4cktv?oc=5",
+   "fonte": "IGN Nordic",
+   "riassunto": "When Will PS6 Come Out? Sony Says PS5 Is Doing So Well, It Doesn't Need to 'Push a Generational Transition Aggressively' IGN Nordic",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T20:14:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony CEO praises PS5 console sales after price hikes, hinting at PS6 release date delay",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMURMU29ZOGJ5bnZXLS1YQUhDU3NCZlZaZTFfU1l3UUxOSUtJeElwZWg0Sk9lS2wtSnhLbkxPclBsSzgwNjBZN3FoZHA4YzY4ZWhjN1pKSFF5TlZyRFZwaFJnSV91S2NrdmY1alZZREh3MUJEZHhaSHdwSndIQVQ5dV9XRkZYbmxEQjdUNm9kem43TTY2d0xVTllLZWs1RUFrN0tPSFk1MTFqRW9EdkZhbFpHYnlRMG96SnFyZkRzQ1J5cklybHVUd3B2UQ?oc=5",
+   "fonte": "Notebookcheck",
+   "riassunto": "Sony CEO praises PS5 console sales after price hikes, hinting at PS6 release date delay Notebookcheck",
+   "data": "2026-12-17",
+   "trovata": "2026-12-17T20:14:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
   {
    "titolo": "Halo accoglie di nuovo uno dei suoi storici veterani per guidare la direzione narrativa",
    "url": "https://multiplayer.it/notizie/halo-accoglie-di-nuovo-uno-dei-suoi-storici-veterani-per-guidare-la-direzione-narrativa.html",
@@ -1780,7 +1844,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-17T19:19:31+01:00",
+ "generato": "2026-12-17T20:14:38+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
