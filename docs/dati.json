@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Il CEO di Sony elogia le vendite della console PS5 dopo gli aumenti di prezzo e lascia intendere che l’uscita di PS6 potrebbe slittare",
-  "ultimoControllo": "2026-12-18T09:06:14+01:00",
+  "novita": "Sony frena su PlayStation 6: per il CEO non c'è fretta",
+  "ultimoControllo": "2026-12-18T10:59:21+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "9 voci, 2 nuove, 2 da siti sconosciuti"
+    "stato": "16 voci, 2 nuove, 6 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 12 da siti sconosciuti"
+    "stato": "51 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "50 voci, 0 nuove"
+    "stato": "49 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -136,11 +136,11 @@
    },
    {
     "nome": "Video Games Chronicle",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 2 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "35 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "34 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Il CEO di Sony elogia le vendite della console PS5 dopo gli…»",
+  "ultimaNotifica": "inviata — «PS6: Sony frena su PlayStation 6: per il CEO non c'è fretta»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -326,11 +326,75 @@
    {
     "quando": "2026-12-18T09:06:14+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T10:59:21+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
+   "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+   "fonte": "Video Games Chronicle",
+   "riassunto": "\"We’d like to take players’ feedback into account as we consider what to do\"",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T10:59:18+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Peter e Miles insieme su PC in Marvel's Spider-Man 2: ora scontato del 39% su Instant Gaming",
+   "url": "https://multiplayer.it/notizie/pc-marvels-spider-man-2-scontato-instant-gaming.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Su Instant Gaming trovate l'action-adventure Marvel's Spider-Man 2 per PC Steam con uno sconto effettivo del 39%: ecco il prezzo con IVA e tutti i dettagli.",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T10:59:18+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Days Gone, meno di 13 euro per l'ottimo porting PC su Instant Gaming",
+   "url": "https://multiplayer.it/notizie/days-gone-pc-instant-gaming.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Su Instant Gaming trovate l'action-adventure open world Days Gone per PC Steam con uno sconto effettivo del 68%: ecco il prezzo con IVA e tutti i dettagli.",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T10:59:18+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony frena su PlayStation 6: per il CEO non c'è fretta",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQndXbHNZM1NXem1OdVJBVUJyYURqR1lYWXUyeVhsaHJSTS1jNHBOaTd2S0RKSTFNeW1aREpiNmhfZkxNSU1qdzNwckVxV2xmY04zaWdfNVltVXRpaVZLSVVhdlAwRzRScjItRmItSFpONWtWNHNFWGtaQnNDMlY0WXBaSTBhX0E5OXRkbWtHQko?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Sony frena su PlayStation 6: per il CEO non c'è fretta SpazioGames",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T10:59:16+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation 6 può aspettare. Sony non ha fretta e il lancio sarà non prima del 2028",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTFU3bHptaHp3TkJzYjNudURkOHJBaVZranV5d3NXQk1qNVNYVmdrbURhUzQ3V1BMT2VfWmFRWXhMSnpTUzZpQVpBamswaFR0Y3ZqUGwxUUM0Z21PeE1sMmxrcFFnbjFMN3E3NXB1elRWd2MyTDgxVkhVNVM2ckpwNEh4Mm1yaTAtQWc4LVFxa3dWUGdiSlNVc1BQWEhHT0VCUHVWb2FDMVE?oc=5",
+   "fonte": "iGizmo.it",
+   "riassunto": "PlayStation 6 può aspettare. Sony non ha fretta e il lancio sarà non prima del 2028 iGizmo.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T10:59:16+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Until Dawn 2: il gioco è in fase gold, uscita sempre più vicina",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00QVNHWDF6alhaOC1vcUs0bjc1bVYwNzdzZFZXQUNUbGVfQzd4QjVzVHZwTkxtYjdWaXVKODBzaF9lZTg0UHgtNy0tQWt0OEZoc3JIczFqOFFXaG9FTUlXSUlQQ2d6VUJxQkFBMnp5b0U?oc=5",
@@ -1948,7 +2012,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T09:06:14+01:00",
+ "generato": "2026-12-18T10:59:21+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
