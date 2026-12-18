@@ -3,8 +3,8 @@
   "fase": 1,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
-  "ultimoControllo": "2026-12-18T03:39:51+01:00",
+  "novita": "Il CEO di Sony elogia le vendite della console PS5 dopo gli aumenti di prezzo e lascia intendere che l’uscita di PS6 potrebbe slittare",
+  "ultimoControllo": "2026-12-18T09:06:14+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 2 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "43 voci, 0 nuove"
+    "stato": "49 voci, 0 nuove, 12 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "49 voci, 0 nuove"
+    "stato": "50 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,19 +152,19 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "37 voci, 0 nuove"
+    "stato": "35 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Il CEO di Sony elogia le vendite della console PS5 dopo gli…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -322,11 +322,51 @@
    {
     "quando": "2026-12-18T03:39:51+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T09:06:14+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Until Dawn 2: il gioco è in fase gold, uscita sempre più vicina",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00QVNHWDF6alhaOC1vcUs0bjc1bVYwNzdzZFZXQUNUbGVfQzd4QjVzVHZwTkxtYjdWaXVKODBzaF9lZTg0UHgtNy0tQWt0OEZoc3JIczFqOFFXaG9FTUlXSUlQQ2d6VUJxQkFBMnp5b0U?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "Until Dawn 2: il gioco è in fase gold, uscita sempre più vicina Gamesource.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T09:06:12+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation 6 può aspettare: Sony non ha fretta di lanciarla",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUQ3YjA0OXlkY2VmMTJNbnBIbkU4bFVSQzcxeG5FNTFjay13VENOSklRaEZsMzlDMXZ6MHZxSlFSdjN2VkV6cG8yRWJKbkI3SjYwTzRBMjkzT2g3ejlfRWs0aFdzUTMxS1ByeHZoaUpqbHZZZFJkTnB5X0VGSlJCZjRTY1VQZjVla3c?oc=5",
+   "fonte": "HDblog.it",
+   "riassunto": "PlayStation 6 può aspettare: Sony non ha fretta di lanciarla HDblog.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T09:06:08+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Il CEO di Sony elogia le vendite della console PS5 dopo gli aumenti di prezzo e lascia intendere che l’uscita di PS6 potrebbe slittare",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRWFXU0QtaGEyLWlJcmVXQUFpV1JfMzB3TkxmNzRVTUtFelhlTWdTUXVweFV2VXdPRzNqam9pVlJLbUFEOThETVVIZEN5RlJvNkxfRHpaYUVRcVhXcXgxUGhQZC1WYW95T0NOZkZ5RHhjNmJfUHZ4OHg3QTNOYnpKM0x2X0RlZGd2VWJZQ2dvTEQ1SU95V2ZjanN0MXVfYmFwYTAxeXhYRm9HTmhGUmd3WWlsSjlZV3RaR0lyQkkyVUQyc1M4X0V1R0dLVnBCVGY2VG1ZVGFyMDBOVjdWdUVjSkJmd251UHdPd3M1QU1zU0NmV3NCUmx0NDU5QnJqa3JNRVFWM0Y3NktXZw?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Il CEO di Sony elogia le vendite della console PS5 dopo gli aumenti di prezzo e lascia intendere che l’uscita di PS6 potrebbe slittare Notebookcheck.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T09:06:08+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
   {
    "titolo": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQnpTdGZVOGVTOFREUHRtbUFLelI2V1NEcWFtQ0hLNW9BdHZ0bE1iYWk4eDVUc3dRcWhxdzFCMERFY0VjalVfMno2bTJVZzFRYnR4RFdXWUM1cmlmY0xScGNlVUZJeERTMUcwWHNYdUhSczcycnFEbzNiMUc3cUhoZVNmd0g1UTh0UENrMlY4N1doa1U3YTZRNVFTWDFqUHdsb2Q5ZEtKTFVKMlJ5NWJKT2k4cTI0azBKMldxdXZSX2FJUU5xR1BmMmxXWlVySVU2SU5YOEJqbUNHUHc?oc=5",
@@ -1908,7 +1948,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T03:39:51+01:00",
+ "generato": "2026-12-18T09:06:14+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
