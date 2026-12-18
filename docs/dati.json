@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
-  "ultimoControllo": "2026-12-18T03:06:50+01:00",
+  "ultimoControllo": "2026-12-18T03:39:51+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "42 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "43 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "50 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -156,19 +156,19 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "37 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -317,6 +317,10 @@
    },
    {
     "quando": "2026-12-18T03:06:50+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T03:39:51+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -1904,7 +1908,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T03:06:50+01:00",
+ "generato": "2026-12-18T03:39:51+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
