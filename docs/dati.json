@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Sony telegraphs PS6 could be expensive, CEO mostly agrees with analyst predictions of 50-60% memory, storage price increases",
-  "ultimoControllo": "2026-12-18T20:40:43+01:00",
+  "ultimoControllo": "2026-12-18T21:45:27+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "26 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "83 voci, 2 nuove, 4 da siti sconosciuti"
+    "stato": "83 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -136,7 +136,7 @@
    },
    {
     "nome": "Video Games Chronicle",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Multiplayer.it",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "86 voci, 0 nuove"
+    "stato": "85 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "30 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "30 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony telegraphs PS6 could be expensive, CEO mostly agrees with…» · inviata — «PlayStation oggi: 12 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -341,6 +341,10 @@
    },
    {
     "quando": "2026-12-18T20:40:43+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T21:45:27+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2240,7 +2244,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T20:40:43+01:00",
+ "generato": "2026-12-18T21:45:27+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
