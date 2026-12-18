@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony telegraphs PS6 could be expensive, CEO mostly agrees with analyst predictions of 50-60% memory, storage price increases",
-  "ultimoControllo": "2026-12-18T21:45:27+01:00",
+  "novita": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says",
+  "ultimoControllo": "2026-12-19T00:34:10+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "83 voci, 0 nuove"
+    "stato": "88 voci, 2 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "52 voci, 1 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "85 voci, 0 nuove"
+    "stato": "100 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "30 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PlayStation doesn't need to 'aggressively pursue' next-gen PS6…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -346,11 +346,39 @@
    {
     "quando": "2026-12-18T21:45:27+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T00:34:10+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-18T20:40:43+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUxPQlM5eFhfakszSVdxM2FmUWxxYVl3SDBEOGgwTV83R09BNF80aFBYWl9Uc01EamhHSFF2VjQzZ1cxeVJOcV9YYjk5R3FmTTJBM2IzTGJpam52OHpwcnlwZlo2Q0tmcEs2TlZ0M2pPMGtUMG9NY3NDUU83MTdwaEFZWmpGUE5EeXZQUEQxVy03dmw1TzI2NG5ZREpPOXRoVTRfMFJJeHJRclZuTTNSZk1rZm1WbHprZ0J6Y1l1Sk9VM3BOWmZlM3FnTUtEUQ?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says TweakTown",
+   "data": "2026-12-18",
+   "trovata": "2026-12-19T00:34:02+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS5 Is Doing So Well, Sony Doesn't Feel Pressured to Release PS6 - IGN Daily Fix",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSFdnZEk3NEJodDBlc09Md05WUERoQjZYWHUwWV9ESkN6UTB3UnJ2a2ZCRDVuS3ZPb1Jxbl9Ud3JLN09oNWVKR3VUYmk1cjB6eE9USDRqcm5CeThlLWp0MTRfd2M3ZDVIY3c3eTRaTDNxcU9vdU9TWFh2bGpmM01rZjl5VWl4clZOUmRGV19ocVkyTS1TbTB4Y1ppYll3bmxSRlNoQTRBdmJUdE8tTXhVNWZPbmU2bHJT?oc=5",
+   "fonte": "IGN Southeast Asia",
+   "riassunto": "PS5 Is Doing So Well, Sony Doesn't Feel Pressured to Release PS6 - IGN Daily Fix IGN Southeast Asia",
+   "data": "2026-12-18",
+   "trovata": "2026-12-19T00:34:02+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
    "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
@@ -1166,6 +1194,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "subito"
+  },
+  {
+   "titolo": "GTA 6 convinced 2.1 million PS4 players to finally upgrade to PS5, report claims",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObWxTa2ZUcTBzQnFJbU9nd0JvV1lsVGVkaUJCcmt6Znp4OEJlTGt1eFRBdzZydlFCSDB0Z2U0U2h6TFN5T19qVlozb3NzaXE0NC1kNENMU1kxTTJPc0QxVTVDMkRKWG9nQU9rWGhtS3loSVBQVllJN3h1V2dSLWRzbnVqZ1lTOTB5cjVEVzA4c2tXd3pGVExQQmVpbGRXN2toV2k2d0RLNGUzUFd0WUJwSERJZ2RFYTV3eVVCMXBYUnpnRFhCUjFF?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "GTA 6 convinced 2.1 million PS4 players to finally upgrade to PS5, report claims TweakTown",
+   "data": "2026-12-14",
+   "trovata": "2026-12-19T00:34:03+01:00",
+   "tema": "chip",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "PlayStation5 a 2.499 euro, l’effetto GTA VI sui prezzi di Natale",
@@ -2244,7 +2284,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T21:45:27+01:00",
+ "generato": "2026-12-19T00:34:10+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
