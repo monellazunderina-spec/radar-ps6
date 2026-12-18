@@ -1,10 +1,10 @@
 {
  "stato": {
-  "fase": 1,
+  "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony frena su PlayStation 6: per il CEO non c'è fretta",
-  "ultimoControllo": "2026-12-18T10:59:21+01:00",
+  "novita": "PS6 Release Date ‘Delay’ Looking Likely After Sony Statement",
+  "ultimoControllo": "2026-12-18T15:57:13+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "16 voci, 2 nuove, 6 da siti sconosciuti"
+    "stato": "23 voci, 1 nuove, 6 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "69 voci, 5 nuove, 11 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "21 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "49 voci, 0 nuove"
+    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -136,19 +136,19 @@
    },
    {
     "nome": "Video Games Chronicle",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 2 nuove"
-   },
-   {
-    "nome": "TrendForce (via Google News)",
     "stato": "30 voci, 0 nuove"
    },
    {
+    "nome": "TrendForce (via Google News)",
+    "stato": "28 voci, 0 nuove"
+   },
+   {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "41 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,23 +156,23 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "34 voci, 0 nuove"
+    "stato": "35 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony frena su PlayStation 6: per il CEO non c'è fretta»",
+  "ultimaNotifica": "inviata — «PS6: PS6 Release Date ‘Delay’ Looking Likely After Sony Statement»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -330,11 +330,135 @@
    {
     "quando": "2026-12-18T10:59:21+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T15:57:13+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Videogiochi in offerta: da Battlefield 6 a Marvel's Wolverine. Sconti per Xbox, PS5 e Nintendo Switch",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXRmX3RZYXNUenNLRWU1REdlalJuSUt2a0UtNXpvckg4TGd3cF9BRDV3TUxjb1d6TkF3aXpheExHS0tId1pCbkwzUDY2S0RtbFIyXzY5a0doQi1MdDItb2F5cFVIcFVqUk9ydlpqUjlUWTRuQ05GSjcxT3d6S25yVmlfcXRmV2w3OWVaanFYYi1TYWVWdFZlWDNoVnJ5eDdXVkFHVFEwczNGWVBQNkNldlNxckR5X3dfcXdub0t3MThzOGtkNnN3RjJ0SGZqUQ?oc=5",
+   "fonte": "DDay.it",
+   "riassunto": "Videogiochi in offerta: da Battlefield 6 a Marvel's Wolverine. Sconti per Xbox, PS5 e Nintendo Switch DDay.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:12+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Destiny 2, stop ai progetti dei fan: cosa è successo",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd2tUMldBVzN5aDNNUHZNWmZ6TFBMbnNtUE9WM2J3TzRWeHZTN3ZtMm5LZ0FSNlFiQ3B4WENkTUlWMXRMcXZUZE1xQmRvblo5ZFVRTmtMaVFSc2FmamtxUUM1R2wzOGIwdGNyNmRZRE1ZX3lZWE96SDRfMUVKLXBqQTF6OWRKVmxMaFFkYlgwQUJMRHFJYkFWTElhQTVReHU0Umc?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Destiny 2, stop ai progetti dei fan: cosa è successo SpazioGames",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:12+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Until Dawn 2 verrà rinviato ancora?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVBZSklmOUM1MTBqVTFVQTZ3RnJoS1AxZ1ZKRDd6QkxmSzdMTkkyRy1wTEl3QkJ4SFppeFMya2NlUjBleDJ6ZjNUVVRnMTVDdVl2eDI2ZHVoSHhvemZLU3BPeXB1QlRvRnMybUVqai1pa3dpalRQX2k1ZFNLMHFFWlRmbkQyN1dwRmZCRTh3SjBpSnBQb0drYlZEVW9yWlpHTHRV?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Until Dawn 2 verrà rinviato ancora? SpazioGames",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:10+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Totoki, Sony: nel 2027 le memorie per console e fotocamere ci sono, ma i costi saliranno ancora",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNejFXS2Z1SzJOX3dYcldIZTlSd2lIeV8yaWFrWENQSkpvS1R5XzJTR3ExX2U0R3Fta3hjRUxWQ204V0pMUV9xSmZpdm5sSk42bnFjRC1SYi1rQnVSMUNvRjFWanNESGZZcEVGN21lVW02Zkxsa3ZiaXNacnBOOXAyS1NKN1NUMy0wUVVnWmxHNVFSa0Y1a1JJYmxLSE9iY0ZwWTNwRl9xc21EakhXWTQxY2lrd3ZEU2NISVRXaW9DbUduSXdmckFZ?oc=5",
+   "fonte": "DDay.it",
+   "riassunto": "Totoki, Sony: nel 2027 le memorie per console e fotocamere ci sono, ma i costi saliranno ancora DDay.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:07+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation 6 può aspettare: perché Sony punta ancora su PS5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmVJcHFnRFNmUmVBZHF4OGRyMDhzQ1c1aUF5cXhJVmNBTXNhOUpJcW5lNlZoR0NqQlAxdG1VbENZUG5ORHJlemN1bFJPYlFvNlR3QXFoTlk4b0FodFlpRkhXb3RzazVZaUttV212dmQ1T3A2cXRWeEdHenlOYjVkUS1XVk4yZWtyRmF6S3hvd2xacThmbnc?oc=5",
+   "fonte": "GamingPark | Il meglio dal mondo dei videogiochi",
+   "riassunto": "PlayStation 6 può aspettare: perché Sony punta ancora su PS5 GamingPark | Il meglio dal mondo dei videogiochi",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation 6",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzWDRvNkNoR3IzTkowRWRTSFhEem9xUmh0WVJIOE5jQmN0N2RucERQbS1zbmYydURIdHNacXE1UHNfVGRyTmM1VnBGamFsbDg?oc=5",
+   "fonte": "IGN",
+   "riassunto": "PlayStation 6 IGN",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony Boss Officially Confirms the PS6 Is Not a Priority",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oTkdIb0tLU3RyMzlKZmpteGVOOWVZV0d3TUNZR1ZJN0JKVk9pMVFBSTJENm9zMWlKNjJpajdUYW1SVm4wbHQzOUVOUXN5RWZ3c3NNeEw5R0pKejFtUlBTRG04X2o5OUp6UHB5Qg?oc=5",
+   "fonte": "Polygon.com",
+   "riassunto": "Sony Boss Officially Confirms the PS6 Is Not a Priority Polygon.com",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation 6 Release Plans Get Official Update, 2027 Seemingly Ruled Out",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nNkVvZUJFRi16YlFmS2c1LVR4a1NlYU9lM1ppa1NRWlphYTNjb294SnZ0WlJvdVM1WTRuSmNPSVh4Mk9CTkY4Z3NmUTgwM1A3QTgySGJyX1U2bk5TdWpkX2cwemVwRmM4NEJuS0I5M29pTlZNYW5TQmxFWHZEa0E?oc=5",
+   "fonte": "ScreenRant",
+   "riassunto": "PlayStation 6 Release Plans Get Official Update, 2027 Seemingly Ruled Out ScreenRant",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation 6 Ray Tracing Could Get a Major Boost From New Sony Patent for Game-Specific Denoisers That Further Build On Its NVIDIA DLSS Ray Reconstruction Rival",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEJSZ0pWNkhhZk5TemdsdlRXbVN5MnFuS3pBa2VoT3VjaEpaNWR1UUVGd2VOX09TSDVXd0NkVTFzaTNhaEg5V1NOZmVkaTktaDhLQzkwUjBBNE5LZm9ndFdLVWpmTEtUZ29BSnZGQl9kZzVaYXNGOGM1VG9GMnFPLTdpTGR0Nmh2YTJqQjQ4b2EzVjRXRmpkZGVuWWtWdmxVa3V2WkkxUXltY2RZbURLOGJwNmJHdkNFb2hWUTlFMzFWZ9IBxwFBVV95cUxPOXU4ekJsWlFUMFc3VGdwS2k3bWpCZHFGV21RYXU1QjdaRlExUmVITjQtZmMxUTA0bmZuendNRWNGeTlsM1pKZ2pIX29hWDVhNGNpVmVmYzd3dmVLcXdTQVNfdHFoSjRkNWdEbWs3dUpsLVFULWhHNEk3UXlFQ1BnejRUdi1wXzllRjFzQU1FUHgxZE9hS0JvbXZPblFEX3dpUHJGc0hCMnl4TXNENTdIVDVxSUR3QW5SOW9faEUwaVk2M2hVU0tJ?oc=5",
+   "fonte": "Wccftech",
+   "riassunto": "PlayStation 6 Ray Tracing Could Get a Major Boost From New Sony Patent for Game-Specific Denoisers That Further Build On Its NVIDIA DLSS Ray Reconstruction Rival Wccftech",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS6 Release Date ‘Delay’ Looking Likely After Sony Statement",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONzZIaHQ5T1lIQ2xxd0FtUXlGRUZFLXE5UjdoLVhCa2JMTHBDVGxJdHFTRDkzLW1fbWlYVTU2RTN3MXh2cmkyWkVqUFIzRHJfNHg3YWhYQUd2Y2hubDVyQkZLT1BOQ1pmLXhKS3pOSG9PN05VYnVUVHRrUTBWUHpoVlNzbkhCN0Z6VWphetIBkgFBVV95cUxPN2Y5amlHcVBQMFVqRmcySThHckc5eTk2aTlUU3c0bjQ2UzRHN2luZFNGcVhBRmlQMzdLRmVPajFMbDhGVjJIeGtpVVQ1Rjc4ME1NWnAycEp6QUxucUF3cFBPQl9icS1FOXpsaHRhTkxVNWJ1a1FVQTVYUUw3bDEzRkhJVzBGazVBYUc0VmpMdXlfUQ?oc=5",
+   "fonte": "PlayStation LifeStyle",
+   "riassunto": "PS6 Release Date ‘Delay’ Looking Likely After Sony Statement PlayStation LifeStyle",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T15:57:06+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
   {
    "titolo": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
    "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
@@ -2012,7 +2136,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T10:59:21+01:00",
+ "generato": "2026-12-18T15:57:13+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
