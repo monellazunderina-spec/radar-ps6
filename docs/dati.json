@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS6 Release Date ‘Delay’ Looking Likely After Sony Statement",
-  "ultimoControllo": "2026-12-18T15:57:13+01:00",
+  "novita": "GTA 6 piglia tutto nei PlayStation Blog Game of the Year 2026, dove vince 11 premi",
+  "ultimoControllo": "2026-12-18T17:27:58+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "23 voci, 1 nuove, 6 da siti sconosciuti"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "69 voci, 5 nuove, 11 da siti sconosciuti"
+    "stato": "73 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "21 voci, 1 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "41 voci, 1 nuove"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "35 voci, 1 nuove"
+    "stato": "35 voci, 2 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "30 voci, 1 nuove"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6 Release Date ‘Delay’ Looking Likely After Sony Statement»",
+  "ultimaNotifica": "inviata — «PS6: Sony CEO suggests the PS6 won’t launch in 2027 due to memory…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -334,11 +334,51 @@
    {
     "quando": "2026-12-18T15:57:13+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T17:27:58+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
  },
  "notizie": [
+  {
+   "titolo": "God of War Laufey: il trailer dei TGA accende l'attesa, si teme l'effetto mappazzone?",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWZ4Q0ZTc3FUNGpUMlJvLTBVYUFRZ01GdmpGbUJITS1paEJfWGNocVRyaDVpSHVvQXBUYnpmZmt2RGRKLWNtbkl1SDNiRW9na1hlWFJjZXIzdWtqRVRmUTRLQmdQa2tPOHF0YnFZSlNmd1pMVXZJMGp1bjRYVmdvOUxGeXJRSWZqcURhVGc4VlEtSFhyM2RuQ2QzTGpTV2lCdV9kS05DZ1otalFkcVdaX0c1NEk3aVgxWWVYRlRJWQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "God of War Laufey: il trailer dei TGA accende l'attesa, si teme l'effetto mappazzone? Everyeye.it",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T17:27:57+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "GTA 6 piglia tutto nei PlayStation Blog Game of the Year 2026, dove vince 11 premi",
+   "url": "https://multiplayer.it/notizie/gta-6-piglia-tutto-nei-playstation-blog-game-of-the-year-2026-dove-vince-11-premi.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Sony ha annunciato i vincitori dei PlayStation Blog Game of the Year 2026, i riconoscimenti assegnati attraverso le votazioni degli utenti.",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T17:27:55+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony CEO suggests the PS6 won’t launch in 2027 due to memory crisis and the need to ‘manage the impact on profitability,’ but the PS5 is ‘doing very well’ — ‘We have to watch…",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObnNiUldTWWpINUZHQmtZUC1CTEphdmw1eWdsVmhOaFVwWG5rYnI4VGVrZkY5anBBMzlWNERtZkRRV085dEk3Ty13QW5kb3AxYmhYQjIwb2thM0U3X05ELVNld0hwbjhucDlkX21wcjFleHdCbHgxV3hkdkNiSEhzZ09ydXFDSnBVQTdWeEY2MHBQUDFPWHptNlhsTkFOTjhwdGxyb0NRemNNUHlCcWk4XzJGRF9KcUxlMU1ncUR2VmV0UHl5RXZ6ZG53MERsS0NqNGxOVnJSRE9nWG5qTWJ4bkNuMUlnc3l3MDZQdXg5SFJ5VmwwWTBvM3FZRmtBcWVOMTZmTkdFejJrd3lSWHFpTVBqWkRFZVBrU29kdDNzaU4wUEljNG1FZWN5NUhkNUhKclpkbnlySWpqRFlvUDgzNEFRUzVCTGtjSmpKOVVQdXBoZw?oc=5",
+   "fonte": "TechRadar",
+   "riassunto": "Sony CEO suggests the PS6 won’t launch in 2027 due to memory crisis and the need to ‘manage the impact on profitability,’ but the PS5 is ‘doing very well’ — ‘We have to watch closely what prices we charge customers and how the market responds’ TechRadar",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T17:27:50+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Videogiochi in offerta: da Battlefield 6 a Marvel's Wolverine. Sconti per Xbox, PS5 e Nintendo Switch",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXRmX3RZYXNUenNLRWU1REdlalJuSUt2a0UtNXpvckg4TGd3cF9BRDV3TUxjb1d6TkF3aXpheExHS0tId1pCbkwzUDY2S0RtbFIyXzY5a0doQi1MdDItb2F5cFVIcFVqUk9ydlpqUjlUWTRuQ05GSjcxT3d6S25yVmlfcXRmV2w3OWVaanFYYi1TYWVWdFZlWDNoVnJ5eDdXVkFHVFEwczNGWVBQNkNldlNxckR5X3dfcXdub0t3MThzOGtkNnN3RjJ0SGZqUQ?oc=5",
@@ -554,6 +594,18 @@
    "tag": "indiscrezione",
    "importanza": "alta",
    "avviso": "subito"
+  },
+  {
+   "titolo": "Until Dawn 2 è in fase gold, lavori completati e lancio fissato per il 28 gennaio",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmxSbW9XTFA1a3IyeDlmR0hxVEFTMzdtdlNjLXhDb1VGSzdLNGNTUDFQcF9FUGZaNEFGam1ucElZd0h6b0FQT1JtZlJObGRPYk1wc3BFMGg2NHRsQ21zOS1fLXRlMERRRk1WTkRFcjdvUHNvWG5zZkJ3cDJOa280bFhWWnJSdXNXRmlWY1l6bG54TGFQZ0toVUhELUdVRlVVektBc2RjVDJsOVJ2RmNBVFA4YzRYaGItdTVnMEZ3?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Until Dawn 2 è in fase gold, lavori completati e lancio fissato per il 28 gennaio IGN Italia",
+   "data": "2026-12-17",
+   "trovata": "2026-12-18T17:27:57+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "Ghost of Tsushima: Director's Cut per PC è disponibile al prezzo più basso dal lancio",
@@ -2136,7 +2188,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T15:57:13+01:00",
+ "generato": "2026-12-18T17:27:58+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
