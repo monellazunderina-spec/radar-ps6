@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "GTA 6 piglia tutto nei PlayStation Blog Game of the Year 2026, dove vince 11 premi",
-  "ultimoControllo": "2026-12-18T17:27:58+01:00",
+  "novita": "Sony telegraphs PS6 could be expensive, CEO mostly agrees with analyst predictions of 50-60% memory, storage price increases",
+  "ultimoControllo": "2026-12-18T20:40:43+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "26 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "73 voci, 1 nuove, 3 da siti sconosciuti"
+    "stato": "83 voci, 2 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "49 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -136,11 +136,11 @@
    },
    {
     "nome": "Video Games Chronicle",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "86 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "35 voci, 2 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony CEO suggests the PS6 won’t launch in 2027 due to memory…»",
+  "ultimaNotifica": "inviata — «PS6: Sony telegraphs PS6 could be expensive, CEO mostly agrees with…» · inviata — «PlayStation oggi: 12 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 17/12 alle 19:19, con 8 novità",
+  "riassuntoEsito": "inviato il 18/12 alle 20:40, con 12 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -338,11 +338,63 @@
    {
     "quando": "2026-12-18T17:27:58+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-18T20:40:43+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-17T19:19:31+01:00"
+  "ultimoRiassunto": "2026-12-18T20:40:43+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Podcast: Our year in highlights plus, is 2028 too soon for PS6?",
+   "url": "https://www.videogameschronicle.com/blog/podcast/podcast-our-year-in-highlights-plus-is-2028-too-soon-for-ps6/",
+   "fonte": "Video Games Chronicle",
+   "riassunto": "Plus: What we thought of this month's big movie releases",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T20:40:38+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Per Sony non serve accelerare l'arrivo di PlayStation 6",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGI4czUxWFZGYWw5QVhaLUk0SUlaV0M4cVh5eEh4WXJNaVJ2SzFTT0VYWHptNHZDUDdLZGV4QkFYTHVjTkVLc1Y3MjB1eG9RQWlRaFBqcEJiRkcyZnREUjA5VVZ6VDBPLTB6ejk0RGZpYWRubmJFRjAweVF3LUZPdDQ0RmJFMGRQQW1TYTJ5YlI2Z0hnQ3NEMDlR?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Per Sony non serve accelerare l'arrivo di PlayStation 6 IGN Italia",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T20:40:35+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony telegraphs PS6 could be expensive, CEO mostly agrees with analyst predictions of 50-60% memory, storage price increases",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYWV5akw3VWdXd25sUEl0aGl1aURxSFpudld2WjBDNU1qTWNGRlhpZHc1NlRaR290c2ZNbS1aT2RFa09RWXBDS1RmYndmVjQxWU5fWWlUQ0g1ekxMVmxXUXJsZzdOX2NJdEFadFJDM0tOYU9yX0lFZVJsRjQ5SlJqd0wwS0VBY29Ia1BYaDFMcnpTYnlyM0kzOWFmdnEzQkFPcjFsdlZrcFU0RWZaUUFONDk0c3BaZmNvUkg5YXdDNDVoc1lGa091TFhpclp4YkRjbEtzTGtpNkVMWVpfSE9RcGZiUHE4eEVPb1Fza0g3Rjcyb0RLR01LcnlQWGNpWE1ySl9GeThJdEhzdw?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "Sony telegraphs PS6 could be expensive, CEO mostly agrees with analyst predictions of 50-60% memory, storage price increases TweakTown",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T20:40:35+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SYjhCLXZFRjNUM2VZSTE1cUNwRW1Sdl90MGU3MjRDZFc5X0x4NGNGY192QjA5R0xmU0Y4VElEeFphN3FkNGtUb1JtMnZsQW5SUlNsazlQTTBpY0FOb2o2OUJhajdySmVvTGN3c21iMEVrZGlv?oc=5",
+   "fonte": "Eurogamer.net",
+   "riassunto": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says Eurogamer.net",
+   "data": "2026-12-18",
+   "trovata": "2026-12-18T20:40:35+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "God of War Laufey: il trailer dei TGA accende l'attesa, si teme l'effetto mappazzone?",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeWZ4Q0ZTc3FUNGpUMlJvLTBVYUFRZ01GdmpGbUJITS1paEJfWGNocVRyaDVpSHVvQXBUYnpmZmt2RGRKLWNtbkl1SDNiRW9na1hlWFJjZXIzdWtqRVRmUTRLQmdQa2tPOHF0YnFZSlNmd1pMVXZJMGp1bjRYVmdvOUxGeXJRSWZqcURhVGc4VlEtSFhyM2RuQ2QzTGpTV2lCdV9kS05DZ1otalFkcVdaX0c1NEk3aVgxWWVYRlRJWQ?oc=5",
@@ -2188,7 +2240,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-18T17:27:58+01:00",
+ "generato": "2026-12-18T20:40:43+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
