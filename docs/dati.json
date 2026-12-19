@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5",
-  "ultimoControllo": "2026-12-19T05:55:38+01:00",
+  "ultimoControllo": "2026-12-19T07:52:50+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "89 voci, 0 nuove"
+    "stato": "93 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,7 +112,7 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -164,7 +164,7 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "37 voci, 1 nuove"
+    "stato": "37 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -357,6 +357,10 @@
    },
    {
     "quando": "2026-12-19T05:55:38+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T07:52:50+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2304,7 +2308,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T05:55:38+01:00",
+ "generato": "2026-12-19T07:52:50+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
