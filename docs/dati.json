@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus",
-  "ultimoControllo": "2026-12-19T22:37:46+01:00",
+  "novita": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
+  "ultimoControllo": "2026-12-19T23:56:19+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "96 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "97 voci, 1 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "52 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,11 +156,11 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -386,6 +386,10 @@
    {
     "quando": "2026-12-19T22:37:46+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T23:56:19+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
@@ -438,6 +442,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "sera"
+  },
+  {
+   "titolo": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUVhTGdGdEwxSXlPY051Yk5HZlU1Y0dHUjl6QllfRFgxSkZZLXNEMWhVZ2FQVEs2bjllUE9TaTNuNEhHcExjdVMzYW1IellPeXVLYVRlZmRjZUJFU3dTMjVqdW9RRVI0dFlPanFjb05YLWRjQTVOcjFmREVVaXotbnhOaUJfVWo3c1N6VVRSOXJvTTFmZ0ZuSjFhT01rYVJIcFZGVGJvLU41M28?oc=5",
+   "fonte": "IGN",
+   "riassunto": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing IGN",
+   "data": "2026-12-18",
+   "trovata": "2026-12-19T23:56:13+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
   },
   {
    "titolo": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says",
@@ -2368,7 +2384,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T22:37:46+01:00",
+ "generato": "2026-12-19T23:56:19+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
