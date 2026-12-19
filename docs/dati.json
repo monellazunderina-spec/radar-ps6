@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Will We See PS6 and Xbox Helix in 2027?",
-  "ultimoControllo": "2026-12-19T18:49:46+01:00",
+  "novita": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus",
+  "ultimoControllo": "2026-12-19T20:44:00+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "33 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "96 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "97 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "52 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,7 +152,7 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Will We See PS6 and Xbox Helix in 2027?» · inviata — «PlayStation oggi: 3 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -378,11 +378,27 @@
    {
     "quando": "2026-12-19T18:49:46+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T20:44:00+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus",
+   "url": "https://multiplayer.it/notizie/playstation-store-iniziati-sconti-gennaio-accesso-anticipato-abbonati-a-ps-plus.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Gli Sconti di gennaio del PlayStation Store sono già disponibili in anteprima per gli abbonati a PS Plus, con numerose offerte su giochi PS4 e PS5. Ecco le più interessanti.",
+   "data": "2026-12-19",
+   "trovata": "2026-12-19T20:43:56+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Will We See PS6 and Xbox Helix in 2027?",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlpzeTVOYzhrTEJJeHRwU1NjVklpeElzb05UX0VXOWdpanh1SDc0X0Q0WTdkOTRoTjdMQ1VDalJGcC1VV2ZrWTJtM3dQallURi05TzFhaXNGVzgybjZGSnVONEV1OHFGZXh2bUxRVzJwUkRKcy1Ya0ZpbUctTTE4ajdHVkY?oc=5",
@@ -2348,7 +2364,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T18:49:47+01:00",
+ "generato": "2026-12-19T20:44:00+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
