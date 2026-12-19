@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5",
-  "ultimoControllo": "2026-12-19T11:38:44+01:00",
+  "novita": "Until Dawn 2 riuscirà a replicare il successo del suo predecessore?",
+  "ultimoControllo": "2026-12-19T14:30:47+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "31 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "92 voci, 0 nuove"
+    "stato": "94 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,15 +112,15 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,19 +156,19 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "35 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "34 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -366,11 +366,27 @@
    {
     "quando": "2026-12-19T11:38:44+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T14:30:47+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-18T20:40:43+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Until Dawn 2 riuscirà a replicare il successo del suo predecessore?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEdExuZ3piZWNqTzEwT0FxUmh4MDV2SUF3VnlxX1hENUExMzV0dkhSLU5LcExfRHZCdUM2TkJWYXhReUF0UWQzUlB0SVFHM0RzT2lSTXV6c0pNOVBwOVBCbWUxSFZyN2EzaFkxa0ZYS0R0YmVNUVo1LTg1T3dKX1E?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "Until Dawn 2 riuscirà a replicare il successo del suo predecessore? Gamesource.it",
+   "data": "2026-12-19",
+   "trovata": "2026-12-19T14:30:46+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlJVQUFCeTNJSVB6M1dvTHU5QWJLelRFSXlxLTVlSTd6dnJMN3k4c2dmMzZYbFU2SmFlR3E1LUFOczFSV0M1eUg4MUc4U2RJY3R1LVlScGhOMVRkM1ZweUJ6RExfbmJ3RmNic2VhZVkxekVtWXAtME1rNkFrdTUxQWJZbU13VXZXZUNUOU1tWmhqb0J0YUpDV1BMc1hKMnpNUzZKS2ttTWN3NDVYd1ZrX2JwZ195STdiWThzWHFIRGt3QTJKVG5TY0ZuQlVoZW9peHo4cHd4UG44TkZ2ejRITDJ0VXBNc1dRdXRv?oc=5",
@@ -2312,7 +2328,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T11:38:44+01:00",
+ "generato": "2026-12-19T14:30:47+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
