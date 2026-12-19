@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says",
-  "ultimoControllo": "2026-12-19T01:52:08+01:00",
+  "novita": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5",
+  "ultimoControllo": "2026-12-19T05:55:38+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 503)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "88 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "89 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "37 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -179,7 +179,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 503)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -354,11 +354,27 @@
    {
     "quando": "2026-12-19T01:52:08+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T05:55:38+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-18T20:40:43+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZlJVQUFCeTNJSVB6M1dvTHU5QWJLelRFSXlxLTVlSTd6dnJMN3k4c2dmMzZYbFU2SmFlR3E1LUFOczFSV0M1eUg4MUc4U2RJY3R1LVlScGhOMVRkM1ZweUJ6RExfbmJ3RmNic2VhZVkxekVtWXAtME1rNkFrdTUxQWJZbU13VXZXZUNUOU1tWmhqb0J0YUpDV1BMc1hKMnpNUzZKS2ttTWN3NDVYd1ZrX2JwZ195STdiWThzWHFIRGt3QTJKVG5TY0ZuQlVoZW9peHo4cHd4UG44TkZ2ejRITDJ0VXBNc1dRdXRv?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Sony annulla i preordini di God of War Laufey dopo il rinvio dell’uscita, lasciando perplessi i giocatori su PS5 Notebookcheck.it",
+   "data": "2026-12-19",
+   "trovata": "2026-12-19T05:55:36+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "PlayStation doesn't need to 'aggressively pursue' next-gen PS6 transition, Sony CEO says",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUxPQlM5eFhfakszSVdxM2FmUWxxYVl3SDBEOGgwTV83R09BNF80aFBYWl9Uc01EamhHSFF2VjQzZ1cxeVJOcV9YYjk5R3FmTTJBM2IzTGJpam52OHpwcnlwZlo2Q0tmcEs2TlZ0M2pPMGtUMG9NY3NDUU83MTdwaEFZWmpGUE5EeXZQUEQxVy03dmw1TzI2NG5ZREpPOXRoVTRfMFJJeHJRclZuTTNSZk1rZm1WbHprZ0J6Y1l1Sk9VM3BOWmZlM3FnTUtEUQ?oc=5",
@@ -2288,7 +2304,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T01:52:08+01:00",
+ "generato": "2026-12-19T05:55:38+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
