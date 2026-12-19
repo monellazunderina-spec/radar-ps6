@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Until Dawn 2 riuscirà a replicare il successo del suo predecessore?",
-  "ultimoControllo": "2026-12-19T16:48:54+01:00",
+  "novita": "Will We See PS6 and Xbox Helix in 2027?",
+  "ultimoControllo": "2026-12-19T18:49:46+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "93 voci, 0 nuove"
+    "stato": "96 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,7 +152,7 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Will We See PS6 and Xbox Helix in 2027?» · inviata — «PlayStation oggi: 3 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 18/12 alle 20:40, con 12 novità",
+  "riassuntoEsito": "inviato il 19/12 alle 18:49, con 3 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -374,11 +374,27 @@
    {
     "quando": "2026-12-19T16:48:54+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T18:49:46+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-18T20:40:43+01:00"
+  "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Will We See PS6 and Xbox Helix in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlpzeTVOYzhrTEJJeHRwU1NjVklpeElzb05UX0VXOWdpanh1SDc0X0Q0WTdkOTRoTjdMQ1VDalJGcC1VV2ZrWTJtM3dQallURi05TzFhaXNGVzgybjZGSnVONEV1OHFGZXh2bUxRVzJwUkRKcy1Ya0ZpbUctTTE4ajdHVkY?oc=5",
+   "fonte": "IGN India",
+   "riassunto": "Will We See PS6 and Xbox Helix in 2027? IGN India",
+   "data": "2026-12-19",
+   "trovata": "2026-12-19T18:49:39+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Until Dawn 2 riuscirà a replicare il successo del suo predecessore?",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEdExuZ3piZWNqTzEwT0FxUmh4MDV2SUF3VnlxX1hENUExMzV0dkhSLU5LcExfRHZCdUM2TkJWYXhReUF0UWQzUlB0SVFHM0RzT2lSTXV6c0pNOVBwOVBCbWUxSFZyN2EzaFkxa0ZYS0R0YmVNUVo1LTg1T3dKX1E?oc=5",
@@ -2332,7 +2348,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T16:48:54+01:00",
+ "generato": "2026-12-19T18:49:47+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
