@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus",
-  "ultimoControllo": "2026-12-19T20:44:00+01:00",
+  "ultimoControllo": "2026-12-19T22:37:46+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "97 voci, 0 nuove"
+    "stato": "96 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,7 +112,7 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "52 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "52 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -381,6 +381,10 @@
    },
    {
     "quando": "2026-12-19T20:44:00+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-19T22:37:46+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2364,7 +2368,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T20:44:00+01:00",
+ "generato": "2026-12-19T22:37:46+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
