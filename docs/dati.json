@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation 6 non ha fretta di arrivare: il CEO di Sony raffredda la corsa alla next-gen",
-  "ultimoControllo": "2026-12-20T15:21:50+01:00",
+  "novita": "Halo ha venduto oltre 90 milioni di copie in totale, tra Bungie e 343 Industries",
+  "ultimoControllo": "2026-12-20T19:45:47+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "98 voci, 0 nuove"
+    "stato": "90 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,12 +187,14 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Everything We Know About the PS6, Sony’s Next-Gen Console» · inviata — «PlayStation Store: al via gli Sconti di gennaio 2027, ma solo per gli…» · inviata — «PlayStation oggi: 5 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 19/12 alle 18:49, con 3 novità",
-  "saldiAvvisati": {},
+  "riassuntoEsito": "inviato il 20/12 alle 19:45, con 5 novità",
+  "saldiAvvisati": {
+   "generico": "2026-12-20T19:45:47+01:00"
+  },
   "origine": "orario GitHub",
   "registro": [
    {
@@ -414,11 +416,51 @@
    {
     "quando": "2026-12-20T15:21:50+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-20T19:45:47+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
+  "ultimoRiassunto": "2026-12-20T19:45:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PlayStation Store: al via gli Sconti di gennaio 2027, ma solo per gli utenti PS Plus",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXJtcnU1aGhCTjVPYUVfWFNEb0ZtNmUwZjFzN25VXzdwVURLd1lNc2hCelN2djlyTGZrOG8wZE1BVzMtanpSQUFfY2xLanhlQ3NNMWowbjRQZUx3Q3FFUlZxYUt3OHJ1NFFvbGNhczRVa0g0Q2FCMG0tajdLR19URkRDTUpIMWFNMUZ0TmJfd0U4RmgyaVBCN003R3Y?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Store: al via gli Sconti di gennaio 2027, ma solo per gli utenti PS Plus Everyeye.it",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T19:45:46+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Halo ha venduto oltre 90 milioni di copie in totale, tra Bungie e 343 Industries",
+   "url": "https://multiplayer.it/notizie/halo-ha-venduto-oltre-90-milioni-di-copie-in-totale-tra-bungie-e-343-industries.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Emergono nuove informazioni sulle vendite complessive della serie Halo, che consentono anche di avere una panoramica più precisa sulla situazione del franchise negli anni.",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T19:45:45+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM1QzZHRrOHdESnYxLW9URWxnUGxidldRVHBjTkZJdi1hZFpaaEtDeHRvc25vX0JKRG5xMzJOTzdaMUlBZVBWSkpqUlBGYjN1eFFuZjBjbDFyWWdoWF95VHp5OUhYWVRlMnJ6aE1seHhuOXowcHBmLXBtdFhPZHRTNVhZdUJIbW5qS1JUcjBwME1UT0ZJd0dyY3hUWkdnUVphM05LRVVSUWFCOFVyRlE?oc=5",
+   "fonte": "IGN",
+   "riassunto": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price IGN",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T19:45:40+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Quante e quali esclusive ha perso PlayStation dalla sua nascita ad oggi?",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDJ3Yk5TSEhROUttTW9QRk1IMUJydXVmcmk2Z0d6RXJSbXpZQWdQd0JBTGp0Rk9SZFBOcEltdnRqSWhvMHlrajl3ZTRqdUI0czJWeVp6QXM2a1hsWF82UHBxNEF0NHNGNEZDa29MMTJlZFVYX2d2NHRObHA4ZkNWUmRJMl9scVg3OVoxRw?oc=5",
@@ -526,6 +568,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "sera"
+  },
+  {
+   "titolo": "Everything We Know About the PS6, Sony’s Next-Gen Console",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pYnZFOXhpYzJaWVNrX09iMzJOcDFEWUVPcV9iWmpDRFF4UFM1WFNKZzJjTjJLcDNnTm1VVU1GWmNMVXB6ekpIWTZac2FCbTRITHRwRi1Td2QyMkh1Yk5lTWdmY2laU09NVURFN1RR?oc=5",
+   "fonte": "Polygon.com",
+   "riassunto": "Everything We Know About the PS6, Sony’s Next-Gen Console Polygon.com",
+   "data": "2026-12-18",
+   "trovata": "2026-12-20T19:45:40+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
   },
   {
    "titolo": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
@@ -2468,7 +2522,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-20T15:21:50+01:00",
+ "generato": "2026-12-20T19:45:47+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
