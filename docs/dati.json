@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Halo ha venduto oltre 90 milioni di copie in totale, tra Bungie e 343 Industries",
-  "ultimoControllo": "2026-12-20T19:45:47+01:00",
+  "novita": "Un giocatore di GTA 6 su PS5 ha rischiato di perdere la licenza digitale del PS Store dopo aver evitato gli aggiornamenti",
+  "ultimoControllo": "2026-12-20T20:15:07+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "90 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "85 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "11 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "28 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "15 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Everything We Know About the PS6, Sony’s Next-Gen Console» · inviata — «PlayStation Store: al via gli Sconti di gennaio 2027, ma solo per gli…» · inviata — «PlayStation oggi: 5 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -420,11 +420,27 @@
    {
     "quando": "2026-12-20T19:45:47+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-20T20:15:07+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-20T19:45:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Un giocatore di GTA 6 su PS5 ha rischiato di perdere la licenza digitale del PS Store dopo aver evitato gli aggiornamenti",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVFlQOXpweFg0MW9zOHkyNGZKdmNZN3JuU1E1RHIwNjRhNkJSeXVkOHhrWTAzQ3BLRVF0aUVVQ1AwNFJSNVBlMlAtbUhTYVFLM0t1aXBpZ3ZXSW1USVBpMlJFNkpCWFN2QnBQSERKeG5ITG9ad1k5VW9ZY1ZYTTZCdXpvTVJ0QmJvX1Awdnd3N1NSV2ZIVG1lR3ZOVm14QVdTX1QzMFJzMkFUVEhiU005UEpuSFBoWktURmpUaTBlZFY2aFpVS0NiMVhMUnhZeFhldVJqUFViRUtPcWNMemdpQXFoeHBvMFA2LUhRS2NUMkN3bzh5T3NSXw?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Un giocatore di GTA 6 su PS5 ha rischiato di perdere la licenza digitale del PS Store dopo aver evitato gli aggiornamenti Notebookcheck.it",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T20:15:06+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "PlayStation Store: al via gli Sconti di gennaio 2027, ma solo per gli utenti PS Plus",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXJtcnU1aGhCTjVPYUVfWFNEb0ZtNmUwZjFzN25VXzdwVURLd1lNc2hCelN2djlyTGZrOG8wZE1BVzMtanpSQUFfY2xLanhlQ3NNMWowbjRQZUx3Q3FFUlZxYUt3OHJ1NFFvbGNhczRVa0g0Q2FCMG0tajdLR19URkRDTUpIMWFNMUZ0TmJfd0U4RmgyaVBCN003R3Y?oc=5",
@@ -2522,7 +2538,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-20T19:45:47+01:00",
+ "generato": "2026-12-20T20:15:07+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
