@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Avengers: Doomsday batte Spider-Man: Brand New Day, è record al botteghino USA",
-  "ultimoControllo": "2026-12-20T08:55:20+01:00",
+  "novita": "PlayStation 6 non ha fretta di arrivare: il CEO di Sony raffredda la corsa alla next-gen",
+  "ultimoControllo": "2026-12-20T14:42:06+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "35 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "99 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "99 voci, 1 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "55 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,23 +156,23 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "31 voci, 2 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PlayStation 6 non ha fretta di arrivare: il CEO di Sony…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -406,11 +406,63 @@
    {
     "quando": "2026-12-20T08:55:20+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-20T14:42:06+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Quante e quali esclusive ha perso PlayStation dalla sua nascita ad oggi?",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDJ3Yk5TSEhROUttTW9QRk1IMUJydXVmcmk2Z0d6RXJSbXpZQWdQd0JBTGp0Rk9SZFBOcEltdnRqSWhvMHlrajl3ZTRqdUI0czJWeVp6QXM2a1hsWF82UHBxNEF0NHNGNEZDa29MMTJlZFVYX2d2NHRObHA4ZkNWUmRJMl9scVg3OVoxRw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Quante e quali esclusive ha perso PlayStation dalla sua nascita ad oggi? Everyeye.it",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T14:42:05+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "God of War Laufey, cancellati i preordini della Collector Box: cosa sta succedendo?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkNQNTQ0Z0ZIQ3UwX2dHYVVULWdJcUVjbDl2ZU4wZjN2R3kwMDQ2S1JOUXE2cHpBMzZXV0VlUzZHRHFDOVJiZFVLWWE3bXN5ZXo0Umc4TDdHMVpKQmo3OEtSdWF4QUo2SzhNakdMMUV1WHR5R2NmMmhPNnhEc3FrR1ZENlU4NDBsUWJqbF95ZmdXcHpBWnl2LXRPd0JqWlJ3c3ZzX0R2dk84WmRHZU9DM2tB?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "God of War Laufey, cancellati i preordini della Collector Box: cosa sta succedendo? Everyeye.it",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T14:42:05+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation 6 non ha fretta di arrivare: il CEO di Sony raffredda la corsa alla next-gen",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGtFN09oeEFWN3NCUDVtNXBldUdmVGZUUmVUcHB5UUNhTmU3RV9BUmJMbUZOaktkc1UxMWNiN3lpUm0xVXZIMW02VG5paF8zQzJDQmM5UzlxdFBVQ28xUWJySnkwNjJPT3BCeDBLVmNSUmtPR3poQnJUNHM0Tkh5cTV1U2xtalE0a1NUUWV0REtIQUZiaXpaZ0E3b0oxSlFHVW1sMW0wTmZrWFNCTTVoWm54dW52MGpnZFF5UnBoTkw4cHhMcm5YejdfQUhIZk16ZWRnaWE0VktoUmc?oc=5",
+   "fonte": "Hardware Upgrade",
+   "riassunto": "PlayStation 6 non ha fretta di arrivare: il CEO di Sony raffredda la corsa alla next-gen Hardware Upgrade",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T14:41:59+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony Just Gave Us the Best Christmas Present: No PS6",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aXJDMFlnVUJwOGpKTUFoV004MjRqUWVrd2I3Uk1rdDBnNjNwSHBKdXR3N1M1M0dOLUdQbjA0UUdGaHZHYjZYNUlsSkZyZWtxbGRvaWs2bHJvb3AzUVAtNWVxOFFLeXk3cFhETlIxZVBRZw?oc=5",
+   "fonte": "Polygon.com",
+   "riassunto": "Sony Just Gave Us the Best Christmas Present: No PS6 Polygon.com",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T14:41:59+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Avengers: Doomsday batte Spider-Man: Brand New Day, è record al botteghino USA",
    "url": "https://multiplayer.it/notizie/avengers-doomsday-batte-spider-man-brand-new-day-e-record-al-botteghino-usa.html",
@@ -2412,7 +2464,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-20T08:55:20+01:00",
+ "generato": "2026-12-20T14:42:06+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
