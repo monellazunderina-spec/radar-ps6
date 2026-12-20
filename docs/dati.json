@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Un giocatore di GTA 6 su PS5 ha rischiato di perdere la licenza digitale del PS Store dopo aver evitato gli aggiornamenti",
-  "ultimoControllo": "2026-12-20T20:15:07+01:00",
+  "ultimoControllo": "2026-12-20T23:43:12+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "85 voci, 0 nuove"
+    "stato": "77 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,19 +112,19 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -160,15 +160,15 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "11 voci, 1 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -423,6 +423,10 @@
    },
    {
     "quando": "2026-12-20T20:15:07+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-20T23:43:12+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2538,7 +2542,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-20T20:15:07+01:00",
+ "generato": "2026-12-20T23:43:12+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
