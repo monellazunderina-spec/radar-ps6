@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Un giocatore di GTA 6 su PS5 ha rischiato di perdere la licenza digitale del PS Store dopo aver evitato gli aggiornamenti",
-  "ultimoControllo": "2026-12-20T23:43:12+01:00",
+  "ultimoControllo": "2026-12-21T00:22:27+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "77 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "73 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -427,6 +427,10 @@
    },
    {
     "quando": "2026-12-20T23:43:12+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-21T00:22:27+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2542,7 +2546,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-20T23:43:12+01:00",
+ "generato": "2026-12-21T00:22:27+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
