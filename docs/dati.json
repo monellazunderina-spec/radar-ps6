@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
-  "ultimoControllo": "2026-12-19T23:56:19+01:00",
+  "novita": "Avengers: Doomsday batte Spider-Man: Brand New Day, è record al botteghino USA",
+  "ultimoControllo": "2026-12-20T02:22:32+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "97 voci, 1 nuove"
+    "stato": "97 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,11 +112,11 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -390,11 +390,27 @@
    {
     "quando": "2026-12-19T23:56:19+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-20T02:22:32+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-19T18:49:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Avengers: Doomsday batte Spider-Man: Brand New Day, è record al botteghino USA",
+   "url": "https://multiplayer.it/notizie/avengers-doomsday-batte-spider-man-brand-new-day-e-record-al-botteghino-usa.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Dopo i dati internazionali, arrivano importanti conferme dal botteghino USA per Avengers: Doomsday, che ha battuto Spider-Man: Brand New Day realizzando la migliore apertura di sempre.",
+   "data": "2026-12-20",
+   "trovata": "2026-12-20T02:22:29+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus",
    "url": "https://multiplayer.it/notizie/playstation-store-iniziati-sconti-gennaio-accesso-anticipato-abbonati-a-ps-plus.html",
@@ -2384,7 +2400,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-19T23:56:19+01:00",
+ "generato": "2026-12-20T02:22:32+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
