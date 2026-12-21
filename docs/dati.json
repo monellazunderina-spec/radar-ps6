@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Star Wars: Knights of the Old Republic Remake non sarà più un'esclusiva PS5",
-  "ultimoControllo": "2026-12-21T10:32:57+01:00",
+  "novita": "Le offerte di fine anno sul PlayStation Store iniziano il 21 dicembre!",
+  "ultimoControllo": "2026-12-21T15:55:12+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "16 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "66 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "46 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -128,7 +128,7 @@
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "100 voci, 0 nuove"
+    "stato": "99 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "24 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "20 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,13 +187,14 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6 e Xbox Helix costeranno tantissimo: di chi è la colpa?» · inviata — «Le offerte di fine anno sul PlayStation Store iniziano il 21 dicembre!»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
   "riassuntoEsito": "inviato il 20/12 alle 19:45, con 5 novità",
   "saldiAvvisati": {
-   "generico": "2026-12-20T19:45:47+01:00"
+   "generico": "2026-12-20T19:45:47+01:00",
+   "fine anno": "2026-12-21T15:55:12+01:00"
   },
   "origine": "orario GitHub",
   "registro": [
@@ -444,11 +445,51 @@
    {
     "quando": "2026-12-21T10:32:57+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-21T15:55:12+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-20T19:45:47+01:00"
  },
  "notizie": [
+  {
+   "titolo": "God of War Laufey, Forza Horizon 6 e FF7 Revelation sarebbero i giochi del 2027 più preordinati su PS5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR2NNX3ZkSm9hQXlBcTJ5MTQ0bFAxOWZxUE9meVlydnBaejlkZktiZnB1TjRCUWpHUmVNVGFQaURZQ1FqT2s0SHRfN2xNTE02WTZ2aDZrX3lYZk9hbE5IRXZKRXppU05tbUl4cDMzRF9SSU9KREtiQjdWdGFHellkSC1PdmF3WHZmN0I1eWlzSTI1MVFYUEwwNkd0aG9LaEpOTmplazBMLXpaVWJPd3djVy1VRWlKcnBxUzBXb0hDNU5BX0tpcUdMek93?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "God of War Laufey, Forza Horizon 6 e FF7 Revelation sarebbero i giochi del 2027 più preordinati su PS5 IGN Italia",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T15:55:11+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Le offerte di fine anno sul PlayStation Store iniziano il 21 dicembre!",
+   "url": "https://blog.it.playstation.com/2026/12/21/le-offerte-di-fine-anno-sul-playstation-store-iniziano-il-21-dicembre/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Pianifica in anticipo le tue vacanze all'insegna del gaming con l'ultima promozione del PlayStation Store. Solo per un periodo limitato*, approfitta di un'ampia gamma di sconti su numerosi giochi, dai franchise di successo alle avventure cooperative da…",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T15:55:08+01:00",
+   "tema": "sconti",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS6 e Xbox Helix costeranno tantissimo: di chi è la colpa?",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekJYbEUzRTZZLUtyUE1udVZld3pub040V2h3WUtGR19mS2F3a1RIRmJsRkhEMnI3WGItS0U1Q0xJMzlhejMzM0RBalpJOTNmYWo2czJiQlhaTFlaMTROSlFrcDg0eUQyNTZLN0VFbUN2Vld2UnNnZ2RZSjNHcnRWekZWSFZxX3FaT2lVTmFzRm1TZkN6aFhKVVhmMXJ3SnRRRl9qbg?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PS6 e Xbox Helix costeranno tantissimo: di chi è la colpa? SpazioGames",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T15:55:05+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Star Wars: Knights of the Old Republic Remake non sarà più un'esclusiva PS5",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVTRQS2lKZ3JBT05MRW5PVHJkQU55dUl3YXJtY1NWdnZULTYwZklkOEwzaXJiNXNiR1o1VVd0eENCN19mOVRFTFFNRGU0eUt6aHNtMVlSOFl1TnBGdEphTkFrYkdULUpVNnFPNjVVWHZmQmx1Q0FuMTlkM0NrTFlhTG5zdlRXM1BGOTVTUkhBd2ZQLTRNbktpekRGeC1lWVJKUERNcGJzVWliVkNDbmdzNFJtWW1lRzVtaFE?oc=5",
@@ -2570,7 +2611,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-21T10:32:57+01:00",
+ "generato": "2026-12-21T15:55:12+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
