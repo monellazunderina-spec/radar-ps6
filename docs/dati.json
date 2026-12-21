@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Le offerte di fine anno sul PlayStation Store iniziano il 21 dicembre!",
-  "ultimoControllo": "2026-12-21T15:55:12+01:00",
+  "novita": "Saldi di fine anno su PlayStation Store: ecco i giochi più importanti in sconto su PS4 e PS5",
+  "ultimoControllo": "2026-12-21T20:22:53+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "16 voci, 1 nuove"
+    "stato": "13 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "46 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "40 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,19 +116,19 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "99 voci, 0 nuove"
+    "stato": "82 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,23 +156,23 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "29 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "20 voci, 1 nuove"
+    "stato": "16 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "18 voci, 1 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6 e Xbox Helix costeranno tantissimo: di chi è la colpa?» · inviata — «Le offerte di fine anno sul PlayStation Store iniziano il 21 dicembre!»",
+  "ultimaNotifica": "inviata — «PS6: PS6, Sony studia la risposta al DLSS Ray Reconstruction di NVIDIA» · inviata — «PlayStation oggi: 5 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 20/12 alle 19:45, con 5 novità",
+  "riassuntoEsito": "inviato il 21/12 alle 20:22, con 5 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -449,11 +449,51 @@
    {
     "quando": "2026-12-21T15:55:12+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-21T20:22:53+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-20T19:45:47+01:00"
+  "ultimoRiassunto": "2026-12-21T20:22:53+01:00"
  },
  "notizie": [
+  {
+   "titolo": "GTA 6 domina il 2026: quali sono i titoli PS5 che hanno conquistato la critica?",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOHVYQWZGOFFoX0dCQmhrTkM0VzMwVjV6eVUtb200ZXVCaFZkY0M4VERpVVZIYUZ3YVBaQ0d4aGlhXzBHd29kdXdrWl8zUC1nWGVkWTRJc3RQOTZKXzlvSFFOY3hkQUwwUTc4WXNYZGFhcWhDWkVqa2VyNzA2V3lTcFBuM3kxOHg3cmNnZHpmZ3VWSnBRcDZV?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "GTA 6 domina il 2026: quali sono i titoli PS5 che hanno conquistato la critica? Everyeye.it",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T20:22:52+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Saldi di fine anno su PlayStation Store: ecco i giochi più importanti in sconto su PS4 e PS5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFc4ekxvUEg3Rnh0eFZJUUtpLWZ2YVVOSTBFNWlGQUZwLVAzLTAxdDlBOF9TdzZMUEpUcGcwUW5SX1prTU45NW5FTUpUUHZEMUFwZEVTZGtYTl9wV1cwY1Q1MXA4YVZlcFdoUjByakZpeGdpRm1QZGJFN1hiWThNeDZwMUxrZHlPcDN0RENDOGdJb0FnQnMtMTVGYmhkdzZNZXVOM1d5YUg?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Saldi di fine anno su PlayStation Store: ecco i giochi più importanti in sconto su PS4 e PS5 Everyeye.it",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T20:22:51+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS6, Sony studia la risposta al DLSS Ray Reconstruction di NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjhmeDZ5Z1lBYnJDS3RyYnltUGU4aEE5Sm0xV2FyWUozckVzWUxoa1E5amRaNWZvcW40dFczYWQ5TVFzTnVLSENDQklfMXZBVDdEa05LbUt1N2FtUEQ4alhQb2pybmFxS1NxRXR1S3lnZi1ZeVdVRDVjMng4dmVTeVZRc0w3M0U2N05EQU55WFZVQmNiSFR1SA?oc=5",
+   "fonte": "HDblog.it",
+   "riassunto": "PS6, Sony studia la risposta al DLSS Ray Reconstruction di NVIDIA HDblog.it",
+   "data": "2026-12-21",
+   "trovata": "2026-12-21T20:22:47+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "God of War Laufey, Forza Horizon 6 e FF7 Revelation sarebbero i giochi del 2027 più preordinati su PS5",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR2NNX3ZkSm9hQXlBcTJ5MTQ0bFAxOWZxUE9meVlydnBaejlkZktiZnB1TjRCUWpHUmVNVGFQaURZQ1FqT2s0SHRfN2xNTE02WTZ2aDZrX3lYZk9hbE5IRXZKRXppU05tbUl4cDMzRF9SSU9KREtiQjdWdGFHellkSC1PdmF3WHZmN0I1eWlzSTI1MVFYUEwwNkd0aG9LaEpOTmplazBMLXpaVWJPd3djVy1VRWlKcnBxUzBXb0hDNU5BX0tpcUdMek93?oc=5",
@@ -2611,7 +2651,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-21T15:55:12+01:00",
+ "generato": "2026-12-21T20:22:53+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
