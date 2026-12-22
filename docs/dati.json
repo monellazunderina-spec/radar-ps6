@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Marvel's Wolverine ora consente di giocare anche con Logan a torso nudo",
-  "ultimoControllo": "2026-12-22T04:50:15+01:00",
+  "novita": "Sconti invernali PS Store: tornano le Gift Card PlayStation Store in offerta su Instant Gaming",
+  "ultimoControllo": "2026-12-22T10:27:19+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "37 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "36 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "55 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "40 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "13 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -465,11 +465,39 @@
    {
     "quando": "2026-12-22T04:50:15+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T10:27:19+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-21T20:22:53+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PlayStation Store, i Saldi di gennaio sono iniziati: sconti fino al 75%",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUzBXcC1OYkxNalZWcFBzbDZqRDRrQnRNRERsRHUxcG9TQTJ1U0I2cFh4OWd4dTFqekNOS1NuekxUdjFaLTRJb1duUmF4c3RxQlJ4ejFtZGFNVHBKZ0hZMlg3SGhKeDdsNjhWU1U4SkZSR0FwSTgzTXRDaTE1Q01FN0VtWGpXS2ZBWVF6OVVoNmNDR1daSWxac0JRWXk3MTVnN3g1VVh3?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PlayStation Store, i Saldi di gennaio sono iniziati: sconti fino al 75% SpazioGames",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T10:27:18+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sconti invernali PS Store: tornano le Gift Card PlayStation Store in offerta su Instant Gaming",
+   "url": "https://multiplayer.it/notizie/sconti-invernali-ps-store-tornano-gift-card-playstation-store-offerta-instant-gaming.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Su Instant Gaming tornano disponibili le Gift Card PlayStation Store da 10, 60, 80, 100 e 150 euro, esenti da IVA e utili per risparmiare ulteriormente sui saldi di fine anno appena iniziati.",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T10:27:16+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "Marvel's Wolverine ora consente di giocare anche con Logan a torso nudo",
    "url": "https://multiplayer.it/notizie/marvels-wolverine-ora-consente-di-giocare-anche-con-logan-a-torso-nudo.html",
@@ -2687,7 +2715,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-22T04:50:15+01:00",
+ "generato": "2026-12-22T10:27:19+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
