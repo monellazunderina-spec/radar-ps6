@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Marvel's Wolverine ora consente di giocare anche con Logan a torso nudo",
-  "ultimoControllo": "2026-12-22T02:47:58+01:00",
+  "ultimoControllo": "2026-12-22T04:50:15+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "35 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "37 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -140,15 +140,15 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "38 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -160,7 +160,7 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "8 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -460,6 +460,10 @@
    },
    {
     "quando": "2026-12-22T02:47:58+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T04:50:15+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2683,7 +2687,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-22T02:47:58+01:00",
+ "generato": "2026-12-22T04:50:15+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
