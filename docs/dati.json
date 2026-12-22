@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Fortnite continua a macinare numeri incredibili su PS5 e Xbox, nonostante GTA 6",
-  "ultimoControllo": "2026-12-22T20:09:52+01:00",
+  "novita": "Il remake di un gioco SEGA del 1996 arriva su PS5 e Xbox: Demo gratis senza PS Plus",
+  "ultimoControllo": "2026-12-22T23:22:10+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "13 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 6 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,19 +112,19 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "56 voci, 0 nuove"
+    "stato": "58 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,19 +140,19 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "18 voci, 1 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PlayStation oggi: 12 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -481,6 +481,10 @@
    {
     "quando": "2026-12-22T20:09:52+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T23:22:10+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-22T20:09:52+01:00"
@@ -628,6 +632,18 @@
    "tema": "sconti",
    "tag": "indiscrezione",
    "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Il remake di un gioco SEGA del 1996 arriva su PS5 e Xbox: Demo gratis senza PS Plus",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczJRZWJMRlFtanp4dXV3SEJOOGlvZ29QSlZSUlpNd0tPZGRMclB5a0dCS0JfWURTMHVzc1FCajFpLVE4XzRWaHY1OTJtSndsYnVkelByNFFIWmRmSGlBcUV4MDVOd1p2RjdWMlRXcVhlb0FoMEZpaUh3aWU0RG9uVEFkYmpNeE9sRVFwaDBNb0p6aEpha1c1WXlzNWI5ZVNveVZRYQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Il remake di un gioco SEGA del 1996 arriva su PS5 e Xbox: Demo gratis senza PS Plus Everyeye.it",
+   "data": "2026-12-21",
+   "trovata": "2026-12-22T23:22:09+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
    "avviso": "sera"
   },
   {
@@ -2847,7 +2863,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-22T20:09:52+01:00",
+ "generato": "2026-12-22T23:22:10+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
