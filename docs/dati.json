@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation Store: gli Sconti di Gennaio sono disponibili per tutti, da oggi",
-  "ultimoControllo": "2026-12-21T23:30:26+01:00",
+  "novita": "Marvel's Wolverine ora consente di giocare anche con Logan a torso nudo",
+  "ultimoControllo": "2026-12-22T02:47:58+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "38 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "35 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,11 +156,11 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "11 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
@@ -168,11 +168,11 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -457,11 +457,27 @@
    {
     "quando": "2026-12-21T23:30:26+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T02:47:58+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-21T20:22:53+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Marvel's Wolverine ora consente di giocare anche con Logan a torso nudo",
+   "url": "https://multiplayer.it/notizie/marvels-wolverine-ora-consente-di-giocare-anche-con-logan-a-torso-nudo.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Un \"importante\" aggiornamento a Marvel's Wolverine consente ora di utilizzare il protagonista del gioco in tenuta semi-nudista, consentendo di ammirare il petto villoso del super-eroe.",
+   "data": "2026-12-21",
+   "trovata": "2026-12-22T02:47:55+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "PlayStation Store: gli Sconti di Gennaio sono disponibili per tutti, da oggi",
    "url": "https://multiplayer.it/notizie/playstation-store-gli-sconti-di-gennaio-sono-disponibili-per-tutti-da-oggi.html",
@@ -2667,7 +2683,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-21T23:30:26+01:00",
+ "generato": "2026-12-22T02:47:58+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
