@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "I saldi delle feste sul PlayStation Store scontano migliaia di titoli fino al 90%",
-  "ultimoControllo": "2026-12-22T18:08:38+01:00",
+  "novita": "Fortnite continua a macinare numeri incredibili su PS5 e Xbox, nonostante GTA 6",
+  "ultimoControllo": "2026-12-22T20:09:52+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "12 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "13 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "44 voci, 2 nuove, 8 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 6 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "58 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "56 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -128,7 +128,7 @@
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "9 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "16 voci, 2 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "24 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "13 voci, 0 nuove, 4 da siti sconosciuti"
+    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PlayStation’s Official Update On PS6 Release Plans Leaves Gamers…»",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 12 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 21/12 alle 20:22, con 5 novità",
+  "riassuntoEsito": "inviato il 22/12 alle 20:09, con 12 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -477,11 +477,27 @@
    {
     "quando": "2026-12-22T18:08:38+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T20:09:52+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-21T20:22:53+01:00"
+  "ultimoRiassunto": "2026-12-22T20:09:52+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Fortnite continua a macinare numeri incredibili su PS5 e Xbox, nonostante GTA 6",
+   "url": "https://multiplayer.it/notizie/fortnite-continua-a-macinare-numeri-incredibili-su-ps5-e-xbox-nonostante-gta-6.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Stando alle stime effettuate da Alinea Analytics, Fortnite continua a totalizzare numeri incredibili su PS5 e Xbox: lo dimostrano le cifre di dicembre.",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T20:09:49+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "I saldi delle feste sul PlayStation Store scontano migliaia di titoli fino al 90%",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNm9WLTNVY1RjdmJodVFvQTQ4b1hSVjd6dHluY0U0Z2JweWdaWkQ3b1pwenB3ZFpDMnYzMVdtbFVZWkxISVJZSF9HSWplUE5yUnVqT3pzTnQtbEFaRVROSi10b2ZxNVhGQ1dEWDA1SkpNUExkd005OXYwZFpaRk9IQWxWc3doQldUTlpqRWlxR0owdkhMelpLRGstRlZjdkdVY3EwRG9lREdLcDVQaUhVTTFsUmRiZWJMY2tfajQ4Y0hVUQ?oc=5",
@@ -2831,7 +2847,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-22T18:08:38+01:00",
+ "generato": "2026-12-22T20:09:52+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
