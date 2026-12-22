@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Giochi PS5 in uscita a gennaio 2027",
-  "ultimoControllo": "2026-12-22T12:21:22+01:00",
+  "novita": "I saldi delle feste sul PlayStation Store scontano migliaia di titoli fino al 90%",
+  "ultimoControllo": "2026-12-22T18:08:38+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "37 voci, 0 nuove"
+    "stato": "44 voci, 2 nuove, 8 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,19 +116,19 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "56 voci, 0 nuove"
+    "stato": "58 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -144,35 +144,35 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "41 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "16 voci, 2 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "20 voci, 1 nuove"
+    "stato": "24 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 1 nuove"
+    "stato": "13 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PlayStation’s Official Update On PS6 Release Plans Leaves Gamers…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -473,11 +473,99 @@
    {
     "quando": "2026-12-22T12:21:22+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-22T18:08:38+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-21T20:22:53+01:00"
  },
  "notizie": [
+  {
+   "titolo": "I saldi delle feste sul PlayStation Store scontano migliaia di titoli fino al 90%",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNm9WLTNVY1RjdmJodVFvQTQ4b1hSVjd6dHluY0U0Z2JweWdaWkQ3b1pwenB3ZFpDMnYzMVdtbFVZWkxISVJZSF9HSWplUE5yUnVqT3pzTnQtbEFaRVROSi10b2ZxNVhGQ1dEWDA1SkpNUExkd005OXYwZFpaRk9IQWxWc3doQldUTlpqRWlxR0owdkhMelpLRGstRlZjdkdVY3EwRG9lREdLcDVQaUhVTTFsUmRiZWJMY2tfajQ4Y0hVUQ?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "I saldi delle feste sul PlayStation Store scontano migliaia di titoli fino al 90% Notebookcheck.it",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:36+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sconti di Gennaio su PlayStation Store: otto giochi PS5 da recuperare, tra GDR e horror",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0lqaDdyenIyNGtDSEJwSlhCMVJGTVJIR2VfWGlkaHNnTHk0cDVLdkxYX3JHVy12cmN6ajY4b3U1SVpud0tkcnBJdlYyTmJvUnZhdXBBbFkzVzB3NXdiVnRkSEJsZ1ZJNzJRNVUzQVdDRk9SSjE4WUljVkwxTG1yZ08xdm1vbU4wSU5PQkJwV3NaejNJWGZOVUJjN0YxR2Z5TVJR?oc=5",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Sconti di Gennaio su PlayStation Store: otto giochi PS5 da recuperare, tra GDR e horror Multiplayer.it",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:36+01:00",
+   "tema": "sconti",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marvel's Wolverine si aggiorna: aggiunta la skin di Logan a petto nudo",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMi1uUVlpMUJRMTJyc2ktNzVJTjNXZzJXUEgzRHdicXl5WGZnSVQ2VmxsRFdQekdqV3BTaF9yRjB1Rm9DY3R6TXpLaHBuYzFIWjJweUUtNm91dVE0Ykx1b1VqeW1pOS1uUUtrbDZFZ0w2REdsV0g2Z1h4MlBjZmQxa2dUMFh0QU1yUDhMY1lZZXdLMFQwaUpwM0RRNHJTZVBQci12Mw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Marvel's Wolverine si aggiorna: aggiunta la skin di Logan a petto nudo Everyeye.it",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:36+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus Extra chiude il 2026 con tre giochi già disponibili in Italia",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTmswa0h0a09oQ3NzSFhkUVpsY2RxbWlCdEx2NlRKMDNoTWplbGFCVUFXNmxCTXl6eW5PWHI1aFd1aVNnZkdmYk9pd09IN1MxVnY2SXBONXZOY3Bqd1FWWmxIOXVKTEROeXlVU0dubldadEtoZTBhM2FIQ1MzOEg3R3BPNzFCYlpnTGNSUEZiLU1lX1lkUFJVNlE5b1BoYndEbE5MWHotOA?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "PS Plus Extra chiude il 2026 con tre giochi già disponibili in Italia SpazioGames",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:35+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "10 classici PlayStation Plus aggiunti nel 2026 che vale la pena riscoprire",
+   "url": "https://blog.it.playstation.com/2026/12/22/10-classici-playstation-plus-aggiunti-nel-2026-che-vale-la-pena-riscoprire/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Il catalogo dei giochi classici di PlayStation Plus è ricco di grandi nomi, perle nascoste e classici senza tempo, e le aggiunte del 2026 hanno contribuito ad ampliare ulteriormente questo numero. Mentre ci avviciniamo alla fine dell'anno, cogliamo…",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:33+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation’s Official Update On PS6 Release Plans Leaves Gamers Relieved",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU3hROWdtX1kwVUxENGxhU29fV0x3SF9uN0l6T0NLZkt6LVlEc2pGZWtuT1EyeHNWSVFiU1hCemN1cG1STURyX2UxTXNTcXRxeE91VmpJODB3bk5teFFvZDRja2VnRzdHM2RtWHF1WGYwRE9Eb1pFWXNFazBqQi1NRkJGQ1JaUQ?oc=5",
+   "fonte": "ScreenRant",
+   "riassunto": "PlayStation’s Official Update On PS6 Release Plans Leaves Gamers Relieved ScreenRant",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:31+01:00",
+   "tema": "ps6",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony Patent Suggests How PS6 Controller Could Achieve Negative Latency",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94WE9YNzczSVU4Y1dJa2dFcGlqZ1k3S0RhTmVNZlpneW1sU2ZxalN5REtiR0hrRHJrY1ljQ2FlVmdOTUFISmxlRnJUTXp2M24xeTdTbmdUc19VSkZGdFpTWHEwNlAxcmlrQzBOOQ?oc=5",
+   "fonte": "Insider Gaming",
+   "riassunto": "Sony Patent Suggests How PS6 Controller Could Achieve Negative Latency Insider Gaming",
+   "data": "2026-12-22",
+   "trovata": "2026-12-22T18:08:31+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Giochi PS5 in uscita a gennaio 2027",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3OVpKSUZLcG1VVUtVVTJyNFFiT1pRdVdVejJiR1ZRZnhyUkVlemtqb2EzUGRvZXRDTFNkUWJlM1pac0pJbDIwSkNRcXI3bWYxWlFza3hDMFplOWtDMG9hUG5EZnZLc2w0Nms4emcwMWpsUWxfWjNLQmp4MA?oc=5",
@@ -2743,7 +2831,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-22T12:21:22+01:00",
+ "generato": "2026-12-22T18:08:38+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
