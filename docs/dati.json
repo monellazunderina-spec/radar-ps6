@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime",
-  "ultimoControllo": "2026-12-23T19:08:32+01:00",
+  "novita": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+  "ultimoControllo": "2026-12-23T21:34:36+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,11 +104,11 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "52 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 1 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "23 voci, 1 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PlayStation oggi: 6 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -509,11 +509,27 @@
    {
     "quando": "2026-12-23T19:08:32+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-23T21:34:36+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSGlYSEotNkF4c2tFcC1fQVNfWHVVZ1o5YXRFakVTLTQxVXNkZXZNOTFfdXBmakE4U0ZHS0NzN2dUczI0OGV5NE1kQk8tTTVLTHJKZ2VGdUVhdVVnLTR2c0hNcHRJa2Z6ZnRPTnFfbGc3YXNMX3VxNU80Uzg0S2p0b2pwWlU3Vm4wY3Vhd2x3a2YwVTZwaFhUTHktOWVhbGxnT3Vmd0xBRmRZR1YtMmhrT1JQMkN4QmhEM09YWDBmWlNjUQ?oc=5",
+   "fonte": "PlayStation.Blog",
+   "riassunto": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today PlayStation.Blog",
+   "data": "2026-12-23",
+   "trovata": "2026-12-23T21:34:29+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFBLdlVoOThjQmRHemQ1RF9DVnhaMThRN05EZ1hTb0NPcnhnQS1BNmlEWHBoS0ZYZXUzYnNOS1RRdTVMNlVfbXJzUTN1c2E5Sy1wZm1TRDc5bW5HXzd0cVlsZDNhQzRaTVlWSXhqVjREekMtbHBtWktRNGZLSWVDd3I4OFhYS3p0bEN6eWZSdFJOeE9UbXJUblh6SEpXRkZ3LVdsejVvMlJMSjh4TEtj?oc=5",
@@ -2959,7 +2975,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-23T19:08:32+01:00",
+ "generato": "2026-12-23T21:34:36+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
