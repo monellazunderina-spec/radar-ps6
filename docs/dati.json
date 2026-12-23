@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "I giocatori di Marathon sono più soddisfatti che mai grazie al PvE introdotto con Simbiosi, stando ai dati di Bungie",
-  "ultimoControllo": "2026-12-23T11:45:59+01:00",
+  "novita": "Il controller di PlayStation 6 avrà latenza negativa? Spunta un brevetto",
+  "ultimoControllo": "2026-12-23T15:49:22+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "13 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "53 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "57 voci, 0 nuove"
+    "stato": "56 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
-   },
-   {
-    "nome": "TrendForce (via Google News)",
     "stato": "30 voci, 0 nuove"
    },
    {
+    "nome": "TrendForce (via Google News)",
+    "stato": "31 voci, 0 nuove"
+   },
+   {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 1 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "16 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "20 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "22 voci, 2 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Il controller di PlayStation 6 avrà latenza negativa? Spunta un…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -501,11 +501,27 @@
    {
     "quando": "2026-12-23T11:45:59+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-23T15:49:22+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-22T20:09:52+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Il controller di PlayStation 6 avrà latenza negativa? Spunta un brevetto",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlF3ZWRBLWZVUFZZc3ZabzU0WUpva1pkQl9zVl9hdXMyVko0WHRmQi01YzhLcU9NVWxZYnQ5VWdpY01WTjJfc0h4dHFqSVdvaElwd2FtS0NQaWFLU2J5MmdXeDhpUkgxTzhzVXJkbG13NVF2RGtvODIxamM5V2lnRWdUdUc0M0RJUnVVOUIxWS1GcnJkaGp6NndmX2ZCcDlCWW00RkEyTzZUZw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Il controller di PlayStation 6 avrà latenza negativa? Spunta un brevetto Everyeye.it",
+   "data": "2026-12-23",
+   "trovata": "2026-12-23T15:49:08+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Le esclusive PS5 del 2026 hanno deluso le aspettative?",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX3NnVXpzOXhQem5JU09wQ3o3TGN6R1l3V2NTMVdKN29aOWxxcndFOVFIbzJCNjZSZUdPZWRHMTAzTkJ6NFlKRFRwZVdtN0hIbnB1cU1QYk83ZjNKblp2VmRpS29mYW1IMkRRX1owaTNpbW5kbHNqdHdtZ0tyVm1Sc2lTWnJ0NG9q?oc=5",
@@ -2927,7 +2943,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-23T11:45:59+01:00",
+ "generato": "2026-12-23T15:49:22+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
