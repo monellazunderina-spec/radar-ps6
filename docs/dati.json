@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Il controller di PlayStation 6 avrà latenza negativa? Spunta un brevetto",
-  "ultimoControllo": "2026-12-23T15:49:22+01:00",
+  "novita": "Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime",
+  "ultimoControllo": "2026-12-23T19:08:32+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "13 voci, 1 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "53 voci, 0 nuove, 4 da siti sconosciuti"
+    "stato": "52 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "56 voci, 0 nuove"
+    "stato": "57 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,15 +156,15 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "20 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "23 voci, 1 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Il controller di PlayStation 6 avrà latenza negativa? Spunta un…»",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 6 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 22/12 alle 20:09, con 12 novità",
+  "riassuntoEsito": "inviato il 23/12 alle 19:08, con 6 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -505,11 +505,27 @@
    {
     "quando": "2026-12-23T15:49:22+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-23T19:08:32+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-22T20:09:52+01:00"
+  "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNFBLdlVoOThjQmRHemQ1RF9DVnhaMThRN05EZ1hTb0NPcnhnQS1BNmlEWHBoS0ZYZXUzYnNOS1RRdTVMNlVfbXJzUTN1c2E5Sy1wZm1TRDc5bW5HXzd0cVlsZDNhQzRaTVlWSXhqVjREekMtbHBtWktRNGZLSWVDd3I4OFhYS3p0bEN6eWZSdFJOeE9UbXJUblh6SEpXRkZ3LVdsejVvMlJMSjh4TEtj?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime IGN Italia",
+   "data": "2026-12-23",
+   "trovata": "2026-12-23T19:08:30+01:00",
+   "tema": "plus",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Il controller di PlayStation 6 avrà latenza negativa? Spunta un brevetto",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSlF3ZWRBLWZVUFZZc3ZabzU0WUpva1pkQl9zVl9hdXMyVko0WHRmQi01YzhLcU9NVWxZYnQ5VWdpY01WTjJfc0h4dHFqSVdvaElwd2FtS0NQaWFLU2J5MmdXeDhpUkgxTzhzVXJkbG13NVF2RGtvODIxamM5V2lnRWdUdUc0M0RJUnVVOUIxWS1GcnJkaGp6NndmX2ZCcDlCWW00RkEyTzZUZw?oc=5",
@@ -2943,7 +2959,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-23T15:49:22+01:00",
+ "generato": "2026-12-23T19:08:32+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
