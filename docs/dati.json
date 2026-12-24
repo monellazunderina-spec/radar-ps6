@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
-  "ultimoControllo": "2026-12-24T17:21:58+01:00",
+  "ultimoControllo": "2026-12-24T20:10:34+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "46 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "48 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -148,7 +148,7 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,23 +156,23 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Sony could eliminate latency in a future PS6 controller, and…»",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 6 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 23/12 alle 19:08, con 6 novità",
+  "riassuntoEsito": "inviato il 24/12 alle 20:10, con 6 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -537,9 +537,13 @@
    {
     "quando": "2026-12-24T17:21:58+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-24T20:10:34+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
+  "ultimoRiassunto": "2026-12-24T20:10:34+01:00"
  },
  "notizie": [
   {
@@ -3071,7 +3075,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-24T17:21:58+01:00",
+ "generato": "2026-12-24T20:10:34+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
