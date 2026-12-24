@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Le scansioni effettuate dagli utenti rilevano unità di memoria molto usurate in nuove console portatili per il retrogaming di marchi popolari",
-  "ultimoControllo": "2026-12-24T12:53:28+01:00",
+  "novita": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
+  "ultimoControllo": "2026-12-24T17:21:58+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "46 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 1 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "54 voci, 0 nuove"
+    "stato": "55 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "38 voci, 0 nuove"
+    "stato": "39 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,27 +152,27 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "26 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony could eliminate latency in a future PS6 controller, and…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -533,11 +533,27 @@
    {
     "quando": "2026-12-24T12:53:28+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-24T17:21:58+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVTBBajhtbHVKbUUxMjdjYlZMU1lUenpCUl9vRHJPekR4LXhjZjFOTV9sOVdxUDZEQlBrLVQxZENnQ3dwY0dpOWVxRGdSclhlUEJIcVVfY2FJUkVqU2V6U1lWeTJRVDJWckFKSy10UEhTZTJ6YW1HUllWNG5hN0xOSHFvWW9VRl9rWjdzY1ZiTjVDdXBYVVlkdUhIcFB5dDN3T0tBQTJpQ3BGcUMycGtzSTBhenRvNWZsVmotRU53cUtGU0cwMzlxNmJmS2dzWEJZc2I4THdmcC1acENwcWFXN0lWVTFuT2kxUklLZDRpeE56dVkxNVZQcmc5V3NEci1xVFVv?oc=5",
+   "fonte": "TechRadar",
+   "riassunto": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold TechRadar",
+   "data": "2026-12-24",
+   "trovata": "2026-12-24T17:21:44+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Elden Ring Nightreign per PS5 è in sconto al 50%: un roguelite cooperativo",
    "url": "https://multiplayer.it/notizie/elden-ring-nightreign-per-ps5-e-in-sconto-al-50-un-roguelite-cooperativo.html",
@@ -3055,7 +3071,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-24T12:53:28+01:00",
+ "generato": "2026-12-24T17:21:58+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
