@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Naughty Dog contro Naughty Cat: è finalmente pace tra cani e gatti",
-  "ultimoControllo": "2026-12-24T04:41:31+01:00",
+  "novita": "Naughty Dog contro Naughty Cat: la singolare battaglia dei marchi che racconta il valore dell'identità nel gaming",
+  "ultimoControllo": "2026-12-24T09:42:14+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "Nessun preordine"
+    "stato": "da controllare (risposta 403)"
    },
    {
     "nome": "Amazon.it",
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "49 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "58 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "7 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,42 +144,42 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "36 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "27 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "24 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "29 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "non raggiungibile: risposta 503"
+    "stato": "20 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "nessun segnale",
+    "stato": "da controllare (risposta 403)",
     "trovato": false,
     "compra": false
    }
@@ -525,11 +525,39 @@
    {
     "quando": "2026-12-24T04:41:31+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-24T09:42:14+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Naughty Dog contro Naughty Cat: la singolare battaglia dei marchi che racconta il valore dell'identità nel gaming",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEcTlTR1B5OUdYbUdVVnVyUGZzSkc0Q29wSE9OVDVweWhUTDcxNlhjUjJSRDRvNjhzVG5ZdlpUeG9FYVl5a1pkU2xlaFNESWNZVEN2QTRBOWdpYmY1c19Zek00anNiZw?oc=5",
+   "fonte": "CorriereNerd.it",
+   "riassunto": "Naughty Dog contro Naughty Cat: la singolare battaglia dei marchi che racconta il valore dell'identità nel gaming CorriereNerd.it",
+   "data": "2026-12-24",
+   "trovata": "2026-12-24T09:42:14+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "God of War Trilogy Remake: Kratos torna a sfidare gli dèi dell’Olimpo, ma quale Sparta ci aspetta?",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEclYyOWxWQXFTakFqYWJjbnk2RlhzSnNVQlk1WFZweW1Nam1UOGpYaVhNOTc0QVVJM2ZuZjNPanZ2VXRaejhSTXlveDJPaldTQ2psUVdOU1Jmb3dIRHVnb29TZVA?oc=5",
+   "fonte": "CorriereNerd.it",
+   "riassunto": "God of War Trilogy Remake: Kratos torna a sfidare gli dèi dell’Olimpo, ma quale Sparta ci aspetta? CorriereNerd.it",
+   "data": "2026-12-23",
+   "trovata": "2026-12-24T09:42:14+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Naughty Dog contro Naughty Cat: è finalmente pace tra cani e gatti",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ21HR3E0Y2c0Zm9CbUFoMzNMR0NkV09hbWl3UmlmOUxLd3BWcjZKMUt4ZWxnSXBjLWVoaGV4bzVOeTJuM0dhamxJM1JBQlpDV0pTdmREOTdVZTFEVDVDNlU1M0tpYkRiTFF2by0xcFFNWlhac244cFdwSk9BZGdpS2I1UFlWOEpTOEtB?oc=5",
@@ -2999,7 +3027,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-24T04:41:31+01:00",
+ "generato": "2026-12-24T09:42:14+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
