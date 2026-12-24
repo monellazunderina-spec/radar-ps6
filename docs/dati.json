@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Naughty Dog contro Naughty Cat: è finalmente pace tra cani e gatti",
-  "ultimoControllo": "2026-12-24T00:26:51+01:00",
+  "ultimoControllo": "2026-12-24T02:21:10+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "50 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,7 +112,7 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "56 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -168,11 +168,11 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "13 voci, 1 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -516,6 +516,10 @@
    },
    {
     "quando": "2026-12-24T00:26:51+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-24T02:21:10+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -2991,7 +2995,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-24T00:26:51+01:00",
+ "generato": "2026-12-24T02:21:10+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
