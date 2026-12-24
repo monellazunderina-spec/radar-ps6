@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Naughty Dog contro Naughty Cat: la singolare battaglia dei marchi che racconta il valore dell'identità nel gaming",
-  "ultimoControllo": "2026-12-24T09:42:14+01:00",
+  "novita": "Le scansioni effettuate dagli utenti rilevano unità di memoria molto usurate in nuove console portatili per il retrogaming di marchi popolari",
+  "ultimoControllo": "2026-12-24T12:53:28+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "58 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,11 +140,11 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,30 +156,30 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "29 voci, 2 nuove, 1 da siti sconosciuti"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -529,11 +529,39 @@
    {
     "quando": "2026-12-24T09:42:14+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-24T12:53:28+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-23T19:08:32+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Elden Ring Nightreign per PS5 è in sconto al 50%: un roguelite cooperativo",
+   "url": "https://multiplayer.it/notizie/elden-ring-nightreign-per-ps5-e-in-sconto-al-50-un-roguelite-cooperativo.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Tra le offerte di Amazon troviamo Elden Ring Nightreign per PS5 a prezzo scontato. Si tratta di un gioco cooperativo di FromSoftware con tantissimi contenuti a tema Elden Ring.",
+   "data": "2026-12-24",
+   "trovata": "2026-12-24T12:53:25+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Le scansioni effettuate dagli utenti rilevano unità di memoria molto usurate in nuove console portatili per il retrogaming di marchi popolari",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQS1dVejhaeU9SQzhPU0pUWHRTOEhKeU1EbVF2RWdXSXQ2dk41YURFS3VrNDJyTHlyZ2ZLMVF5MTY1djdjbkxGdmZzaTUtVXBodFZZdDMtYUxNV3VBbnFYSFFxVHBxVzZqOWpaSWhxUEtUVG9nQktRSExnTmY5cnJSY1pUb2FQMmtYMXVweUZMaFd3Q1dnWmQ3S2F6eXFsODlkZUgtN2M4MzNmTUpwUC1qU1dfUmlYOExISzhSUWVSLXltOTNxQmJtM0ZwQ0dFMi1sTTRzMjQ4ejBjdVJZdlZoZFd1TzVBUW1FOXcyQ1RVdl95Q0Q3Rzd3ajdLSUpIV21KZ2Foc1NKeG5YZzFYVjhHQ2JjOA?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Le scansioni effettuate dagli utenti rilevano unità di memoria molto usurate in nuove console portatili per il retrogaming di marchi popolari Notebookcheck.it",
+   "data": "2026-12-24",
+   "trovata": "2026-12-24T12:53:23+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Naughty Dog contro Naughty Cat: la singolare battaglia dei marchi che racconta il valore dell'identità nel gaming",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEcTlTR1B5OUdYbUdVVnVyUGZzSkc0Q29wSE9OVDVweWhUTDcxNlhjUjJSRDRvNjhzVG5ZdlpUeG9FYVl5a1pkU2xlaFNESWNZVEN2QTRBOWdpYmY1c19Zek00anNiZw?oc=5",
@@ -3027,7 +3055,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-24T09:42:14+01:00",
+ "generato": "2026-12-24T12:53:28+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
