@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
-  "ultimoControllo": "2026-12-25T07:52:11+01:00",
+  "novita": "Marvel Cosmic Invasion gratis per gli abbonati PlayStation Plus",
+  "ultimoControllo": "2026-12-25T11:15:08+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "53 voci, 0 nuove, 7 da siti sconosciuti"
+    "stato": "54 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "7 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,30 +156,30 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "20 voci, 1 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -557,11 +557,27 @@
    {
     "quando": "2026-12-25T07:52:11+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-25T11:15:08+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-24T20:10:34+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Marvel Cosmic Invasion gratis per gli abbonati PlayStation Plus",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzZURnBnYmFkT0VkemN2LU9WYVh6MFpOQlVheU14SmhsNzc0UzMwTllNdk55cWp1T3ctOHRJblJuYlNQS0tGV3h2MnltSElramk5QmVHRXpGMnozbng2cWhMbDQwcEZMOHJ1bkY2TlJhQ1hrRDNWWUVjS1cwMFNFMW1iNE5PWXdWdjZlSnpUVkZmdHQ4bk5DRQ?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marvel Cosmic Invasion gratis per gli abbonati PlayStation Plus SpazioGames",
+   "data": "2026-12-25",
+   "trovata": "2026-12-25T11:15:07+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVTBBajhtbHVKbUUxMjdjYlZMU1lUenpCUl9vRHJPekR4LXhjZjFOTV9sOVdxUDZEQlBrLVQxZENnQ3dwY0dpOWVxRGdSclhlUEJIcVVfY2FJUkVqU2V6U1lWeTJRVDJWckFKSy10UEhTZTJ6YW1HUllWNG5hN0xOSHFvWW9VRl9rWjdzY1ZiTjVDdXBYVVlkdUhIcFB5dDN3T0tBQTJpQ3BGcUMycGtzSTBhenRvNWZsVmotRU53cUtGU0cwMzlxNmJmS2dzWEJZc2I4THdmcC1acENwcWFXN0lWVTFuT2kxUklLZDRpeE56dVkxNVZQcmc5V3NEci1xVFVv?oc=5",
@@ -3091,7 +3107,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-25T07:52:11+01:00",
+ "generato": "2026-12-25T11:15:08+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
