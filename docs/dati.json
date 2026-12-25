@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Sony could eliminate latency in a future PS6 controller, and it’s all thanks to AI and magnets – but I’m not sold",
-  "ultimoControllo": "2026-12-25T03:25:00+01:00",
+  "ultimoControllo": "2026-12-25T07:52:11+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "Nessun preordine"
+    "stato": "da controllare (risposta 403)"
    },
    {
     "nome": "Amazon.it",
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "48 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "53 voci, 0 nuove, 7 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "60 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "39 voci, 0 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,22 +164,22 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "nessun segnale",
+    "stato": "da controllare (risposta 403)",
     "trovato": false,
     "compra": false
    }
@@ -552,6 +552,10 @@
    },
    {
     "quando": "2026-12-25T03:25:00+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-25T07:52:11+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3087,7 +3091,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-25T03:25:00+01:00",
+ "generato": "2026-12-25T07:52:11+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
