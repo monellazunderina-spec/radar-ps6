@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony",
-  "ultimoControllo": "2026-12-25T21:48:25+01:00",
+  "ultimoControllo": "2026-12-25T23:44:25+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "53 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "53 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -572,6 +572,10 @@
    },
    {
     "quando": "2026-12-25T21:48:25+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-25T23:44:25+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3143,7 +3147,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-25T21:48:25+01:00",
+ "generato": "2026-12-25T23:44:25+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
