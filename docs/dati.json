@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "I 10 peggiori videogiochi del 2026 secondo Metacritic: un'esclusiva PS5 e l'erede mancato di Bully guidano la classifica",
-  "ultimoControllo": "2026-12-25T16:05:00+01:00",
+  "novita": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony",
+  "ultimoControllo": "2026-12-25T18:38:14+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "55 voci, 0 nuove"
+    "stato": "55 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "34 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "18 voci, 1 nuove"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS5 e PS6: addio drifting degli analogici con il nuovo…» · inviata — «PlayStation oggi: 2 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 24/12 alle 20:10, con 6 novità",
+  "riassuntoEsito": "inviato il 25/12 alle 18:38, con 2 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -565,11 +565,27 @@
    {
     "quando": "2026-12-25T16:05:00+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-25T18:38:14+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-24T20:10:34+01:00"
+  "ultimoRiassunto": "2026-12-25T18:38:14+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV01QajFnQmhONmUxdUpLS0YzeUlWamVHWUxpVUU2UVhYQTV4aVpxenl1T05DbGQ2d3EtQV9Fdm1XMllUamZkLV90M0d5TE04QTBSb0Q5SFhHeXNjNnlPQm5BMU9nSVJRYldpeXMyR3NycVU0UUJMcHV6LXE5VTlOQUNtMlo1YS1HN0E4UVdMMXFUMkk2WFk3ZWdnSk5qTEt2cS1SaHVsbHNaSEk?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony Everyeye.it",
+   "data": "2026-12-25",
+   "trovata": "2026-12-25T18:37:54+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "I 10 peggiori videogiochi del 2026 secondo Metacritic: un'esclusiva PS5 e l'erede mancato di Bully guidano la classifica",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOa0ZkVzhMZjlXeFlvaDNLVS1ZeTNpZ3lUZHVibnZ5RjZQTTVHTmVPdWFxQjJ0WEl5a3o2ZDVmU3NrejR3SVJPQTJSNUNBb3pMeTFpV3FPV2lwTV9ON0ItM1RRTW9zbDlicXhmdGIyZmVwQUlMb3d5a3VqckZJSl9lWlBwT25KUGJmRU1qQzFlQ2VWeUN0VGZLd3BJajd1eTZuZm5wQ2ZIWFRxMThVZGpWUTc5UUNJLUtTUTU1VFVGWFc2WHhLVXhEdjhZVjcwU244OFdJZ1RTY1dqeXBZblVoMG5lVGlJc3plLVUxWXdyQmh1c2piSXE0b3RYbnJnZTk4djhvV0pB?oc=5",
@@ -3123,7 +3139,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-25T16:05:00+01:00",
+ "generato": "2026-12-25T18:38:14+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
