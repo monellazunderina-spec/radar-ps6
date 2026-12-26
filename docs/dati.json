@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony",
-  "ultimoControllo": "2026-12-25T23:44:25+01:00",
+  "novita": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps",
+  "ultimoControllo": "2026-12-26T02:35:53+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "53 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "5 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "34 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -577,11 +577,27 @@
    {
     "quando": "2026-12-25T23:44:25+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-26T02:35:53+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-25T18:38:14+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMXFnbk9GQWl1Y2tXLUl0eFk4R084U0NvazlPMEhSSlNkOGFOanA4a01iY0VsTFRRTVl2SU1qUTE3RUpXbXBRSHBkbkdWaFJvZDJkaktRM0dGQl9YYUhEQUJGRjY0OXpjNHhNaWJyNkJ2bnpPbTZDZzVHazRETXkxYlhjQTZxcEVGcGowNDBEbmNCdm81M0tkcGgxRVV5QjdneVBmYVhsenlCUWptQ3h6dzAzT3EtM01SMVJxRU1yazJtWFAtb3V4eDlGVlFHaWZEUzM1NXg4YkluQUZ5aEtRSDVCejI3UWRrdnZualNQd28?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps Notebookcheck.it",
+   "data": "2026-12-26",
+   "trovata": "2026-12-26T02:35:49+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "PS5 e PS6: addio drifting degli analogici con il nuovo DualSense? Le ultime da un brevetto di Sony",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV01QajFnQmhONmUxdUpLS0YzeUlWamVHWUxpVUU2UVhYQTV4aVpxenl1T05DbGQ2d3EtQV9Fdm1XMllUamZkLV90M0d5TE04QTBSb0Q5SFhHeXNjNnlPQm5BMU9nSVJRYldpeXMyR3NycVU0UUJMcHV6LXE5VTlOQUNtMlo1YS1HN0E4UVdMMXFUMkk2WFk3ZWdnSk5qTEt2cS1SaHVsbHNaSEk?oc=5",
@@ -3147,7 +3163,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-25T23:44:25+01:00",
+ "generato": "2026-12-26T02:35:53+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
