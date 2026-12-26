@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "The Last of Us Part I al 64% in meno, solo 21€ per sopravvivere con Joel ed Ellie",
-  "ultimoControllo": "2026-12-26T21:46:22+01:00",
+  "novita": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista",
+  "ultimoControllo": "2026-12-27T00:57:48+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "55 voci, 0 nuove"
+    "stato": "54 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,15 +112,15 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove"
+    "stato": "64 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,19 +144,19 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "31 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "8 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6 potrebbe costare meno del previsto: Sony potrebbe accettare…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -609,11 +609,27 @@
    {
     "quando": "2026-12-26T21:46:22+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-27T00:57:48+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-26T20:38:55+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTlsNzJBaEdzODdqOE5oRmJlaDFqZ0pLdWhTc0hILWJvUXZwRTZ2Y3NPOXVMRS1NMVhaSTBxaVJycmFtZ0FfUDZfNDlkU3U5V25xSVhaSmhzczZTRVAxeVM5WWhoTld6eWFDcG9YcWhzcXgyR2xOTEFpTE9lZVU3R0R3Qms3dnpyeVFrNm1WbGdsVnNGVnFwVUZla0h4dWJHUHV2Ykk1TXZ0Wmx4VEFNOEVqSXpxaENVc3pSOUVvTVdKRENValg5UVZZd2VWbnJTM0d1dHVFekg?oc=5",
+   "fonte": "Multiplayer.it",
+   "riassunto": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista Multiplayer.it",
+   "data": "2026-12-26",
+   "trovata": "2026-12-27T00:57:41+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "The Last of Us Part I al 64% in meno, solo 21€ per sopravvivere con Joel ed Ellie",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbnl3b25Gald3b2hBSF9uWEtvUkRYQm5NYVV6SkQwck1VNnc5RTE1QndwREg4aFhlVDJVQklIZDh0TWpvN3IyeDlRNUNZM0d1VkhOZkdYT2ljNnFBQ1B5LVkwMTE4S0F2VkFlRG1GQS1KbmJ4LU1HSU9PcmtYV1dIU3B2OXgxZFE0MkJOTGVUTzRrekxlTU5WQVJmV2dITDRTMlRKVzFDOU92WEcwVkF6WlpBc1Q3MVE?oc=5",
@@ -3215,7 +3231,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-26T21:46:22+01:00",
+ "generato": "2026-12-27T00:57:48+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
