@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps",
-  "ultimoControllo": "2026-12-26T17:15:17+01:00",
+  "novita": "PS6 might not be as expensive as you'd think at launch, analyst predicts, expecting Sony to \"lock in its most engaged players\"",
+  "ultimoControllo": "2026-12-26T20:38:55+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "57 voci, 0 nuove"
+    "stato": "56 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "65 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -132,7 +132,7 @@
    },
    {
     "nome": "PlayStation Blog",
-    "stato": "non raggiungibile: risposta 502"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Video Games Chronicle",
@@ -152,11 +152,11 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "8 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6 might not be as expensive as you'd think at launch, analyst…» · inviata — «PlayStation oggi: 1 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 25/12 alle 18:38, con 2 novità",
+  "riassuntoEsito": "inviato il 26/12 alle 20:38, con 1 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -601,11 +601,27 @@
    {
     "quando": "2026-12-26T17:15:17+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-26T20:38:55+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-25T18:38:14+01:00"
+  "ultimoRiassunto": "2026-12-26T20:38:55+01:00"
  },
  "notizie": [
+  {
+   "titolo": "PS6 might not be as expensive as you'd think at launch, analyst predicts, expecting Sony to \"lock in its most engaged players\"",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU0ZXdGtvR0lrdE10eUdrTThsU0ZubzNNcVdsWnpzMWVZLVNYU0d6ZW96d3Zldzc0cG9qZFg2MVRzYV9KVURVR1lkb2hkNEJkbjE5Z3lkTy13Nk1UaDRlS1FPVmdWNmRoa3R6czBVOHVoMjB5T1VQSzhXdnRJSjdXaUZxVzFDTm44OUFKS2Jqa2xnNFNxdkxYZGwwcGFWcU9ndDlpbERfcWdFdXZqQ2djVEJaUmVKbE9iOEZlZUlkQlVUSHdkZS1GQjFzeEpWdWpITTVCTWVvMzgzOXlWdnlfMHpuQ1BYbDV2N1NFZ3FxSnY2WHZib0E?oc=5",
+   "fonte": "GamesRadar+",
+   "riassunto": "PS6 might not be as expensive as you'd think at launch, analyst predicts, expecting Sony to \"lock in its most engaged players\" GamesRadar+",
+   "data": "2026-12-26",
+   "trovata": "2026-12-26T20:38:48+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMXFnbk9GQWl1Y2tXLUl0eFk4R084U0NvazlPMEhSSlNkOGFOanA4a01iY0VsTFRRTVl2SU1qUTE3RUpXbXBRSHBkbkdWaFJvZDJkaktRM0dGQl9YYUhEQUJGRjY0OXpjNHhNaWJyNkJ2bnpPbTZDZzVHazRETXkxYlhjQTZxcEVGcGowNDBEbmNCdm81M0tkcGgxRVV5QjdneVBmYVhsenlCUWptQ3h6dzAzT3EtM01SMVJxRU1yazJtWFAtb3V4eDlGVlFHaWZEUzM1NXg4YkluQUZ5aEtRSDVCejI3UWRrdnZualNQd28?oc=5",
@@ -3183,7 +3199,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-26T17:15:17+01:00",
+ "generato": "2026-12-26T20:38:55+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
