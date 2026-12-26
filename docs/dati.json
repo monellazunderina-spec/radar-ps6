@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Un dipendente di GameStop critica il prezzo di $1400 della PS5 Pro e le prestazioni della console con GTA 6 a 30 fps",
-  "ultimoControllo": "2026-12-26T16:11:32+01:00",
+  "ultimoControllo": "2026-12-26T17:15:17+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,11 +104,11 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "57 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "57 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "64 voci, 0 nuove"
+    "stato": "65 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -132,7 +132,7 @@
    },
    {
     "nome": "PlayStation Blog",
-    "stato": "10 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 502"
    },
    {
     "nome": "Video Games Chronicle",
@@ -152,7 +152,7 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "14 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -168,11 +168,11 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "7 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -596,6 +596,10 @@
    },
    {
     "quando": "2026-12-26T16:11:32+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-26T17:15:17+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3179,7 +3183,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-26T16:11:32+01:00",
+ "generato": "2026-12-26T17:15:17+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
