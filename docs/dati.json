@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
-  "ultimoControllo": "2026-12-28T00:10:49+01:00",
+  "ultimoControllo": "2026-12-28T00:42:40+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "18 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "52 voci, 1 nuove, 3 da siti sconosciuti"
+    "stato": "51 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "66 voci, 0 nuove"
+    "stato": "67 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Do We Really Need PS6 or XBOX Project Helix in 2027?»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -644,6 +644,10 @@
    },
    {
     "quando": "2026-12-28T00:10:49+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-28T00:42:40+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3347,7 +3351,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-28T00:10:49+01:00",
+ "generato": "2026-12-28T00:42:40+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
