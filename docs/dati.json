@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista",
-  "ultimoControllo": "2026-12-27T07:24:00+01:00",
+  "ultimoControllo": "2026-12-27T08:01:41+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,11 +104,11 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "64 voci, 0 nuove"
+    "stato": "65 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "6 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -160,11 +160,11 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    }
   ],
   "sentinelle": [
@@ -620,6 +620,10 @@
    },
    {
     "quando": "2026-12-27T07:24:00+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-27T08:01:41+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3239,7 +3243,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-27T07:24:00+01:00",
+ "generato": "2026-12-27T08:01:41+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
