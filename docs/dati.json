@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista",
-  "ultimoControllo": "2026-12-27T08:01:41+01:00",
+  "novita": "Sony could subsidize PS6 to keep prices reasonable, analyst predicts",
+  "ultimoControllo": "2026-12-27T14:52:35+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "14 voci, 0 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "54 voci, 1 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "65 voci, 0 nuove"
+    "stato": "67 voci, 1 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 2 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "30 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "4 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "14 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "23 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Sony could subsidize PS6 to keep prices reasonable, analyst…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -625,11 +625,63 @@
    {
     "quando": "2026-12-27T08:01:41+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-27T14:52:35+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-26T20:38:55+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Intergalactic potrebbe diventare il grande lancio PS5 dell'autunno 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbF9QNFpWbmxCX2kzMm1CLUw4Q2lNVi1ZTDZEdmNpemVaMm1aLUNoVldvMUx6UXF0Ry1jbFM5YmNrU1lPa0h0b3RuMVRkUHdsdVh4c3l1XzBLYWhFT0hhZkpjYzU4RW4wTUlScTZ0aWpSQmlxTmp4d0Z1YTZHRXNNYnlid0R3R2pB?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Intergalactic potrebbe diventare il grande lancio PS5 dell'autunno 2027 Everyeye.it",
+   "data": "2026-12-27",
+   "trovata": "2026-12-27T14:52:34+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Intergalactic: The Heretic Prophet potrebbe uscire nel 2027, secondo un'indiscrezione",
+   "url": "https://multiplayer.it/notizie/intergalactic-the-heretic-prophet-potrebbe-uscire-nel-2027-secondo-unindiscrezione.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Il nuovo gioco di Naughty Dog, prima proprietà intellettuale originale dello studio dopo diversi anni dedicati a The Last of Us, sarebbe atteso per l'autunno del 2027.",
+   "data": "2026-12-27",
+   "trovata": "2026-12-27T14:52:32+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "È pace tra Naughty Dog e Naughty Cat, Sony ha trovato l'accordo",
+   "url": "https://multiplayer.it/notizie/e-pace-tra-naughty-dog-e-naughty-cat-sony-ha-trovato-laccordo.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Si è conclusa con un compromesso la controversia legale tra Sony e la società di Hong Kong Naughty Cat, accusata di utilizzare un marchio potenzialmente confondibile con quello di Naughty Dog.",
+   "data": "2026-12-27",
+   "trovata": "2026-12-27T14:52:32+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony could subsidize PS6 to keep prices reasonable, analyst predicts",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTVRb2J6QkZ2dkF1X01SbVVIS19UNF9nWE9pWEd0QnkxZFlGQmloMkZjWW5GOFMwcmJLWDhZMGRNa09wSEZEY0JsZTBLUVFCYjlVVWVyMVNvWlNTMlNBS2tadGp6SjlWVkpLWVdnbVdIaGhkR1haT3VmR05PR0hNZG10anY1Q1ZyLWU5cDMxRmdkUjEyZDF3emNPQmpEQ0tCSzJaeWdicy14eDFpbXJybTk2cG14OHc?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "Sony could subsidize PS6 to keep prices reasonable, analyst predicts TweakTown",
+   "data": "2026-12-27",
+   "trovata": "2026-12-27T14:52:28+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "PS6 potrebbe costare meno del previsto: Sony potrebbe accettare perdite maggiori al lancio, per un analista",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTlsNzJBaEdzODdqOE5oRmJlaDFqZ0pLdWhTc0hILWJvUXZwRTZ2Y3NPOXVMRS1NMVhaSTBxaVJycmFtZ0FfUDZfNDlkU3U5V25xSVhaSmhzczZTRVAxeVM5WWhoTld6eWFDcG9YcWhzcXgyR2xOTEFpTE9lZVU3R0R3Qms3dnpyeVFrNm1WbGdsVnNGVnFwVUZla0h4dWJHUHV2Ykk1TXZ0Wmx4VEFNOEVqSXpxaENVc3pSOUVvTVdKRENValg5UVZZd2VWbnJTM0d1dHVFekg?oc=5",
@@ -710,6 +762,18 @@
    "data": "2026-12-25",
    "trovata": "2026-12-25T11:15:07+01:00",
    "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "About 90% of GTA 6 PS5 players tracked by PSNProfiles haven't earned the final story trophy",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOHozbm0xc0k3TnBSdU5MWmVyRVprc2FHYmhVd050RnhqdHBkNG44YWNpeUtsNzhFa3JjSGo1NUZvTWgwRGtGaHFJOVNDZVpZckxFMkxVRTIzUmNfUWg1dkY2NWZDeXdZQ3ZnSjl6eWpHUnZHMm9ZN1d5YWhXcHlKdms5QzBVMnBEQ00xNjdaV3F5bl80Q3J0MUUzd0p2N2hDWXQtdlNlRXdvaFNNVm9uZWZOT2otOXNzckZqRVlZXzRPOFNDUUN5OVdLVk5JNlN0U1JCY1JOUk5tVHJ4WVFR?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "About 90% of GTA 6 PS5 players tracked by PSNProfiles haven't earned the final story trophy TweakTown",
+   "data": "2026-12-24",
+   "trovata": "2026-12-27T14:52:30+01:00",
+   "tema": "chip",
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "sera"
@@ -3243,7 +3307,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-27T08:01:41+01:00",
+ "generato": "2026-12-27T14:52:35+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
