@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
-  "ultimoControllo": "2026-12-28T04:11:12+01:00",
+  "ultimoControllo": "2026-12-28T07:01:18+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove, 7 da siti sconosciuti"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,35 +144,35 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "84 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "4 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "15 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 503"
    }
   ],
   "sentinelle": [
@@ -652,6 +652,10 @@
    },
    {
     "quando": "2026-12-28T04:11:12+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-28T07:01:18+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3355,7 +3359,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-28T04:11:12+01:00",
+ "generato": "2026-12-28T07:01:18+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
