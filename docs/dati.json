@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
-  "ultimoControllo": "2026-12-28T13:18:02+01:00",
+  "novita": "Da God of War a Intergalactic: il 2027 sarà un anno decisivo per PlayStation 5",
+  "ultimoControllo": "2026-12-28T17:18:36+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "21 voci, 2 nuove, 4 da siti sconosciuti"
+    "stato": "22 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "41 voci, 0 nuove, 5 da siti sconosciuti"
+    "stato": "42 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "14 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "60 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "95 voci, 0 nuove"
+    "stato": "97 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "10 voci, 1 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "6 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "19 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6 potrebbe costare meno del previsto? Sì, per un analista è…» · inviata — «PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati…»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -661,12 +661,40 @@
    {
     "quando": "2026-12-28T13:18:02+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-28T17:18:36+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-27T20:03:42+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Ghost of Yōtei gira su PC grazie a un porting dei fan",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzJrRHdObncwTXMzME44UG9UNXo4WXJ2VEdaZHdqTjFKS3pwMWE1eTZjWW5xVGRBcWJVblUwSkREZmdackE2UWlTLUJycGRsT25qb2FvZHlwWFY4VUpqS3VmcUNiREktNzNVdVhsQVNYUHZpdUZiNGpENWZxalJKVEkyWGhsMmxPRXRucnFVZnBXMEdkTlpfVQ?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Ghost of Yōtei gira su PC grazie a un porting dei fan SpazioGames",
+   "data": "2026-12-28",
+   "trovata": "2026-12-28T17:18:34+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Da God of War a Intergalactic: il 2027 sarà un anno decisivo per PlayStation 5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVGVLVm9XZXNTS2Fkckc0SXY3T2tZdUNrLTFYWld1eVhvTU8ybEtJeW1IREhfTkk2bE1PdG9LakFLX2M4d25ldUZERlBxN2FGWXhKcmwyMU1vcFFfZ2xxbW1aY3NycWwxaDd3YmdYaG5HZjJwUEk2cFY0NE5QNlJiZWlvMDVMaV9xWDU5VG00WHFxM3ZkcFkyQUJjSksyTGVFTF85Z2RjVExHbUtIeWNz?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Da God of War a Intergalactic: il 2027 sarà un anno decisivo per PlayStation 5 Everyeye.it",
+   "data": "2026-12-28",
+   "trovata": "2026-12-28T17:18:23+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "PlayStation Plus: nuovi giochi gratis di gennaio 2027 annunciati questa settimana",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVc1N1pYeFk0NUt2NTBMd0RpaURBQ0RpZ3dZUzFVdW92RGpTNmF5MktkWUFZWDZtQUZMQ3dYdXc0TktzbDFIMnoxWFlkbGZFSEdJVEFUc2tEWTh0Nks4dVJEOVZ0amdoalZhSWsybUxQRjQzTW1sYzVOY3BMX194aFZNM0VfWVN6dmFtbjJTTTJWaEh1NjBHR0pMTHlCU2taUXJvOEtid05mWkp1?oc=5",
@@ -3400,7 +3428,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-28T13:18:02+01:00",
+ "generato": "2026-12-28T17:18:36+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
