@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Da God of War a Intergalactic: il 2027 sarà un anno decisivo per PlayStation 5",
-  "ultimoControllo": "2026-12-28T17:18:36+01:00",
+  "novita": "PlayStation 6 Price Prediction Shared By Industry Analyst",
+  "ultimoControllo": "2026-12-28T23:54:40+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "22 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "22 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "42 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "42 voci, 1 nuove, 8 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "nessuna voce"
+    "stato": "3 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "14 voci, 1 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,15 +144,15 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "29 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "97 voci, 0 nuove"
+    "stato": "100 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,11 +160,11 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "6 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "8 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "19 voci, 1 nuove, 1 da siti sconosciuti"
+    "stato": "22 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PlayStation 6 Price Prediction Shared By Industry Analyst» · inviata — «PlayStation oggi: 3 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 27/12 alle 20:03, con 6 novità",
+  "riassuntoEsito": "inviato il 28/12 alle 23:54, con 3 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -665,12 +665,40 @@
    {
     "quando": "2026-12-28T17:18:36+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-28T23:54:40+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-27T20:03:42+01:00",
+  "ultimoRiassunto": "2026-12-28T23:54:40+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Ghost of Yotei: l'esclusiva PS5 emulata su PC, con tanto di DLSS e Ray Tracing",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU9mQVhTR0I5TXRJT1RjNFpxc3YyVVU2Q09qZGFEdW5xSTE1eFpZQ3JVcjJ3NjFQbnRiZHpEUWVUN3VBRWNwdEVtbTVJSnJpY2tXMFJqUl9pWndDUEk3bU1OVEV1cnBGelpOU3BsNUZkZ2FQR29Ta3F0d0IwTGJUSGJmYmdHSTNWU05HQ3E5Ql9iaEx6R1ZPMXZBNTFiZEd0RHc?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Ghost of Yotei: l'esclusiva PS5 emulata su PC, con tanto di DLSS e Ray Tracing Everyeye.it",
+   "data": "2026-12-28",
+   "trovata": "2026-12-28T23:54:39+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation 6 Price Prediction Shared By Industry Analyst",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HcURUYnFIZVM2clVmS2s2ckNIalcwYkthSkZkNU9uZ1dLNUVNS3NsWGJGV21QT1l4d3J2ZThfSFUxUVY4YmlXT0l3ZjJzeU1QMjB2NlZZYjlNeld4MUJFaFJDQjA3T2p5Q3NiMVJCdjBuUQ?oc=5",
+   "fonte": "ScreenRant",
+   "riassunto": "PlayStation 6 Price Prediction Shared By Industry Analyst ScreenRant",
+   "data": "2026-12-28",
+   "trovata": "2026-12-28T23:54:34+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Ghost of Yōtei gira su PC grazie a un porting dei fan",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzJrRHdObncwTXMzME44UG9UNXo4WXJ2VEdaZHdqTjFKS3pwMWE1eTZjWW5xVGRBcWJVblUwSkREZmdackE2UWlTLUJycGRsT25qb2FvZHlwWFY4VUpqS3VmcUNiREktNzNVdVhsQVNYUHZpdUZiNGpENWZxalJKVEkyWGhsMmxPRXRucnFVZnBXMEdkTlpfVQ?oc=5",
@@ -3428,7 +3456,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-28T17:18:36+01:00",
+ "generato": "2026-12-28T23:54:40+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
