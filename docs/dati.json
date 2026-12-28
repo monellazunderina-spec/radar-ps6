@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "Do We Really Need PS6 or XBOX Project Helix in 2027?",
-  "ultimoControllo": "2026-12-28T00:42:40+01:00",
+  "ultimoControllo": "2026-12-28T04:11:12+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove"
+    "stato": "51 voci, 0 nuove, 7 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "67 voci, 0 nuove"
+    "stato": "62 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "83 voci, 0 nuove"
+    "stato": "84 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,7 +164,7 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -648,6 +648,10 @@
    },
    {
     "quando": "2026-12-28T00:42:40+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-28T04:11:12+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3351,7 +3355,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-28T00:42:40+01:00",
+ "generato": "2026-12-28T04:11:12+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
