@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027",
-  "ultimoControllo": "2026-12-29T18:06:53+01:00",
+  "novita": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
+  "ultimoControllo": "2026-12-29T22:29:16+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "47 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "46 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove"
+    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,23 +140,23 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "36 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "72 voci, 0 nuove"
+    "stato": "66 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "25 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 6 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 28/12 alle 23:54, con 3 novità",
+  "riassuntoEsito": "inviato il 29/12 alle 22:29, con 6 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -689,12 +689,28 @@
    {
     "quando": "2026-12-29T18:06:53+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-29T22:29:16+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-28T23:54:40+01:00",
+  "ultimoRiassunto": "2026-12-29T22:29:16+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
+   "url": "https://multiplayer.it/notizie/gta-6-e-stato-gioco-piu-venduto-durante-festivita-natalizie.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Secondo le stime effettuate da Alinea Analytics, GTA 6 è stato il gioco più venduto durante le festività natalizie, riuscendo a piazzare altri 2,5 milioni di copie fra PS5 e Xbox Series X|S.",
+   "data": "2026-12-29",
+   "trovata": "2026-12-29T22:29:12+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "Preordina Exodus per PS5 e Xbox, il nuovo RPG sci-fi sulla scia di Mass Effect",
    "url": "https://multiplayer.it/notizie/preordina-exodus-per-ps5-e-xbox-il-nuovo-rpg-sci-fi-sulla-scia-di-mass-effect.html",
@@ -739,6 +755,18 @@
    "data": "2026-12-29",
    "trovata": "2026-12-29T05:51:57+01:00",
    "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Intergalactic, l'uscita si restringe: spunta l'autunno 2027",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczRRR3gxZ0xfV19oWVFWSHVXM2txNUNJT0hjcHVBeUZkMmZZVzFjal9xZ0M0VzMzSWtIX0pocDAtdHRuV0dJQXRZa3NpYmVqRHE2M1RmYjJabzJNX0FKNEpxaGVEczFzeGktN1AzUExEbWJBSFdqNDZ5azR3NEdsSjY4UXlUemh5dXRHR1J5eWVlMUxF?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Intergalactic, l'uscita si restringe: spunta l'autunno 2027 SpazioGames",
+   "data": "2026-12-28",
+   "trovata": "2026-12-29T22:29:13+01:00",
+   "tema": "giochi",
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "sera"
@@ -3536,7 +3564,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-29T18:06:53+01:00",
+ "generato": "2026-12-29T22:29:16+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
