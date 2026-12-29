@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027",
-  "ultimoControllo": "2026-12-29T14:53:15+01:00",
+  "ultimoControllo": "2026-12-29T18:06:53+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "20 voci, 1 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "47 voci, 0 nuove, 3 da siti sconosciuti"
+    "stato": "47 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "16 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove"
+    "stato": "62 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "11 voci, 1 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,31 +140,31 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "35 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "79 voci, 0 nuove"
+    "stato": "72 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "24 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "25 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -684,6 +684,10 @@
    },
    {
     "quando": "2026-12-29T14:53:15+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-29T18:06:53+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3532,7 +3536,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-29T14:53:15+01:00",
+ "generato": "2026-12-29T18:06:53+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
