@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation 6 Price Prediction Shared By Industry Analyst",
-  "ultimoControllo": "2026-12-29T01:58:20+01:00",
+  "novita": "Sony svela i 6 giochi che lasceranno PlayStation Plus a gennaio 2027",
+  "ultimoControllo": "2026-12-29T05:52:00+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "41 voci, 0 nuove"
+    "stato": "43 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "59 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "98 voci, 0 nuove"
+    "stato": "93 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -156,7 +156,7 @@
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "9 voci, 1 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
@@ -164,11 +164,11 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "22 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -179,7 +179,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -673,12 +673,40 @@
    {
     "quando": "2026-12-29T01:58:20+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-29T05:52:00+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-28T23:54:40+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Il porting per PC dell’esclusiva PS5 Ghost of Yōtei, realizzato dai fan, offre DLSS e ray tracing ma presenta ancora molti bug",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSnZNS0psc010ZTlMUm5oN0NkRENLOHg5MjVpZXUwODdXcTBYZmllbDdsSDRWZGU4M1Q5VVNlZlY0OWRjeHhMSkhjcjdVeFdla0VFNGdldlM3Q0Q4WHA0MEtXdm9DaDBWMWdzLWxicGlrSzR2R3ZyX3ExM1pCRFo4Q2VoaWNFSUxHUkRhUmlSNEs5WklydFI5akdVaWFPdTlxM002WWhlc2pyM1BKUDhLQUR3R2x2M1F4Q19rNXZmU0pNUWVreUJvN2FfXzdKeWZwVm93TVhnNjhORlNqdUx3cG9GQmtXd3dTTkFmTTlEM2FCdG16dWpGZzBQenBJQQ?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Il porting per PC dell’esclusiva PS5 Ghost of Yōtei, realizzato dai fan, offre DLSS e ray tracing ma presenta ancora molti bug Notebookcheck.it",
+   "data": "2026-12-29",
+   "trovata": "2026-12-29T05:51:58+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Sony svela i 6 giochi che lasceranno PlayStation Plus a gennaio 2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0F0SEpNVzdvek5TQkpnRm5vOUNYTlBwTHpGT3F0Ul9fS3lXWjBDTV9rb1ZjOG1iUUVJbEdhVl8wTm82QlplMHh0eWNNdXBKLVNDY3ZMNjh5U2pDSVFycGJLaDFvQklSMWtQZnhwUXU5QlZCREl5RHZ2SGZNbHBna3RJZXBBOU9HM3dRcms3UVNyT251bHlxbXE4Qmdid2xuQi1lZ2I4LUtxTTVjT2JDczNR?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Sony svela i 6 giochi che lasceranno PlayStation Plus a gennaio 2027 Notebookcheck.it",
+   "data": "2026-12-29",
+   "trovata": "2026-12-29T05:51:57+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Ghost of Yotei: l'esclusiva PS5 emulata su PC, con tanto di DLSS e Ray Tracing",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeU9mQVhTR0I5TXRJT1RjNFpxc3YyVVU2Q09qZGFEdW5xSTE1eFpZQ3JVcjJ3NjFQbnRiZHpEUWVUN3VBRWNwdEVtbTVJSnJpY2tXMFJqUl9pWndDUEk3bU1OVEV1cnBGelpOU3BsNUZkZ2FQR29Ta3F0d0IwTGJUSGJmYmdHSTNWU05HQ3E5Ql9iaEx6R1ZPMXZBNTFiZEd0RHc?oc=5",
@@ -3460,7 +3488,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-29T01:58:20+01:00",
+ "generato": "2026-12-29T05:52:00+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
