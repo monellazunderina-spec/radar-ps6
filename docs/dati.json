@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony svela i 6 giochi che lasceranno PlayStation Plus a gennaio 2027",
-  "ultimoControllo": "2026-12-29T09:08:04+01:00",
+  "novita": "PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027",
+  "ultimoControllo": "2026-12-29T14:53:15+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,31 +100,31 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "20 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "43 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "47 voci, 0 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "14 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "61 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "11 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,39 +140,39 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "36 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "88 voci, 0 nuove"
+    "stato": "79 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "24 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -681,12 +681,40 @@
    {
     "quando": "2026-12-29T09:08:04+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-29T14:53:15+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-28T23:54:40+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Preordina Exodus per PS5 e Xbox, il nuovo RPG sci-fi sulla scia di Mass Effect",
+   "url": "https://multiplayer.it/notizie/preordina-exodus-per-ps5-e-xbox-il-nuovo-rpg-sci-fi-sulla-scia-di-mass-effect.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Tra le proposte di Amazon troviamo Exodus per PS5 e Xbox in preordine. Si tratta della versione moderna di Mass Effect con una narrazione intrigante e un sistema di combattimento sfaccettato.",
+   "data": "2026-12-29",
+   "trovata": "2026-12-29T14:53:12+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Nuovi report confermano il lancio autunnale di Intergalactic: The Heretic Prophet",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWm56VXVjMEZjYl9ZWC15V0N1UFhXTzRhNmRWOFJwU3p0ZC1qZktxdXJPenpYeEhuWl9XT3lVU19ndlpfQVNrcnhtcmtPdW40MnFWV09iR1FBbkFnV0ZwQmk1SXZKS0M2bmFyZ2Z5V1pWelZIeGhqVVFfcHV1S3c1SDFubG1rWkM2TEpvLWQ4clo4N3hUVm01dVlkaXAzZU5GVWdibzJtajNQaUExUXQ3TXM5WXd4MFZGZTlnMmZWcXZuQ0hHLTdfVGx5cS1MekRwQXBzWnV3Zw?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "Nuovi report confermano il lancio autunnale di Intergalactic: The Heretic Prophet IGN Italia",
+   "data": "2026-12-29",
+   "trovata": "2026-12-29T14:53:10+01:00",
+   "tema": "giochi",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Il porting per PC dell’esclusiva PS5 Ghost of Yōtei, realizzato dai fan, offre DLSS e ray tracing ma presenta ancora molti bug",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSnZNS0psc010ZTlMUm5oN0NkRENLOHg5MjVpZXUwODdXcTBYZmllbDdsSDRWZGU4M1Q5VVNlZlY0OWRjeHhMSkhjcjdVeFdla0VFNGdldlM3Q0Q4WHA0MEtXdm9DaDBWMWdzLWxicGlrSzR2R3ZyX3ExM1pCRFo4Q2VoaWNFSUxHUkRhUmlSNEs5WklydFI5akdVaWFPdTlxM002WWhlc2pyM1BKUDhLQUR3R2x2M1F4Q19rNXZmU0pNUWVreUJvN2FfXzdKeWZwVm93TVhnNjhORlNqdUx3cG9GQmtXd3dTTkFmTTlEM2FCdG16dWpGZzBQenBJQQ?oc=5",
@@ -790,6 +818,18 @@
    "riassunto": "PS6 venduta in perdita? Analista svela la mossa Sony SpazioGames",
    "data": "2026-12-28",
    "trovata": "2026-12-28T13:17:52+01:00",
+   "tema": "ps6",
+   "tag": "analisi",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWjZiUkt0VnphRFNIUkFfa3FLa3R6SG55dFlzcHpMb3RaQjE5QjAzMURISEp5S3ZkcUlzTG8yR25taU8yNjY4TTA5b1RSak1uRzNXZ3FqeE8tQ2puSnFSVEMxS3daZG5DVDJZQ3Zabjlqd2ZhNjFKbE5DWU5jWW14a0IzRQ?oc=5",
+   "fonte": "Techzilla.it",
+   "riassunto": "PS6, Sony: sviluppo nei tempi e investimenti da aprile 2027 Techzilla.it",
+   "data": "2026-12-27",
+   "trovata": "2026-12-29T14:53:08+01:00",
    "tema": "ps6",
    "tag": "analisi",
    "importanza": "media",
@@ -3492,7 +3532,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-29T09:08:04+01:00",
+ "generato": "2026-12-29T14:53:15+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
