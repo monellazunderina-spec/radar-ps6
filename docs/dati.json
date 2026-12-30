@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Perché Sony pensa già alla PS6 se la PS5 è ancora un successo?",
-  "ultimoControllo": "2026-12-30T12:45:19+01:00",
+  "novita": "Giochi mensili PlayStation Plus di gennaio: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+  "ultimoControllo": "2026-12-30T18:55:57+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "23 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "41 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "45 voci, 2 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,19 +116,19 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "16 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "58 voci, 0 nuove"
+    "stato": "60 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "28 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "12 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "12 voci, 2 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Individuati nei driver AMD dei possibili riferimenti alle GPU di…» · inviata — «PlayStation oggi: 7 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 29/12 alle 22:29, con 6 novità",
+  "riassuntoEsito": "inviato il 30/12 alle 18:55, con 7 novità",
   "saldiAvvisati": {
    "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
@@ -713,12 +713,88 @@
    {
     "quando": "2026-12-30T12:45:19+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-30T18:55:57+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-29T22:29:16+01:00",
+  "ultimoRiassunto": "2026-12-30T18:55:57+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Until Dawn 2: tutto quello che devi sapere prima del lancio",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVJCbms1eFgtN0pEajRGcTR4RTlZUVotTTllckUzM0FvX2t1NGR2ZmQwVXFFSnY4NHBnbFU5bnBPbTNUOXVoYkxNaHVneU5wbHpUTDc5RjU3RlYybVh5QzJuRU12UkEyZmlkRVNySGJJejF4amRXcUd6ekNUUjBZeg?oc=5",
+   "fonte": "Gamesource.it",
+   "riassunto": "Until Dawn 2: tutto quello che devi sapere prima del lancio Gamesource.it",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:56+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus: annunciati i giochi Essential di gennaio per PS4 e PS5",
+   "url": "https://multiplayer.it/notizie/playstation-plus-annunciati-giochi-essential-gennaio-ps4-ps5.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Sony ha svelato i quattro giochi del PlayStation Plus Essential di gennaio 2027, disponibili dal 5 gennaio per tutti gli abbonati. Ecco l'elenco completo e una panoramica dei titoli.",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:55+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Giochi mensili PlayStation Plus di gennaio: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
+   "url": "https://blog.it.playstation.com/2026/12/30/giochi-mensili-playstation-plus-di-gennaio-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Affronta guerrieri soprannaturali, coltiva spiriti, avventurati in una terra innevata e metti le zampe sui giochi mensili PlayStation Plus di gennaio. Ghost of Yotei Legends, Kena: Bridge of Spirits, Tails of Iron 2 e Party Animals saranno disponibili per…",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:49+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Individuati nei driver AMD dei possibili riferimenti alle GPU di PS6",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT3F6eklBZk9nSFY1WGs2c1Y4dnkzU0ZfNjdybUtqWXpYVS1idjlERjFWQmNXSUV1djB2VHphdXRBbGZ1YVp0SDJWREotWlc0VUlha3BISlFnakVFMFBUb1hCNVpHdERhZlMzOUpnblFUdTcyOHNIYjhIS3F0WEZ2SllYa01jOUhjcFAxZEFSZFlpUXdZblFlbzFIT3RXVUR5SlU1dFVTTQ?oc=5",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Individuati nei driver AMD dei possibili riferimenti alle GPU di PS6 Multiplayer.it",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNXdGTGNVcUhwc2x1bDFlQi1LYkhfUlZxYWI4cE16Wi1pTEhnWlBnYS14b21HMmdVVHFDMVFVc0ZFVjQ5ZHl5UkRYc3NlWFVlV2tiYVI3V1BrZVlSSk1HdXpZRmgtX01iS3lYZm5hc2XSAXZBVV95cUxNSUNQUlVVQkx3TUo1VmRBN1VHdlJKYm5aTjJ4UE9xR0Z0T04ya1NIYldScnBxcW5QVFdQXzQtUHdBdmQ3M2Y1SlVSbklRT3EtQ2xXMnloY0VYZ05nM29JVWdIdVRibGRHXzZNb2k4OUppSnhETlRn?oc=5",
+   "fonte": "Wccftech",
+   "riassunto": "PlayStation 6 Chip Reportedly Hits B0 Revision in AMD’s RDNA 5 Drivers, the Major Step That Usually Follows the First Physical Version Wccftech",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "PS6 console and handheld AMD chips possibly spotted, hinting at earlier release date",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbkkteTdEcUR4UHhOOFAxRkRzR0pzZlFhVUh4WXhneXpuZ1hQVUVVQ0NYZU9xRjdXS2VNNUxiVThsWDdYNTVha3F5WU9Ob3hfNmpOZ3Q1N0NncWJuaEFCc09oMmZmXzdnTUNxaXR4V25NUFZPWkswclg3OEpuT3h2M29admFodXBjSTNCVnVpZk1uNThUSEoxamN5UGJZdElJRWJRcXlJNWx2NllMTWQtUjl2OFFFY1hfOGk3UmlBLVFvVzJoVklZ?oc=5",
+   "fonte": "Notebookcheck",
+   "riassunto": "PS6 console and handheld AMD chips possibly spotted, hinting at earlier release date Notebookcheck",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T18:55:30+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Killzone 3 riceve una conversione non ufficiale nativa per PC da uno sviluppatore fan",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjhWeVpJQkZMeDdKNldmc1RsZXhYNzFueGZaN2Fhak95dDN4MHZrNFEwRDRSTi1Ca0FVQ0hmWnFHbFgwc2tWanJWOFZFX3hxVUxzOFRJRHp2ZS1LWlhBOHJadUJCYU9CMVh3NEM2UWJGa3V1R3c2Y0RwaXp2OEdiYjBGQkxGWjdDWk96MG82R203OWhVMmJuR2hsTnI?oc=5",
@@ -811,6 +887,30 @@
    "data": "2026-12-29",
    "trovata": "2026-12-29T05:51:57+01:00",
    "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marvel's Spider-Man 2, -50% e soli 30€ per volteggiare sopra New York",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdXB1UHNkWURxWW9kYm1FTy11MlFxTGRjZ0lzNkFyLUFKTTlFUmZldWJUR0NTMzAxVURyTzlTMEJfUWJZQ0dHX2xfc2JGRUpvTTVSRUp6X3lWdnlDSlBkWEVuaFRQb2NGVVNCb0JvaEdUWjdFYmVEMnhEMndQS2VCYS1FbWFoRXRJUktlYWcwSm1OTjBMbXpKb2pwbTZzdTR4U1FrZg?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marvel's Spider-Man 2, -50% e soli 30€ per volteggiare sopra New York SpazioGames",
+   "data": "2026-12-28",
+   "trovata": "2026-12-30T18:55:57+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Marvel's Spider-Man Remastered al 72% in meno, combatti e volteggi a soli 17€",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdjdORkIzcnN3NllRdWRCcnBpaTA4NUtkdzNvSE50Q1ZnbmI3VGlZZ0hXN0lXanhoYnNaUFNjRERCYXo4ejVBRGdrY1ctQnVCa01UeC0wZ3ZRUkdvanRhR2xLcEFNNFNVZkZUd2pDVEhlZV9mSjFSa2NqaTRWbG4tRko0RW9CMWl4dllzcjFfZjBYRERxTmdrQktxcjJRMEswTGFBODFvN2FkSkhXSlIwLQ?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "Marvel's Spider-Man Remastered al 72% in meno, combatti e volteggi a soli 17€ SpazioGames",
+   "data": "2026-12-28",
+   "trovata": "2026-12-30T18:55:57+01:00",
+   "tema": "giochi",
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "sera"
@@ -3620,7 +3720,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-30T12:45:19+01:00",
+ "generato": "2026-12-30T18:55:57+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
