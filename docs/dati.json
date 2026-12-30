@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
-  "ultimoControllo": "2026-12-30T03:08:15+01:00",
+  "ultimoControllo": "2026-12-30T04:27:02+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -124,7 +124,7 @@
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,11 +144,11 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "37 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "60 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
@@ -168,7 +168,7 @@
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -700,6 +700,10 @@
    },
    {
     "quando": "2026-12-30T03:08:15+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-30T04:27:02+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3572,7 +3576,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-30T03:08:15+01:00",
+ "generato": "2026-12-30T04:27:02+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
