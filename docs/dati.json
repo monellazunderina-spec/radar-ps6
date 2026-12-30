@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Giochi mensili PlayStation Plus di gennaio: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2",
-  "ultimoControllo": "2026-12-30T18:55:57+01:00",
+  "novita": "Sony ha annunciato la selezione di gennaio ’27 per gli abbonati PlayStation Plus",
+  "ultimoControllo": "2026-12-30T20:25:14+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "23 voci, 1 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "45 voci, 2 nuove, 5 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,15 +120,15 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "12 voci, 0 nuove"
+    "stato": "13 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 1 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 1 nuove"
+    "stato": "30 voci, 0 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,11 +148,11 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "non raggiungibile: risposta 429"
+    "stato": "47 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "23 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "24 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -160,19 +160,19 @@
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "30 voci, 1 nuove"
+    "stato": "31 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "12 voci, 2 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove, 1 da siti sconosciuti"
    }
   ],
   "sentinelle": [
@@ -187,13 +187,12 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "inviata — «PS6: Individuati nei driver AMD dei possibili riferimenti alle GPU di…» · inviata — «PlayStation oggi: 7 novità»",
+  "ultimaNotifica": "nessuna: niente di importante da dire",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
   "riassuntoEsito": "inviato il 30/12 alle 18:55, con 7 novità",
   "saldiAvvisati": {
-   "generico": "2026-12-20T19:45:47+01:00",
    "fine anno": "2026-12-21T15:55:12+01:00"
   },
   "origine": "orario GitHub",
@@ -717,12 +716,28 @@
    {
     "quando": "2026-12-30T18:55:57+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-30T20:25:14+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-30T18:55:57+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony ha annunciato la selezione di gennaio ’27 per gli abbonati PlayStation Plus",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzdqOFVoWFB0OWpWeHdod1Vnd3FOLVVFWkpaaGRtXzR3Z1ZnZGdCMmxnLW1sYTJ0SmVESV92bzlFUHprSndUbEdKQjI5ZlhUT2VaQktoekZsdWpxSzlyUlRkZ3Q4SnBFNmFyQzFYVHkwUzJvNGVLOC1YVHVmdzVHQ2c2WFFmUzk1WUNn?oc=5",
+   "fonte": "TuttoTech.net",
+   "riassunto": "Sony ha annunciato la selezione di gennaio ’27 per gli abbonati PlayStation Plus TuttoTech.net",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T20:25:12+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Until Dawn 2: tutto quello che devi sapere prima del lancio",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVJCbms1eFgtN0pEajRGcTR4RTlZUVotTTllckUzM0FvX2t1NGR2ZmQwVXFFSnY4NHBnbFU5bnBPbTNUOXVoYkxNaHVneU5wbHpUTDc5RjU3RlYybVh5QzJuRU12UkEyZmlkRVNySGJJejF4amRXcUd6ekNUUjBZeg?oc=5",
@@ -3720,7 +3735,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-30T18:55:57+01:00",
+ "generato": "2026-12-30T20:25:14+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
