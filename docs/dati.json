@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
-  "ultimoControllo": "2026-12-30T04:27:02+01:00",
+  "novita": "Perché Sony pensa già alla PS6 se la PS5 è ancora un successo?",
+  "ultimoControllo": "2026-12-30T10:47:47+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "21 voci, 0 nuove"
+    "stato": "25 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "45 voci, 0 nuove"
+    "stato": "45 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,11 +120,11 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove"
+    "stato": "58 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -140,7 +140,7 @@
    },
    {
     "nome": "Multiplayer.it",
-    "stato": "30 voci, 0 nuove"
+    "stato": "30 voci, 1 nuove"
    },
    {
     "nome": "TrendForce (via Google News)",
@@ -148,27 +148,27 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "60 voci, 0 nuove"
+    "stato": "51 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "13 voci, 0 nuove"
+    "stato": "12 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "26 voci, 0 nuove"
+    "stato": "28 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "11 voci, 1 nuove, 3 da siti sconosciuti"
    },
    {
     "nome": "Google News (uscite PS5)",
@@ -187,7 +187,7 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Perché Sony pensa già alla PS6 se la PS5 è ancora un successo?»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
@@ -705,12 +705,52 @@
    {
     "quando": "2026-12-30T04:27:02+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-30T10:47:47+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-29T22:29:16+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Killzone 3 riceve una conversione non ufficiale nativa per PC da uno sviluppatore fan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjhWeVpJQkZMeDdKNldmc1RsZXhYNzFueGZaN2Fhak95dDN4MHZrNFEwRDRSTi1Ca0FVQ0hmWnFHbFgwc2tWanJWOFZFX3hxVUxzOFRJRHp2ZS1LWlhBOHJadUJCYU9CMVh3NEM2UWJGa3V1R3c2Y0RwaXp2OEdiYjBGQkxGWjdDWk96MG82R203OWhVMmJuR2hsTnI?oc=5",
+   "fonte": "Gamereactor Italia",
+   "riassunto": "Killzone 3 riceve una conversione non ufficiale nativa per PC da uno sviluppatore fan Gamereactor Italia",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T10:47:46+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Star Wars Zero Company per PS5 è al minimo storico: uno strategico pieno di sorprese",
+   "url": "https://multiplayer.it/notizie/star-wars-zero-company-per-ps5-e-al-minimo-storico-uno-strategico-pieno-di-sorprese.html",
+   "fonte": "Multiplayer.it",
+   "riassunto": "Tra le offerte di Amazon troviamo Star Wars Zero Company per PS5, un gioco tattico a turni in cui guiderai la tua squadra in una storia cruda e realistica.",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T10:47:43+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Perché Sony pensa già alla PS6 se la PS5 è ancora un successo?",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnpKUDNzR0lBT0ZoTjlZWHZhU2NKc0VkYkdzR2h5QTBiX0puN0FQb2hLTm9HUlY3QU94U00zalFISDh3ZGtfUkozdEh2R2RRZGlCa2Vxem9YREZGbjNNRjE4VzJvN3RyZHI2UE8tQlAxT2huUGMxVWV1RlF3SnBUemlkaDdRNzg?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Perché Sony pensa già alla PS6 se la PS5 è ancora un successo? Everyeye.it",
+   "data": "2026-12-30",
+   "trovata": "2026-12-30T10:47:32+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
    "url": "https://multiplayer.it/notizie/gta-6-e-stato-gioco-piu-venduto-durante-festivita-natalizie.html",
@@ -3576,7 +3616,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-30T04:27:02+01:00",
+ "generato": "2026-12-30T10:47:47+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
