@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Possibile avvistamento dei chip AMD per PS6 e la sua versione portatile: l’uscita potrebbe essere anticipata",
-  "ultimoControllo": "2026-12-31T08:53:11+01:00",
+  "novita": "Nintendo Switch 2 OLED dopo PS6? Perché Nintendo non dovrebbe avere fretta",
+  "ultimoControllo": "2026-12-31T16:39:52+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "46 voci, 0 nuove, 4 da siti sconosciuti"
+    "stato": "46 voci, 1 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -112,19 +112,19 @@
    },
    {
     "nome": "Google News (preordini, inglese)",
-    "stato": "3 voci, 0 nuove"
+    "stato": "2 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "18 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "59 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "41 voci, 0 nuove"
-   },
-   {
-    "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "36 voci, 0 nuove, 2 da siti sconosciuti"
-   },
-   {
-    "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "14 voci, 0 nuove, 1 da siti sconosciuti"
-   },
-   {
-    "nome": "Google News (sconti PS Store)",
     "stato": "non raggiungibile: risposta 429"
    },
    {
+    "nome": "Google News (PS Plus, giochi del mese)",
+    "stato": "48 voci, 1 nuove, 4 da siti sconosciuti"
+   },
+   {
+    "nome": "Google News (PS Plus Extra e Premium)",
+    "stato": "23 voci, 0 nuove"
+   },
+   {
+    "nome": "Google News (sconti PS Store)",
+    "stato": "9 voci, 0 nuove"
+   },
+   {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "11 voci, 0 nuove"
+    "stato": "10 voci, 2 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "29 voci, 0 nuove"
+    "stato": "34 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,14 +187,12 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: Nintendo Switch 2 OLED dopo PS6? Perché Nintendo non dovrebbe…»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
   "riassuntoEsito": "inviato il 30/12 alle 18:55, con 7 novità",
-  "saldiAvvisati": {
-   "fine anno": "2026-12-21T15:55:12+01:00"
-  },
+  "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
    {
@@ -736,12 +734,64 @@
    {
     "quando": "2026-12-31T08:53:11+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-31T16:39:52+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-30T18:55:57+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "inFAMOUS arriva su PC con il porting dei fan",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUV9DMlEzR2JObDVjWE9WamtfaEdDWUYwOF9Tc3k1cG56dGUzdGk5SEhId2JmbHBzUjRneEhod1lGR0s5MHNnbldyNUlkQTYwWTEwOU5IZ1Etd1VNOWZaRE9PdTVJSTlsd3p3VkN6UGtjLW9ZdEVXMURWMWV6VHhNakhPWHpqSllNU1ZHUHFLeXQ3cnVJS1dV?oc=5",
+   "fonte": "SpazioGames",
+   "riassunto": "inFAMOUS arriva su PC con il porting dei fan SpazioGames",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T16:39:51+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS Plus Essential: a gennaio arrivano quattro giochi tra cui Ghost of Yōtei Legends",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWxTRmdfb1VaUjdRZDZWSmZwSkxkU0pTQXIyQi03R1NYa3RiUlpIdmt4ZWpjaGpCcWFWbU5zRWljQ0tzM0h4Q0J6cElpX2ZZazZRamRyamN0a1p2QVFQTzA4WVp4ekxNVUdFSV9lTC1oVENRaUxTMU5iZEd2ZGgxYTBqMzlVdWJyWm5INmpySGJXcVp3UktoZkxhV1FLOExsWENmcFZoSldCRV9nNVBmNElBMVcyZEYwQWY2UjRUbXNvQQ?oc=5",
+   "fonte": "IGN Italia",
+   "riassunto": "PS Plus Essential: a gennaio arrivano quattro giochi tra cui Ghost of Yōtei Legends IGN Italia",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T16:39:50+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Nintendo Switch 2 OLED dopo PS6? Perché Nintendo non dovrebbe avere fretta",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVJlT05jdW9CZzlCSnR2d0tQUnpITjU5UW9xN0NYYjJuc0s3X0FzMU1DS1VpY0VMQTZFZVZUZGxOTEJRaDM5QnVxT0FndDRKV2ltaldWT19NS3B0X0xlSmJHdy1NaXAwcmJXX1RIRDhOcjVtc2JSdjFDRHNCZV9TdVNzbk80aDNzby1wUER3VDF4OEFySW13OG4tbXI0bFhGNWZvWVR1Tng0Zw?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Nintendo Switch 2 OLED dopo PS6? Perché Nintendo non dovrebbe avere fretta Everyeye.it",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T16:39:35+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
+  {
+   "titolo": "Sony's PS6 and next handheld may already have B0 silicon revisions, according to new AMD driver entries",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOXzlOWEZYT2p5RWZqa2Y2N1Y4R0RWaE5vc3dUUnZGTGlFaXRpY2NiRHZOc1lKUkMtdWRHbHdRd2hmVXhZbWVNdjlRcVdodmR3Sk9zSXdISl9BNDBNZ0xGRW1xOWRpZHFUMmRhVmIxMTVDazF0Ym1MQ1UwRFRDRm9GZGNTRzJ3SEhSRkxsbHlTTHBIUVpaemdCaklWYkZCck9IUzF4dkZNaGpMTXJ0RnhPSldqUGlHMkZqeG5qcTA0NW81SmNmRl9kRzYxVzNjRmRYMTFzWkZlR3B6UTA5eHhEMTJVdHg?oc=5",
+   "fonte": "TweakTown",
+   "riassunto": "Sony's PS6 and next handheld may already have B0 silicon revisions, according to new AMD driver entries TweakTown",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T16:39:35+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "Possibile avvistamento dei chip AMD per PS6 e la sua versione portatile: l’uscita potrebbe essere anticipata",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkRhNWkxM0RNOGExZVRpdGhXSUY0MG5GcDVYcldoVnlQc19wc093QXRyMFJvQWxWYnFGQ2dBTEczUHRGNVNiMVZ2T2h4QXZqd09vdTE5RVR2NGVob0ZILXgxSWpYUDlISzcxaklDVnBSaC11Z2EtZVBkLVZrWEsyZE5tS211TzNrdmdMWHBhYk9ncEFodlVidUJma1l6cmdJQVZNUFpIa2N2Y0VacEJ4QXVzd2ZZaFdqRTM4OGItQ1k0ZjVqRUk3OENJZWxYeU9jUmQ1Z25Ic3FwWHdGWHBjVFkzWlRQUQ?oc=5",
@@ -873,6 +923,18 @@
    "tag": "indiscrezione",
    "importanza": "media",
    "avviso": "subito"
+  },
+  {
+   "titolo": "Killzone 3 riceve un porting nativo per PC con 4K e 120 fps",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0loWS0wZERTcWlCa3J0MUFLaUliTzJRWUdUQU1rTnZUVXN1X19CdVhjcy1qRExRandSSFhEcGhMOFVkcnNDY1htVXYzRGRZV1lGSTMxZ183dWhWNFh3S2RqbEZVWVU1V3U2eHAtQlFweEFXZTl2ZzhaRENoRjdyVlVDT0NYdWp0M0NGaVRWZDI2ZlFPZkFSREV6V0tteGJLc3Q0RG5n?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Killzone 3 riceve un porting nativo per PC con 4K e 120 fps Notebookcheck.it",
+   "data": "2026-12-29",
+   "trovata": "2026-12-31T16:39:51+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
   },
   {
    "titolo": "GTA 6 è stato il gioco più venduto durante le festività natalizie",
@@ -3763,7 +3825,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-31T08:53:11+01:00",
+ "generato": "2026-12-31T16:39:52+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
