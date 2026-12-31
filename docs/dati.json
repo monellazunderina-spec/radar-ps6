@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PlayStation Plus Essential, i giochi di gennaio: Ghost of Yotei Legends guida la selezione",
-  "ultimoControllo": "2026-12-31T17:17:38+01:00",
+  "novita": "PS6, nei driver AMD spuntano indizi sulla next-gen di Sony",
+  "ultimoControllo": "2026-12-31T23:06:20+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,15 +100,15 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "26 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "46 voci, 0 nuove"
+    "stato": "49 voci, 0 nuove, 5 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "2 voci, 0 nuove"
+    "stato": "1 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "58 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "non raggiungibile: risposta 429"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,35 +144,35 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "35 voci, 0 nuove"
+    "stato": "34 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "27 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "48 voci, 1 nuove"
+    "stato": "50 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "23 voci, 1 nuove"
+    "stato": "21 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PS6: PS6, nei driver AMD spuntano indizi sulla next-gen di Sony» · inviata — «PlayStation oggi: 7 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 30/12 alle 18:55, con 7 novità",
+  "riassuntoEsito": "inviato il 31/12 alle 23:06, con 7 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -742,12 +742,40 @@
    {
     "quando": "2026-12-31T17:17:38+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2026-12-31T23:06:20+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-30T18:55:57+01:00",
+  "ultimoRiassunto": "2026-12-31T23:06:20+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Killzone 3: port PC non ufficiale in arrivo",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYzJWekJVSXFNZjJhbUZqa0ZFZlVZQ0xRdkN3ZkNyQ0dyajdWYzlSYkJPaVAtRXJ2TGFzRWhWTVdzb1V0b3lUdW1OX0dsY3FGR0phbkxTelZiX21MMWxadWJseE1lbDZOdDJ5QlBycjVEaWc2RlQxOEZ1Y0dkNHM?oc=5",
+   "fonte": "GamingPark | Il meglio dal mondo dei videogiochi",
+   "riassunto": "Killzone 3: port PC non ufficiale in arrivo GamingPark | Il meglio dal mondo dei videogiochi",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T23:06:19+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS6, nei driver AMD spuntano indizi sulla next-gen di Sony",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS1pRWW1iRUk2bjlaeEpneW9WLUI5NVNWWVR1dk5NT2FndUdkbTJ2UnozcmpaVWpOVFV1djVUbXFKNDkzeG1HSEZSZVFiMERRT1BLSnUxX29WQ0UweDBTeWNYbm82QUhENlBadWhXS0cxVzFNQlQyYWpiTVo5aFgtbjJyWnFDZ0xzSjZ3STF6Snc4Y05FY0tCcnNYdw?oc=5",
+   "fonte": "HDblog.it",
+   "riassunto": "PS6, nei driver AMD spuntano indizi sulla next-gen di Sony HDblog.it",
+   "data": "2026-12-31",
+   "trovata": "2026-12-31T23:06:09+01:00",
+   "tema": "ps6",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "subito"
+  },
   {
    "titolo": "L’esclusiva PS3 Infamous riceve un nuovo porting nativo per PC che raggiunge fino a 278 fps su una RTX 2070 Super",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ1BNN0FKOTZDSF96bWl6d0h6ZjctYnNNLVFoYWlDYmRpckxJVzRXbHFaQmlPVmJRMUZMN1ppV0JqMXVmZFkxcFFzWFBuajVJUGpVWTA0OEg3dXRTRTZDQWNVb19vVldiem5HTzRaeUVHY2VsV29MWDh5cFprQ2FWcUw2TnpfU3FXTGtkczRiS1owM0RuQkZON19ZbmR1X0hNMkdxczBRU3BSQkx1OC1CUmt1aEVock1VQmpOSk54X3ZVdHVNNWItWVBDRlRJUDJ2V1htWDdCeExiSnRFb2F4QXpoeEhrU0R6X29mcXB3?oc=5",
@@ -3853,7 +3881,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2026-12-31T17:17:38+01:00",
+ "generato": "2026-12-31T23:06:20+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
