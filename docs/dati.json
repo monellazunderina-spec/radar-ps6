@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "PS6, nei driver AMD spuntano indizi sulla next-gen di Sony",
-  "ultimoControllo": "2027-01-01T04:44:12+01:00",
+  "novita": "Svelati ufficialmente i giochi mensili di PlayStation Plus di gennaio 2027",
+  "ultimoControllo": "2027-01-01T12:44:29+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "50 voci, 0 nuove"
+    "stato": "51 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,15 +116,15 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "22 voci, 1 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "59 voci, 0 nuove"
+    "stato": "61 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "5 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
@@ -144,27 +144,27 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "33 voci, 0 nuove"
+    "stato": "32 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "22 voci, 0 nuove"
+    "stato": "19 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "50 voci, 0 nuove"
+    "stato": "52 voci, 1 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "24 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "8 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "17 voci, 1 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,7 +172,7 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "38 voci, 0 nuove"
+    "stato": "39 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -758,12 +758,52 @@
    {
     "quando": "2027-01-01T04:44:12+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-01T12:44:29+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-31T23:06:20+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Il jailbreak di PS5 conferma che PlayStation Plus riserva il salvataggio dei progressi nel cloud agli abbonati",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMWNSa3Z3NkZReWU0WTVWMlFvYnBaMlgxYy13M2xhNEY0V1NISTVoWGQwNUlGTUdOYi1sWHZsa2duVFFRU1g1a0dxVENFVHVacFpndGdtZzhnRF9fV3RCM2t3X0RjQVpOWms4Y0RYRFIwTTRnbFJRXzFmUUc2dmtoX1lfUFFMTzNXQlhlakg0RmZuZ25LV3AwS1Rsc3JNcjZ0ZUcxYVRRaEtrOEMtZHgydXgycVltVGNneVlwX1d3STJkdmpoSzRTOElWUXFGZ0lVdmNKRnVpZlBWX2pWei01TkVWUWloNnVaVFE?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Il jailbreak di PS5 conferma che PlayStation Plus riserva il salvataggio dei progressi nel cloud agli abbonati Notebookcheck.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T12:44:27+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Svelati ufficialmente i giochi mensili di PlayStation Plus di gennaio 2027",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSXZDaVJ5c1FCMEJ5d0dMand4NkI5N0xMZHVySWlZUmI3YWZ4T1ZIUG5fY21YQ3VWVTlNVjZ5dFdObWFZVUhKN3hMeGFkYS1WT0J1ZWZkTUxydHJYU1UtaGFHNnBMV3hkNjY4ZHJJd1piT2VyU19IaVY4YzNqdHBxLVFqZkFwcmFMbHgtRkwwNUcwS2h4TnBNeXlBZjNpdDNrQmxaOHdVWlZEbE96aEV4bnA2STdLZHpncEE?oc=5",
+   "fonte": "Notebookcheck.it",
+   "riassunto": "Svelati ufficialmente i giochi mensili di PlayStation Plus di gennaio 2027 Notebookcheck.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T12:44:26+01:00",
+   "tema": "plus",
+   "tag": "ufficiale",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PS5 ha solo 16 GB di RAM: possono ancora bastare nel 2027 per giocare bene?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeERYSWotVkQ5Z01yMUJ4eEJtYW1zTEhLOFNveDBlZDQtd0w1S2hpVTlHOG5MZ2o4d1NOOGFQOHJtTWdHaWs1VDlwOS0zYUlhR0ZHRE9nVTM3QUFPd2xJMEt6blhHZG45NHlob2g5SjFoa0VQaDJkbjJUU3l5Q1FSb19RUVJRUzNJQldGWGtLSG8zX1pQQlE?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PS5 ha solo 16 GB di RAM: possono ancora bastare nel 2027 per giocare bene? Everyeye.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T12:44:19+01:00",
+   "tema": "chip",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Killzone 3: port PC non ufficiale in arrivo",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tYzJWekJVSXFNZjJhbUZqa0ZFZlVZQ0xRdkN3ZkNyQ0dyajdWYzlSYkJPaVAtRXJ2TGFzRWhWTVdzb1V0b3lUdW1OX0dsY3FGR0phbkxTelZiX21MMWxadWJseE1lbDZOdDJ5QlBycjVEaWc2RlQxOEZ1Y0dkNHM?oc=5",
@@ -3893,7 +3933,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-01T04:44:12+01:00",
+ "generato": "2027-01-01T12:44:29+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
