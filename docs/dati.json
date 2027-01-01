@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Sony apre il 2027 di PlayStation Plus con quattro giochi mensili, tra cui Ghost of Yōtei Legends",
-  "ultimoControllo": "2027-01-01T13:35:55+01:00",
+  "novita": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite",
+  "ultimoControllo": "2027-01-01T21:21:41+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove"
+    "stato": "48 voci, 0 nuove, 4 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,15 +120,15 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "62 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "58 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
-    "stato": "5 voci, 0 nuove"
+    "stato": "6 voci, 0 nuove"
    },
    {
     "nome": "PlayStation Blog Italia",
-    "stato": "10 voci, 0 nuove"
+    "stato": "10 voci, 1 nuove"
    },
    {
     "nome": "PlayStation Blog",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "53 voci, 1 nuove"
+    "stato": "52 voci, 1 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "25 voci, 0 nuove"
+    "stato": "27 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "17 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "18 voci, 2 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "37 voci, 0 nuove"
+    "stato": "38 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -187,11 +187,11 @@
   "confermeNegozi": {
    "PlayStation Direct": 0
   },
-  "ultimaNotifica": "nessuna: niente di importante da dire",
+  "ultimaNotifica": "inviata — «PlayStation oggi: 8 novità»",
   "confermeAcquisto": {
    "PlayStation Direct": 0
   },
-  "riassuntoEsito": "inviato il 31/12 alle 23:06, con 7 novità",
+  "riassuntoEsito": "inviato il 01/01 alle 21:21, con 8 novità",
   "saldiAvvisati": {},
   "origine": "orario GitHub",
   "registro": [
@@ -766,12 +766,64 @@
    {
     "quando": "2027-01-01T13:35:55+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-01T21:21:41+01:00",
+    "origine": "orario GitHub"
    }
   ],
-  "ultimoRiassunto": "2026-12-31T23:06:20+01:00",
+  "ultimoRiassunto": "2027-01-01T21:21:41+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Ghost of Yotei su PC: l'IA accelera lo sviluppo del porting non ufficiale",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdExrcWhaYzQ0by1LTTNLQWEwWlFKUk5CRWJMd1cwRHo4SmI0Q0o3QUJENXFNSzRaSTZibzRQNlg2QmVDeE5VWnAyRE1vRE84TXpLb3NzWGc2alhOT2szSDZIMUlFaUJCXzVlZjA5b1NTckpGWS1WNVhFdWw1MThtSUF1SXktWm1oT096TkhkdTFCODFTMklFV0NKRQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Ghost of Yotei su PC: l'IA accelera lo sviluppo del porting non ufficiale Everyeye.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T21:21:40+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "Intergalactic, nuovo teaser! Neil Druckmann celebra il 2027 con un'immagine in-engine",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTVo5QWVEc3BUOHc4U2o1d0V1ck96N3p4Q2ZhNzhXdkhHZXZJR3NXb1Uyc3cwYWNib19rMzlRNWMtVGlqZGFQVGlEdUJpZDFWejdQT2RGWUxhR3AxTHZLWVZYOENLQUZ6TW1JV0szOXNvWTc3dWZ3SUZPLUpIcmR6TnNvakNKWnEwbW43Wmpia1c2YWkyWk5WODYyazVfUXRmSGNoeUhnLXVNVDRmbVk4bQ?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "Intergalactic, nuovo teaser! Neil Druckmann celebra il 2027 con un'immagine in-engine Everyeye.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T21:21:40+01:00",
+   "tema": "giochi",
+   "tag": "indiscrezione",
+   "importanza": "media",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2tzM09RVWRVTF8taHBXUVhzY1liOERGM0xGcFBocjRobVNpdHJ4b2g1Y2NPeHVRZVRKcHJ4SVQxMVNvM3JGYUF4SmlZWU52ZG5qSTZLTU1FNGluM0JTZmtmbFQxV3FsMENFRDJCcmI5MHBFSmRDWWVCY1pnWGJNMFlzVlpFNG1qaU51aE5ROU1tWTN6TFFpd0E5clFCUUlGTzR5eC0tNTJNQ1VwdFhQSTBUYmJXU25WMGY3ck1OOS00eXpJWXc?oc=5",
+   "fonte": "Everyeye.it",
+   "riassunto": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite Everyeye.it",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T21:21:39+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
+  {
+   "titolo": "I 14 giochi più attesi di inizio 2027",
+   "url": "https://blog.it.playstation.com/2027/01/01/i-14-giochi-piu-attesi-di-inizio-2027/",
+   "fonte": "PlayStation Blog Italia",
+   "riassunto": "Nel 2026 siamo stati letteralmente sommersi da grandi giochi. Immersi nel vasto e bizzarro open world di Control Resonant, nella storia raccapricciante di Silent Hill: Townfall, tra i cieli mozzafiato di Ace Combat 8: Wings of Theve, nelle gare adrenaliniche…",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T21:21:37+01:00",
+   "tema": "giochi",
+   "tag": "ufficiale",
+   "importanza": "media",
+   "avviso": "sera"
+  },
   {
    "titolo": "Sony apre il 2027 di PlayStation Plus con quattro giochi mensili, tra cui Ghost of Yōtei Legends",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX083eFlDY0Qtd0pZSU5NcUJleWd3REEyV0JkOTNQYlRfMW9hTzBpYzhLMHVpVnVLTTlpUTJRdkpuVUxPNm5FLWU5dzhmSGlISVV6aEFuQmdNallESW5xTmduc2QzU2w5b0dyWWluMlROdExsQjFndHE3ZUdpY0lpQUdaQ3VwSVEyaXJKSWF0SDh1dDlzN0o1bU05YnFmaE90N0E?oc=5",
@@ -3949,7 +4001,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-01T13:35:55+01:00",
+ "generato": "2027-01-01T21:21:41+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
