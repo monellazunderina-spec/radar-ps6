@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PS6, nei driver AMD spuntano indizi sulla next-gen di Sony",
-  "ultimoControllo": "2027-01-01T04:07:18+01:00",
+  "ultimoControllo": "2027-01-01T04:44:12+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "48 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "50 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,7 +116,7 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "22 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
@@ -753,6 +753,10 @@
    },
    {
     "quando": "2027-01-01T04:07:18+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-01T04:44:12+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -3889,7 +3893,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-01T04:07:18+01:00",
+ "generato": "2027-01-01T04:44:12+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
