@@ -3,8 +3,8 @@
   "fase": 3,
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
-  "novita": "Svelati ufficialmente i giochi mensili di PlayStation Plus di gennaio 2027",
-  "ultimoControllo": "2027-01-01T12:44:29+01:00",
+  "novita": "Sony apre il 2027 di PlayStation Plus con quattro giochi mensili, tra cui Ghost of Yōtei Legends",
+  "ultimoControllo": "2027-01-01T13:35:55+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "51 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "51 voci, 0 nuove"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "22 voci, 1 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove"
+    "stato": "62 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -148,31 +148,31 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "19 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "52 voci, 1 nuove, 2 da siti sconosciuti"
+    "stato": "53 voci, 1 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
-    "stato": "23 voci, 0 nuove"
+    "stato": "25 voci, 0 nuove"
    },
    {
     "nome": "Google News (sconti PS Store)",
-    "stato": "9 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "17 voci, 1 nuove"
+    "stato": "17 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "10 voci, 0 nuove"
+    "stato": "9 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "39 voci, 0 nuove"
+    "stato": "37 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -762,12 +762,28 @@
    {
     "quando": "2027-01-01T12:44:29+01:00",
     "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-01T13:35:55+01:00",
+    "origine": "orario GitHub"
    }
   ],
   "ultimoRiassunto": "2026-12-31T23:06:20+01:00",
   "ultimoAvvisoPlus": "2026-12-28T13:18:02+01:00"
  },
  "notizie": [
+  {
+   "titolo": "Sony apre il 2027 di PlayStation Plus con quattro giochi mensili, tra cui Ghost of Yōtei Legends",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX083eFlDY0Qtd0pZSU5NcUJleWd3REEyV0JkOTNQYlRfMW9hTzBpYzhLMHVpVnVLTTlpUTJRdkpuVUxPNm5FLWU5dzhmSGlISVV6aEFuQmdNallESW5xTmduc2QzU2w5b0dyWWluMlROdExsQjFndHE3ZUdpY0lpQUdaQ3VwSVEyaXJKSWF0SDh1dDlzN0o1bU05YnFmaE90N0E?oc=5",
+   "fonte": "Gamereactor Italia",
+   "riassunto": "Sony apre il 2027 di PlayStation Plus con quattro giochi mensili, tra cui Ghost of Yōtei Legends Gamereactor Italia",
+   "data": "2027-01-01",
+   "trovata": "2027-01-01T13:35:53+01:00",
+   "tema": "plus",
+   "tag": "indiscrezione",
+   "importanza": "alta",
+   "avviso": "sera"
+  },
   {
    "titolo": "Il jailbreak di PS5 conferma che PlayStation Plus riserva il salvataggio dei progressi nel cloud agli abbonati",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMWNSa3Z3NkZReWU0WTVWMlFvYnBaMlgxYy13M2xhNEY0V1NISTVoWGQwNUlGTUdOYi1sWHZsa2duVFFRU1g1a0dxVENFVHVacFpndGdtZzhnRF9fV3RCM2t3X0RjQVpOWms4Y0RYRFIwTTRnbFJRXzFmUUc2dmtoX1lfUFFMTzNXQlhlakg0RmZuZ25LV3AwS1Rsc3JNcjZ0ZUcxYVRRaEtrOEMtZHgydXgycVltVGNneVlwX1d3STJkdmpoSzRTOElWUXFGZ0lVdmNKRnVpZlBWX2pWei01TkVWUWloNnVaVFE?oc=5",
@@ -3933,7 +3949,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-01T12:44:29+01:00",
+ "generato": "2027-01-01T13:35:55+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
