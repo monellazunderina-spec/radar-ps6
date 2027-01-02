@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite",
-  "ultimoControllo": "2027-01-02T02:55:30+01:00",
+  "ultimoControllo": "2027-01-02T09:21:37+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -100,11 +100,11 @@
   "fonti": [
    {
     "nome": "Google News (PS6, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "20 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "48 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "49 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -144,7 +144,7 @@
    },
    {
     "nome": "TrendForce (via Google News)",
-    "stato": "32 voci, 0 nuove"
+    "stato": "33 voci, 0 nuove"
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
@@ -152,7 +152,7 @@
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "52 voci, 0 nuove"
+    "stato": "48 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -164,15 +164,15 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "15 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
-    "stato": "9 voci, 0 nuove"
+    "stato": "10 voci, 0 nuove"
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "36 voci, 0 nuove"
+    "stato": "34 voci, 0 nuove"
    }
   ],
   "sentinelle": [
@@ -781,6 +781,10 @@
    },
    {
     "quando": "2027-01-02T02:55:30+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-02T09:21:37+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -4013,7 +4017,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-02T02:55:30+01:00",
+ "generato": "2027-01-02T09:21:37+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
