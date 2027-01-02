@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite",
-  "ultimoControllo": "2027-01-02T02:30:23+01:00",
+  "ultimoControllo": "2027-01-02T02:55:30+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -104,7 +104,7 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "49 voci, 0 nuove, 2 da siti sconosciuti"
+    "stato": "48 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
@@ -120,7 +120,7 @@
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "61 voci, 0 nuove"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -777,6 +777,10 @@
    },
    {
     "quando": "2027-01-02T02:30:23+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-02T02:55:30+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -4009,7 +4013,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-02T02:30:23+01:00",
+ "generato": "2027-01-02T02:55:30+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
