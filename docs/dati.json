@@ -4,7 +4,7 @@
   "preordine": "non-ancora",
   "cosaFare": "Non c'e' ancora niente da preordinare. Intanto prepara account, pagamento e budget con il piano qui sotto: ti avviso io quando cambia qualcosa.",
   "novita": "PlayStation Plus: le migliori ricompense gratis da riscattare a gennaio 2027, c'è anche una skin di Fortnite",
-  "ultimoControllo": "2027-01-01T21:48:24+01:00",
+  "ultimoControllo": "2027-01-02T02:30:23+01:00",
   "ogniMinuti": 30,
   "fatti": [
    {
@@ -69,7 +69,7 @@
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)"
+    "stato": "Nessun preordine"
    },
    {
     "nome": "Amazon.it",
@@ -104,11 +104,11 @@
    },
    {
     "nome": "Google News (PS6, inglese)",
-    "stato": "48 voci, 0 nuove"
+    "stato": "49 voci, 0 nuove, 2 da siti sconosciuti"
    },
    {
     "nome": "Google News (preordini, italiano)",
-    "stato": "1 voci, 0 nuove"
+    "stato": "nessuna voce"
    },
    {
     "nome": "Google News (preordini, inglese)",
@@ -116,11 +116,11 @@
    },
    {
     "nome": "Google News (caro chip, italiano)",
-    "stato": "20 voci, 0 nuove"
+    "stato": "23 voci, 0 nuove"
    },
    {
     "nome": "Google News (caro chip, inglese)",
-    "stato": "60 voci, 0 nuove"
+    "stato": "61 voci, 0 nuove, 1 da siti sconosciuti"
    },
    {
     "nome": "Google News (eventi Sony)",
@@ -148,11 +148,11 @@
    },
    {
     "nome": "Eurogamer e Multiplayer (via Google News)",
-    "stato": "17 voci, 0 nuove"
+    "stato": "11 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus, giochi del mese)",
-    "stato": "53 voci, 0 nuove"
+    "stato": "52 voci, 0 nuove"
    },
    {
     "nome": "Google News (PS Plus Extra e Premium)",
@@ -164,7 +164,7 @@
    },
    {
     "nome": "Google News (esclusive PlayStation)",
-    "stato": "18 voci, 0 nuove, 1 da siti sconosciuti"
+    "stato": "17 voci, 0 nuove"
    },
    {
     "nome": "Google News (studi Sony)",
@@ -172,14 +172,14 @@
    },
    {
     "nome": "Google News (uscite PS5)",
-    "stato": "39 voci, 0 nuove"
+    "stato": "36 voci, 0 nuove"
    }
   ],
   "sentinelle": [
    {
     "nome": "PlayStation Direct",
     "url": "https://direct.playstation.com/it-it/",
-    "stato": "da controllare (risposta 403)",
+    "stato": "nessun segnale",
     "trovato": false,
     "compra": false
    }
@@ -773,6 +773,10 @@
    },
    {
     "quando": "2027-01-01T21:48:24+01:00",
+    "origine": "orario GitHub"
+   },
+   {
+    "quando": "2027-01-02T02:30:23+01:00",
     "origine": "orario GitHub"
    }
   ],
@@ -4005,7 +4009,7 @@
    "importanza": "media"
   }
  ],
- "generato": "2027-01-01T21:48:24+01:00",
+ "generato": "2027-01-02T02:30:23+01:00",
  "repo": "https://github.com/monellazunderina-spec/radar-ps6",
  "pagina": "https://monellazunderina-spec.github.io/radar-ps6/"
 }
